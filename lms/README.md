@@ -259,6 +259,7 @@ You can also put small demos straight into a slide with `<script>`. See `content
 
 ## Notes, prices and code blocks
 
+- Resize the notes by dragging the bar on their top edge up or down; the slide shrinks or grows to fit. Longer notes scroll inside the panel. Double-click the bar for the standard height. With the bar selected, the up and down arrow keys resize it too. The browser remembers the height.
 - Speaker notes sit in the Markdown file, which anyone can open. Keep private material out of them. Set `"showNotes": false` under `site` in `courses.json` to remove the Notes button.
 - Prices such as `$5 and $10` are safe. A formula needs no space just inside the dollar signs: `$x^2$`.
 - A line of three dashes inside a code block does not start a new slide.

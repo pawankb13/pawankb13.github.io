@@ -1,5 +1,4 @@
-<!-- slide 1 -->
-# Mental Accounting and Pricing
+# Mental Accounting and Pricing <!-- slide 1 -->
 
 Behavioural Economics for Managers · Module 4
 
@@ -17,8 +16,7 @@ Note:
 ---
 
 <!-- layout: callout -->
-<!-- slide 2 -->
-## What this module is about
+## What this module is about <!-- slide 2 -->
 ### Money, prices and menus as people actually see them
 
 > Standard economics treats every rupee as the same, and judges a price only by what the product is worth. People do not.
@@ -43,8 +41,7 @@ None of this means people are foolish. These are shortcuts that usually work. Bu
 ---
 
 <!-- layout: compare -->
-<!-- slide 3 -->
-## Why it matters for managers
+## Why it matters for managers <!-- slide 3 -->
 ### Every firm makes these decisions, whether it thinks about them or not
 
 |||
@@ -79,8 +76,7 @@ A firm makes these choices even if no one thinks about them. Doing nothing is al
 
 ---
 
-<!-- slide 4 -->
-## Where this module fits
+## Where this module fits <!-- slide 4 -->
 ### Behavioural Economics for Managers
 
 | Module | Question it answers |
@@ -104,8 +100,7 @@ Note:
 ---
 
 <!-- layout: steps -->
-<!-- slide 5 -->
-## What you will be able to do
+## What you will be able to do <!-- slide 5 -->
 ### By the end of this module
 
 1. Explain why money is not fungible in people's minds, using mental accounting.
@@ -127,8 +122,7 @@ Note:
 ---
 
 <!-- layout: agenda -->
-<!-- slide 6 -->
-## Outline
+## Outline <!-- slide 6 -->
 
 1. Mental accounting
 2. Acquisition and transaction utility
@@ -163,8 +157,7 @@ Note:
 ---
 
 <!-- layout: compare -->
-<!-- slide 7 -->
-## Before we start: two evenings at the theatre
+## Before we start: two evenings at the theatre <!-- slide 7 -->
 ### Would you still buy a ticket?
 
 |||
@@ -195,8 +188,7 @@ Note:
 ---
 
 <!-- layout: stat -->
-<!-- slide 8 -->
-## What people answered
+## What people answered <!-- slide 8 -->
 ### Kahneman and Tversky (1984). The original used a $10 ticket.
 
 |||
@@ -231,8 +223,7 @@ Note:
 ---
 
 <!-- layout: callout -->
-<!-- slide 9 -->
-## The question this module answers
+## The question this module answers <!-- slide 9 -->
 ### Why is a rupee not always a rupee?
 
 > In both evenings you are ₹500 poorer. Standard economics says the answer should be the same. People keep money in mental accounts, and the lost ticket was charged to the "theatre" account.
@@ -253,8 +244,7 @@ Note:
 ---
 
 <!-- layout: callout -->
-<!-- slide 10 -->
-## The link to Module 3
+## The link to Module 3 <!-- slide 10 -->
 ### The same value function, applied to each account
 
 > Mental accounting decides which account a gain or a loss goes into. The value function from Module 3 then decides how it feels.
@@ -278,8 +268,7 @@ Note:
 ---
 
 <!-- layout: section -->
-<!-- slide 11 -->
-# Eight concepts
+# Eight concepts <!-- slide 11 -->
 
 Each one: definition, theory, an experiment, a business case and a question
 
@@ -299,8 +288,7 @@ Note:
 ---
 
 <!-- layout: callout -->
-<!-- slide 12 -->
-## Concept 1: Mental accounting
+## Concept 1: Mental accounting <!-- slide 12 -->
 ### Definition
 
 > Mental accounting is the set of mental operations people use to organise, evaluate and keep track of money. Richard Thaler (1999).
@@ -326,8 +314,7 @@ Note:
 
 ---
 
-<!-- slide 13 -->
-## Mental accounting: the theory
+## Mental accounting: the theory <!-- slide 13 -->
 ### Three parts, Thaler (1999)
 
 | Part | What it means | Example |
@@ -353,8 +340,7 @@ Note:
 ---
 
 <!-- layout: compare -->
-<!-- slide 14 -->
-## Mental accounting: the theory
+## Mental accounting: the theory <!-- slide 14 -->
 ### Standard economics against mental accounting
 
 |||
@@ -388,8 +374,7 @@ Their total wealth is the same, but their spending is not.
 ---
 
 <!-- layout: stat -->
-<!-- slide 15 -->
-## Mental accounting: an experiment
+## Mental accounting: an experiment <!-- slide 15 -->
 ### Epley, Mak and Idson (2006). Students got $25 in cash, then could buy items in the lab.
 
 |||
@@ -433,8 +418,7 @@ They could then buy snacks and office items in the lab.
 ---
 
 <!-- layout: compare -->
-<!-- slide 16 -->
-## What the experiment shows
+## What the experiment shows <!-- slide 16 -->
 ### The label decides the account
 
 |||
@@ -465,8 +449,7 @@ Note:
 ---
 
 <!-- layout: case -->
-<!-- slide 17 -->
-## Business case: cheaper petrol, more premium petrol
+## Business case: cheaper petrol, more premium petrol <!-- slide 17 -->
 ### Hastings and Shapiro (2013), *Quarterly Journal of Economics*
 
 **The setting:** Purchases by 61,494 US households. Petrol comes in regular, midgrade and premium grades.
@@ -491,8 +474,7 @@ Note:
 ---
 
 <!-- layout: discussion -->
-<!-- slide 18 -->
-## Why would a household in a recession buy more premium petrol when petrol becomes cheaper?
+## Why would a household in a recession buy more premium petrol when petrol becomes cheaper? <!-- slide 18 -->
 
 Where else is money labelled this way in a business?
 
@@ -513,8 +495,7 @@ Note:
 ---
 
 <!-- layout: callout -->
-<!-- slide 19 -->
-## Concept 2: Acquisition and transaction utility
+## Concept 2: Acquisition and transaction utility <!-- slide 19 -->
 ### Definition, Thaler (1985)
 
 > **Acquisition utility** is the value of the good minus the price paid. **Transaction utility** is the pleasure or pain of the deal itself: the reference price minus the price paid.
@@ -540,8 +521,7 @@ Sales, coupons and "was" prices work mainly through transaction utility.
 ---
 
 <!-- layout: equation -->
-<!-- slide 20 -->
-## Acquisition and transaction utility: the theory
+## Acquisition and transaction utility: the theory <!-- slide 20 -->
 ### Total value of a purchase has two parts
 
 $$\text{Acquisition utility} = V - p$$
@@ -577,8 +557,7 @@ If the shop had simply charged ₹3,000 all year, the reference price would be �
 ---
 
 <!-- layout: stat -->
-<!-- slide 21 -->
-## The theory in an experiment: beer on the beach
+## The theory in an experiment: beer on the beach <!-- slide 21 -->
 ### Thaler (1985). The most you would pay for the same cold beer.
 
 |||
@@ -612,8 +591,7 @@ Note:
 ---
 
 <!-- layout: callout -->
-<!-- slide 22 -->
-## What the beer shows
+## What the beer shows <!-- slide 22 -->
 ### Same beer, same beach, different reference price
 
 > The beer gives the same acquisition utility in both cases. What changes is $p^{*}$, the price people think is fair for that seller.
@@ -639,8 +617,7 @@ So people refuse to pay $2.50 to the grocery store even though they would happil
 ---
 
 <!-- layout: compare -->
-<!-- slide 23 -->
-## Transaction utility: a replication
+## Transaction utility: a replication <!-- slide 23 -->
 ### Shah, Shafir and Mullainathan (2015), *Psychological Science*
 
 |||
@@ -677,8 +654,7 @@ Note:
 ---
 
 <!-- layout: case -->
-<!-- slide 24 -->
-## Business case: J.C. Penney, "fair and square"
+## Business case: J.C. Penney, "fair and square" <!-- slide 24 -->
 ### United States, 2012
 
 **The change:** New CEO Ron Johnson cut prices permanently by about 40% and replaced some 600 sales and coupons with everyday "fair" prices.
@@ -707,8 +683,7 @@ Note:
 ---
 
 <!-- layout: discussion -->
-<!-- slide 25 -->
-## J.C. Penney's prices were lower. Why did customers leave?
+## J.C. Penney's prices were lower. Why did customers leave? <!-- slide 25 -->
 
 And when does chasing deals hurt the customer?
 
@@ -734,8 +709,7 @@ Transaction utility is a real feeling, but it can lead people to pay for the dea
 ---
 
 <!-- layout: callout -->
-<!-- slide 26 -->
-## Concept 3: Reference prices
+## Concept 3: Reference prices <!-- slide 26 -->
 ### Definition
 
 > A reference price is the price a buyer uses to judge whether a price is high or low.
@@ -757,8 +731,7 @@ Note:
 ---
 
 <!-- layout: table -->
-<!-- slide 27 -->
-## Reference prices: the theory
+## Reference prices: the theory <!-- slide 27 -->
 ### Where buyers get their reference price
 
 | Type | Source | Example |
@@ -786,8 +759,7 @@ Note:
 ---
 
 <!-- layout: compare -->
-<!-- slide 28 -->
-## Reference prices: why cues work
+## Reference prices: why cues work <!-- slide 28 -->
 ### Anderson and Simester (2003), *Harvard Business Review*
 
 |||
@@ -823,8 +795,7 @@ Note:
 ---
 
 <!-- layout: case -->
-<!-- slide 29 -->
-## Reference prices: an experiment
+## Reference prices: an experiment <!-- slide 29 -->
 ### Anderson and Simester (2003), three field experiments on price endings
 
 **The test:** Retailers changed price endings at random, so the same item was offered at a price ending in 9 or at a nearby price.
@@ -851,8 +822,7 @@ Note:
 ---
 
 <!-- layout: case -->
-<!-- slide 30 -->
-## Business case: the power of a "Sale" sign
+## Business case: the power of a "Sale" sign <!-- slide 30 -->
 ### Anderson and Simester, catalogue and grocery field studies (2001)
 
 **The test:** A women's clothing catalogue and grocery stores varied which items carried "Sale" signs.
@@ -877,8 +847,7 @@ Note:
 ---
 
 <!-- layout: discussion -->
-<!-- slide 31 -->
-## If a "Sale" sign alone raises demand, why not put one on every product?
+## If a "Sale" sign alone raises demand, why not put one on every product? <!-- slide 31 -->
 
 And when does an MRP or a "was" price become a false reference price?
 
@@ -898,8 +867,7 @@ In India, the CCPA guidelines of 2023 list false urgency and misleading price cl
 ---
 
 <!-- layout: callout -->
-<!-- slide 32 -->
-## Concept 4: Partitioned pricing
+## Concept 4: Partitioned pricing <!-- slide 32 -->
 ### Definition
 
 > Partitioned pricing splits one price into a base price and one or more mandatory charges, such as delivery, packaging or a platform fee.
@@ -925,8 +893,7 @@ Note:
 ---
 
 <!-- layout: compare -->
-<!-- slide 33 -->
-## Partitioned pricing: the theory
+## Partitioned pricing: the theory <!-- slide 33 -->
 ### Morwitz, Greenleaf and Johnson (1998)
 
 |||
@@ -958,8 +925,7 @@ Note:
 ---
 
 <!-- layout: equation -->
-<!-- slide 34 -->
-## Partitioned pricing: a simple model
+## Partitioned pricing: a simple model <!-- slide 34 -->
 ### A $10.00 shelf price, with 7.375% sales tax added at the till
 
 $$\text{Price paid} = 10.00 \times 1.07375 = 10.74$$
@@ -988,8 +954,7 @@ Note:
 ---
 
 <!-- layout: case -->
-<!-- slide 35 -->
-## Partitioned pricing: an experiment
+## Partitioned pricing: an experiment <!-- slide 35 -->
 ### Chetty, Looney and Kroft (2009), *American Economic Review*
 
 **The setting:** A US grocery store where shelf prices exclude the 7.375% sales tax. The tax is added only at the till.
@@ -1014,8 +979,7 @@ Note:
 ---
 
 <!-- layout: case -->
-<!-- slide 36 -->
-## Business case: StubHub's hidden fees
+## Business case: StubHub's hidden fees <!-- slide 36 -->
 ### Blake, Moshary, Sweeney and Tadelis (2021), *Marketing Science*
 
 **The experiment:** In 2015, StubHub showed half of its US users ticket prices without fees. Fees of about 15% plus delivery appeared only at checkout.
@@ -1046,8 +1010,7 @@ Note:
 ---
 
 <!-- layout: discussion -->
-<!-- slide 37 -->
-## StubHub earned more with fees shown late. Should it have kept the change?
+## StubHub earned more with fees shown late. Should it have kept the change? <!-- slide 37 -->
 
 And is a separate delivery fee always drip pricing?
 
@@ -1072,8 +1035,7 @@ The same fee becomes drip pricing when it appears for the first time at the last
 ---
 
 <!-- layout: callout -->
-<!-- slide 38 -->
-## Concept 5: Payment decoupling
+## Concept 5: Payment decoupling <!-- slide 38 -->
 ### Definition
 
 > Payment decoupling weakens the link between paying and consuming: by paying earlier, later, by card, or for a bundle.
@@ -1101,8 +1063,7 @@ Note:
 
 ---
 
-<!-- slide 39 -->
-## Payment decoupling: the theory
+## Payment decoupling: the theory <!-- slide 39 -->
 ### Prelec and Loewenstein (1998): the pain of paying
 
 | How you pay | Link to what you consume | Pain at the moment of use |
@@ -1131,8 +1092,7 @@ Note:
 ---
 
 <!-- layout: compare -->
-<!-- slide 40 -->
-## Payment decoupling: the theory
+## Payment decoupling: the theory <!-- slide 40 -->
 ### Payment depreciation, Gourville and Soman (1998)
 
 |||
@@ -1163,8 +1123,7 @@ Note:
 ---
 
 <!-- layout: case -->
-<!-- slide 41 -->
-## Payment decoupling: an experiment
+## Payment decoupling: an experiment <!-- slide 41 -->
 ### Soman and Gourville (2001), a Shakespeare festival, *Journal of Marketing Research*
 
 **The data:** Ticket and attendance records from a 1997 summer Shakespeare festival.
@@ -1199,8 +1158,7 @@ Note:
 ---
 
 <!-- layout: stat -->
-<!-- slide 42 -->
-## Business case: cash or card?
+## Business case: cash or card? <!-- slide 42 -->
 ### Prelec and Simester (2001). Sealed bids for Boston Celtics tickets by MIT students.
 
 |||
@@ -1241,8 +1199,7 @@ Note:
 ---
 
 <!-- layout: case -->
-<!-- slide 43 -->
-## Business case: the health club bill
+## Business case: the health club bill <!-- slide 43 -->
 ### Gourville and Soman (1998)
 
 **The club:** A health club that billed members twice a year.
@@ -1269,8 +1226,7 @@ Note:
 ---
 
 <!-- layout: discussion -->
-<!-- slide 44 -->
-## A gym can bill ₹12,000 once a year or ₹1,000 a month. Which gets more renewals, and why?
+## A gym can bill ₹12,000 once a year or ₹1,000 a month. Which gets more renewals, and why? <!-- slide 44 -->
 
 And which is better for the customer?
 
@@ -1294,8 +1250,7 @@ For the firm, the honest approach is to encourage use in every period, as Gourvi
 ---
 
 <!-- layout: callout -->
-<!-- slide 45 -->
-## Concept 6: The decoy effect
+## Concept 6: The decoy effect <!-- slide 45 -->
 ### Definition, Huber, Payne and Puto (1982)
 
 > Adding an option that is clearly worse than one product, but not worse than the other, shifts choice towards the product it makes look good.
@@ -1318,8 +1273,7 @@ Note:
 
 ---
 
-<!-- slide 46 -->
-## The decoy effect: the theory
+## The decoy effect: the theory <!-- slide 46 -->
 ### Target T, competitor C and decoy D
 
 | Option | Quality | Price | Compared with T | Compared with C |
@@ -1352,8 +1306,7 @@ Note:
 ---
 
 <!-- layout: callout -->
-<!-- slide 47 -->
-## Why the decoy breaks a rule
+## Why the decoy breaks a rule <!-- slide 47 -->
 ### The regularity principle
 
 > Standard theory says adding a new option can never raise the share of an existing option. It can only take share away.
@@ -1376,8 +1329,7 @@ Note:
 ---
 
 <!-- layout: case -->
-<!-- slide 48 -->
-## The decoy effect in real sales
+## The decoy effect in real sales <!-- slide 48 -->
 ### Wu and Cosguner (2020), an online diamond retailer, *Marketing Science*
 
 **The setting:** A leading online jewellery retailer listing thousands of diamonds, each with its price, carat, colour and clarity.
@@ -1405,8 +1357,7 @@ Note:
 ---
 
 <!-- layout: table -->
-<!-- slide 49 -->
-## Business case: The Economist subscription
+## Business case: The Economist subscription <!-- slide 49 -->
 ### Ariely (2008), a test with 100 MIT students
 
 | Option | Price | Without decoy | With decoy |
@@ -1438,8 +1389,7 @@ The print-only option looks strange. It costs the same as print and web but give
 ---
 
 <!-- layout: equation -->
-<!-- slide 50 -->
-## The Economist, in numbers
+## The Economist, in numbers <!-- slide 50 -->
 ### Revenue per 100 subscribers
 
 $$\text{Without decoy: } 68 \times 59 + 32 \times 125 = 8{,}012$$
@@ -1466,8 +1416,7 @@ Note:
 ---
 
 <!-- layout: discussion -->
-<!-- slide 51 -->
-## Where have you seen a decoy on a menu or price page?
+## Where have you seen a decoy on a menu or price page? <!-- slide 51 -->
 
 Which option was it built to sell? Is using a decoy honest?
 
@@ -1493,8 +1442,7 @@ A useful test is the honesty test at the end of the module: would we be comforta
 ---
 
 <!-- layout: callout -->
-<!-- slide 52 -->
-## Concept 7: The compromise effect
+## Concept 7: The compromise effect <!-- slide 52 -->
 ### Definition, Simonson (1989)
 
 > An option gains share when it becomes the middle option in a set. People avoid the extremes.
@@ -1519,8 +1467,7 @@ Note:
 ---
 
 <!-- layout: compare -->
-<!-- slide 53 -->
-## The compromise effect: the theory
+## The compromise effect: the theory <!-- slide 53 -->
 ### Extremeness aversion
 
 |||
@@ -1555,8 +1502,7 @@ Note:
 ---
 
 <!-- layout: compare -->
-<!-- slide 54 -->
-## The compromise effect: the evidence
+## The compromise effect: the evidence <!-- slide 54 -->
 ### Simonson and Tversky (1992), cameras
 
 |||
@@ -1587,8 +1533,7 @@ Note:
 ---
 
 <!-- layout: case -->
-<!-- slide 55 -->
-## The compromise effect: an experiment
+## The compromise effect: an experiment <!-- slide 55 -->
 ### Sharpe, Staelin and Huber (2008), soft drink sizes, *Journal of Consumer Research*
 
 **The setting:** Buyers chose among soft drink cup sizes, with and without the smallest and largest sizes on offer.
@@ -1613,8 +1558,7 @@ Note:
 ---
 
 <!-- layout: case -->
-<!-- slide 56 -->
-## Business case: the Williams-Sonoma bread maker
+## Business case: the Williams-Sonoma bread maker <!-- slide 56 -->
 ### A widely told retail story, not a controlled study
 
 **The launch:** Williams-Sonoma sold a home bread maker for $275. Few customers knew what such a machine should cost.
@@ -1639,8 +1583,7 @@ Note:
 ---
 
 <!-- layout: discussion -->
-<!-- slide 57 -->
-## You sell two laptop plans. Should you add a premium plan you expect few people to buy?
+## You sell two laptop plans. Should you add a premium plan you expect few people to buy? <!-- slide 57 -->
 
 What could go wrong?
 
@@ -1666,8 +1609,7 @@ Test it first. Compare sales and margin with and without the premium plan in a f
 ---
 
 <!-- layout: callout -->
-<!-- slide 58 -->
-## Concept 8: Assortment design
+## Concept 8: Assortment design <!-- slide 58 -->
 ### Definition
 
 > Assortment design is deciding how many options to offer, and how to group and present them.
@@ -1691,8 +1633,7 @@ Note:
 ---
 
 <!-- layout: compare -->
-<!-- slide 59 -->
-## Assortment design: the theory
+## Assortment design: the theory <!-- slide 59 -->
 ### More choice has benefits and costs
 
 |||
@@ -1728,8 +1669,7 @@ Note:
 ---
 
 <!-- layout: table -->
-<!-- slide 60 -->
-## Assortment design: the classic evidence
+## Assortment design: the classic evidence <!-- slide 60 -->
 ### Iyengar and Lepper (2000), a jam tasting stall in a California store
 
 | | 24 jams | 6 jams |
@@ -1760,8 +1700,7 @@ Note:
 ---
 
 <!-- layout: callout -->
-<!-- slide 61 -->
-## Assortment design: a caution
+## Assortment design: a caution <!-- slide 61 -->
 ### Scheibehenne, Greifeneder and Todd (2010)
 
 > A review of 63 conditions from 50 experiments, with 5,036 people, found an average choice overload effect of virtually zero, but large differences between studies.
@@ -1789,8 +1728,7 @@ Note:
 ---
 
 <!-- layout: case -->
-<!-- slide 62 -->
-## Assortment design: evidence from retirement plans
+## Assortment design: evidence from retirement plans <!-- slide 62 -->
 ### Iyengar, Huberman and Jiang (2004), US 401(k) plans run by Vanguard
 
 **The data:** Records of nearly 800,000 employees in about 650 retirement savings plans.
@@ -1817,8 +1755,7 @@ Note:
 ---
 
 <!-- layout: case -->
-<!-- slide 63 -->
-## Business case: Procter & Gamble cuts its brands
+## Business case: Procter & Gamble cuts its brands <!-- slide 63 -->
 ### 2014
 
 **The decision:** CEO A. G. Lafley announced that P&G would shed up to 100 brands and focus on 70 to 80.
@@ -1849,8 +1786,7 @@ Note:
 ---
 
 <!-- layout: discussion -->
-<!-- slide 64 -->
-## Your app offers 40 plans. How would you redesign the menu?
+## Your app offers 40 plans. How would you redesign the menu? <!-- slide 64 -->
 
 What would you test before cutting any plan?
 
@@ -1876,8 +1812,7 @@ Remember the caution from Scheibehenne and colleagues: choice overload does not 
 
 ---
 
-<!-- slide 65 -->
-## Putting the module together
+## Putting the module together <!-- slide 65 -->
 
 | Concept | One line | Link to Module 3 |
 |---|---|---|
@@ -1901,8 +1836,7 @@ Note:
 
 ---
 
-<!-- slide 66 -->
-## Putting the module together (continued)
+## Putting the module together (continued) <!-- slide 66 -->
 
 | Concept | One line | Link to Module 3 |
 |---|---|---|
@@ -1929,8 +1863,7 @@ Note:
 ---
 
 <!-- layout: steps -->
-<!-- slide 67 -->
-## A checklist for any price, payment or menu decision
+## A checklist for any price, payment or menu decision <!-- slide 67 -->
 ### Ask before you launch
 
 1. Which **mental account** will the customer charge this to?
@@ -1954,8 +1887,7 @@ Note:
 ---
 
 <!-- layout: callout -->
-<!-- slide 68 -->
-## The honesty test
+## The honesty test <!-- slide 68 -->
 ### One question for every pricing idea
 
 > Would we be comfortable if the customer saw exactly how and why we designed this price?
@@ -1977,8 +1909,7 @@ Note:
 
 ---
 
-<!-- slide 69 -->
-## Exit quiz
+## Exit quiz <!-- slide 69 -->
 ### Five questions on the module
 
 | | Question |

@@ -250,10 +250,93 @@
     box.hidden = !st.showNotes;
     if (!st.showNotes) return;
     const txt = st.notes[st.i];
-    box.innerHTML = `<span class="label">Speaker notes</span>` +
+    notesBody.innerHTML = `<span class="label">Speaker notes</span>` +
       (txt ? renderMarkdown(txt) : `<p>No notes for this slide.</p>`);
-    requestAnimationFrame(fit);
+    notesBody.scrollTop = 0;
+    applyNotesHeight();
   }
+
+  /* ---------- Notes panel: drag its top edge to resize it, scroll inside it ---------- */
+  /* st.notesShare is the panel's height as a share of the window, so it also suits full screen.
+     null means the standard height: as tall as the notes need, up to the limit in slides.css. */
+  const NOTES_KEY = "lms-notes-height", NOTES_MIN = 80;
+  const notesGrip = document.createElement("div");
+  notesGrip.className = "notes-grip";
+  notesGrip.tabIndex = 0;
+  notesGrip.title = "Drag to resize the notes. Double-click for the standard height.";
+  for (const [k, v] of Object.entries({ role: "separator", "aria-orientation": "horizontal", "aria-label": "Resize notes",
+    "aria-controls": "notes-body", "aria-valuemin": 0, "aria-valuemax": 100 })) notesGrip.setAttribute(k, v);
+  const notesBody = document.createElement("div");
+  notesBody.className = "notes-body";
+  notesBody.id = "notes-body";
+  notesBody.tabIndex = 0;                       /* so the up and down arrow keys can scroll it */
+  notesBody.setAttribute("role", "region");
+  notesBody.setAttribute("aria-label", "Speaker notes");
+  $("notes").replaceChildren(notesGrip, notesBody);
+
+  st.notesShare = null;
+  try {
+    const v = parseFloat(localStorage.getItem(NOTES_KEY));
+    if (v > 0 && v < 1) st.notesShare = v;
+  } catch (e) { /* storage blocked */ }
+
+  /* The tallest the panel may be: the slide always keeps at least a quarter of the window. */
+  function notesMax() {
+    const shared = $("notes").offsetHeight + $("viewport").offsetHeight;
+    return Math.max(NOTES_MIN, shared - Math.max(120, innerHeight * 0.25));
+  }
+  function applyNotesHeight() {
+    const box = $("notes");
+    if (box.hidden) return;
+    const own = st.notesShare !== null;
+    box.style.maxHeight = own ? "none" : "";
+    box.style.height = own ? Math.round(Math.max(NOTES_MIN, Math.min(notesMax(), st.notesShare * innerHeight))) + "px" : "";
+    notesGrip.setAttribute("aria-valuenow", Math.round((box.offsetHeight / innerHeight) * 100));
+    fit();
+  }
+  function setNotesHeight(px) {
+    st.notesShare = Math.max(NOTES_MIN, Math.min(notesMax(), px)) / innerHeight;
+    applyNotesHeight();
+  }
+  function saveNotesHeight() {
+    try {
+      if (st.notesShare === null) localStorage.removeItem(NOTES_KEY);
+      else localStorage.setItem(NOTES_KEY, st.notesShare.toFixed(4));
+    } catch (e) { /* storage blocked */ }
+  }
+
+  let drag = null;
+  notesGrip.addEventListener("pointerdown", (e) => {
+    if (e.button !== 0) return;
+    drag = { id: e.pointerId, y: e.clientY, h: $("notes").offsetHeight, moved: false };
+    notesGrip.setPointerCapture(e.pointerId);
+    document.body.classList.add("notes-resizing");
+  });
+  notesGrip.addEventListener("pointermove", (e) => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const up = drag.y - e.clientY;
+    if (!drag.moved && Math.abs(up) < 3) return;    /* a click is not a drag */
+    drag.moved = true;
+    setNotesHeight(drag.h + up);
+  });
+  function endDrag(e) {
+    if (!drag || e.pointerId !== drag.id) return;
+    if (drag.moved) saveNotesHeight();
+    drag = null;
+    document.body.classList.remove("notes-resizing");
+  }
+  ["pointerup", "pointercancel", "lostpointercapture"].forEach((t) => notesGrip.addEventListener(t, endDrag));
+  notesGrip.addEventListener("dblclick", () => { st.notesShare = null; saveNotesHeight(); applyNotesHeight(); });
+  notesGrip.addEventListener("keydown", (e) => {
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
+    const h = $("notes").offsetHeight;
+    const to = { ArrowUp: h + 32, ArrowDown: h - 32, Home: NOTES_MIN, End: notesMax() }[e.key];
+    if (to === undefined) return;                   /* every other key still works on the slides */
+    e.preventDefault();
+    e.stopPropagation();
+    setNotesHeight(to);
+    saveNotesHeight();
+  });
 
   /* ---------- Controls ---------- */
   const next = () => show(st.i + 1);
@@ -338,7 +421,7 @@
   });
 
   if (window.ResizeObserver) new ResizeObserver(fit).observe($("viewport"));
-  addEventListener("resize", fit);
+  addEventListener("resize", () => { applyNotesHeight(); fit(); });
   document.addEventListener("fullscreenchange", () => {
     $("fs-btn").textContent = document.fullscreenElement ? "Exit full screen" : "Full screen";
     requestAnimationFrame(fit);

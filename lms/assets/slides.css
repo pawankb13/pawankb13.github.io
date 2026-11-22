@@ -40,8 +40,24 @@ html, body { height: 100%; }
 .progress span { display: block; height: 100%; width: 0; background: var(--accent-bright); transition: width 0.2s; }
 
 .notes {
-  max-height: 22vh; overflow: auto; border-top: 1px solid var(--line); background: var(--accent-soft);
-  padding-block: 12px;
+  display: flex; flex-direction: column; box-sizing: border-box;
+  max-height: 22vh; overflow: hidden; background: var(--accent-soft);
+}
+.notes[hidden] { display: none; }
+/* The top edge of the notes: drag it to resize. The bar in the middle shows where to hold it. */
+.notes-grip {
+  flex: none; height: 14px; display: flex; align-items: center; justify-content: center;
+  border-top: 1px solid var(--line); cursor: ns-resize; touch-action: none; user-select: none; -webkit-user-select: none;
+}
+.notes-grip::before { content: ""; width: 48px; height: 4px; border-radius: 2px; background: var(--muted); opacity: 0.55; }
+.notes-grip:hover::before, .notes-grip:focus-visible::before, .notes-resizing .notes-grip::before { background: var(--accent); opacity: 1; }
+.notes-grip:focus-visible { outline-offset: -2px; }
+@media (pointer: coarse) { .notes-grip { height: 28px; } }
+.notes-resizing { cursor: ns-resize; user-select: none; -webkit-user-select: none; }
+.notes-resizing iframe { pointer-events: none; }
+.notes-body {
+  flex: 0 1 auto; min-height: 0; overflow: auto; overscroll-behavior: contain;
+  padding-block: 4px 12px;
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
   font-size: 0.98rem;
