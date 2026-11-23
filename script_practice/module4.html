@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>script-session-1.md</title>
+  <style>
+  @import url("https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.9.0-alpha2/katex.min.css");
+
+  body {
+    font-family: Georgia, Cambria, serif;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #373D49;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Source Sans Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-weight: 600;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+  }
+  h1 { font-size: 2em; }
+  h2 { font-size: 1.5em; }
+  h3 { font-size: 1.25em; }
+  a { color: #35D7BB; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code {
+    font-family: "Ubuntu Mono", Monaco, monospace;
+    background: #F5F7FA;
+    padding: 0.2em 0.4em;
+    border-radius: 3px;
+  }
+  pre {
+    background: #F5F7FA;
+    padding: 1em;
+    border-radius: 3px;
+    overflow-x: auto;
+  }
+  .hljs {
+    display: block;
+    overflow-x: auto;
+    padding: 0;
+    color: #333;
+  }
+  pre code { background: none; padding: 0; }
+  blockquote {
+    border-left: 3px solid #A0AABF;
+    padding-left: 1em;
+    margin-left: 0;
+    font-style: italic;
+    color: #666;
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+  th, td {
+    border: 1px solid #E8E8E8;
+    padding: 0.5em;
+    text-align: left;
+  }
+  th {
+    background: #F5F7FA;
+    font-weight: 600;
+  }
+  #preview .table {
+    width: auto;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  .katex-display {
+    overflow-x: auto;
+    overflow-y: hidden;
+  }
+</style>
+</head>
+<body id="preview">
+<h1 class="code-line has-line-data" data-line-start="0" data-line-end="1"><a id="Module_4_Teaching_script_Session_1_of_2_0"></a>Module 4 · Teaching script · Session 1 of 2</h1>
+<h2 class="code-line has-line-data" data-line-start="2" data-line-end="3"><a id="How_people_keep_score_with_money_2"></a>How people keep score with money</h2>
+<p class="has-line-data" data-line-start="4" data-line-end="5">Slides 1 to 37 · 90 minutes · Concepts 1 to 4</p>
+<p class="has-line-data" data-line-start="6" data-line-end="7"><strong>How to read this script</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="8" data-line-end="9">Plain text is what you say.</li>
+<li class="has-line-data" data-line-start="9" data-line-end="10"><em>[Text in italics and brackets]</em> is what you do.</li>
+<li class="has-line-data" data-line-start="10" data-line-end="11"><strong>Ask</strong> is a question to the class. <strong>Listen for</strong> is the answer you want to draw out.</li>
+<li class="has-line-data" data-line-start="11" data-line-end="13">Times are minutes from the start of class. The discussion slide at the end of each concept is the part to protect. If you run late, use the cut list at the end.</li>
+</ul>
+<p class="has-line-data" data-line-start="13" data-line-end="14"><strong>Before class</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="15" data-line-end="16">Open the deck on slide 1. Slide 7 needs students to write on paper, so ask them to keep a sheet ready.</li>
+<li class="has-line-data" data-line-start="16" data-line-end="17">You need the board for slides 7, 20, 21 and 34.</li>
+<li class="has-line-data" data-line-start="17" data-line-end="19">To jump to any slide, add its number to the end of the address, for example <code>.../mental-accounting-and-pricing/65</code>.</li>
+</ul>
+<p class="has-line-data" data-line-start="19" data-line-end="20"><strong>Timing at a glance</strong></p>
+<table class="table table-striped table-bordered">
+<thead>
+<tr>
+<th>Time</th>
+<th>Slides</th>
+<th>Part</th>
+<th>Minutes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00 to 0:10</td>
+<td>1 to 6</td>
+<td>Opening and outline</td>
+<td>10</td>
+</tr>
+<tr>
+<td>0:10 to 0:21</td>
+<td>7 to 11</td>
+<td>The theatre problem</td>
+<td>11</td>
+</tr>
+<tr>
+<td>0:21 to 0:40</td>
+<td>12 to 18</td>
+<td>Concept 1: Mental accounting</td>
+<td>19</td>
+</tr>
+<tr>
+<td>0:40 to 0:58</td>
+<td>19 to 25</td>
+<td>Concept 2: Acquisition and transaction utility</td>
+<td>18</td>
+</tr>
+<tr>
+<td>0:58 to 1:12</td>
+<td>26 to 31</td>
+<td>Concept 3: Reference prices</td>
+<td>14</td>
+</tr>
+<tr>
+<td>1:12 to 1:27</td>
+<td>32 to 37</td>
+<td>Concept 4: Partitioned pricing</td>
+<td>15</td>
+</tr>
+<tr>
+<td>1:27 to 1:30</td>
+<td>(65, optional)</td>
+<td>Close and preview of Session 2</td>
+<td>3</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="33" data-line-end="34"><a id="Opening_000_to_010_33"></a>Opening · 0:00 to 0:10</h2>
+<h3 class="code-line has-line-data" data-line-start="35" data-line-end="36"><a id="Slide_1_Mental_Accounting_and_Pricing_000_to_001_35"></a>Slide 1 · Mental Accounting and Pricing · 0:00 to 0:01</h3>
+<p class="has-line-data" data-line-start="37" data-line-end="38">Good morning. Let me start with a sentence you will hear many times in this module: a rupee is not always a rupee.</p>
+<p class="has-line-data" data-line-start="39" data-line-end="40">In economics, every rupee is the same as every other rupee. A rupee from your salary and a rupee you found on the road buy exactly the same cup of tea. In real life, people do not treat them the same. They treat a rupee differently depending on where it came from, what it is meant for, and how it is paid.</p>
+<p class="has-line-data" data-line-start="41" data-line-end="42">This module has two parts. Today we look at how people keep score with money. In the next session we look at how firms design payments and menus around that.</p>
+<h3 class="code-line has-line-data" data-line-start="43" data-line-end="44"><a id="Slide_2_What_this_module_is_about_001_to_003_43"></a>Slide 2 · What this module is about · 0:01 to 0:03</h3>
+<p class="has-line-data" data-line-start="45" data-line-end="46">Standard economics makes two assumptions about money.</p>
+<p class="has-line-data" data-line-start="47" data-line-end="48">First, money is fungible. A rupee from salary, a bonus or a gift can be used for anything, so where it came from should not matter.</p>
+<p class="has-line-data" data-line-start="49" data-line-end="50">Second, a price is judged only against the value of the product. If a product is worth ₹1,000 to me and costs ₹800, I gain ₹200, and nothing else matters.</p>
+<p class="has-line-data" data-line-start="51" data-line-end="52">People do not behave like this. Look at the four patterns on the slide. People put money in mental accounts. They judge a price against what they expected to pay. They feel the pain of paying more with cash than with a card. And they choose differently when the menu changes, even if their options have not really changed. Each of these becomes a concept in this module.</p>
+<p class="has-line-data" data-line-start="53" data-line-end="54">One thing I want to be clear about from the start: none of this means people are foolish. These are shortcuts that usually work. But firms can design prices around them, for good or for bad.</p>
+<h3 class="code-line has-line-data" data-line-start="55" data-line-end="56"><a id="Slide_3_Why_it_matters_for_managers_003_to_005_55"></a>Slide 3 · Why it matters for managers · 0:03 to 0:05</h3>
+<p class="has-line-data" data-line-start="57" data-line-end="58">Every firm makes these decisions, whether anyone thinks about them or not.</p>
+<p class="has-line-data" data-line-start="59" data-line-end="60">On the left are the decisions. How to show a price: ₹999 or ₹1,000, with or without a “was” price. Whether to split out fees: one all-in price, or a base price plus delivery and platform fees. When to bill: monthly, yearly, before use or after use. And how many options to offer, and in what order.</p>
+<p class="has-line-data" data-line-start="61" data-line-end="62">Doing nothing is also a design choice. If you never think about how your price is shown, you have still chosen how it is shown.</p>
+<p class="has-line-data" data-line-start="63" data-line-end="64">On the right is what is at stake. Revenue: small changes in how a price is shown can move sales by 10% to 40%, as the studies in this module show. Renewals: payment timing changes how much people use a service, and use drives renewal. And trust: the same tools can help customers choose well, or push them into choices they regret.</p>
+<p class="has-line-data" data-line-start="65" data-line-end="66">And regulators now watch the line. In 2023 India’s Central Consumer Protection Authority, the CCPA, issued guidelines on dark patterns. Drip pricing, false urgency and basket sneaking are listed as unfair trade practices. So pricing design in India is now also a legal question.</p>
+<h3 class="code-line has-line-data" data-line-start="67" data-line-end="68"><a id="Slide_4_Where_this_module_fits_005_to_007_67"></a>Slide 4 · Where this module fits · 0:05 to 0:07</h3>
+<p class="has-line-data" data-line-start="69" data-line-end="70">Quick reminder of where we are.</p>
+<p class="has-line-data" data-line-start="71" data-line-end="72">Module 1 was the rational benchmark and where it falls short. Module 2 was the errors in our own thinking: overconfidence, anchoring, confirmation bias. Module 3 was prospect theory: people judge outcomes as gains or losses from a reference point, and losses hurt about twice as much as gains feel good.</p>
+<p class="has-line-data" data-line-start="73" data-line-end="74">This module applies Module 3 to money and prices. Here is the link to remember. Module 3 gave us the value function. Module 4 asks two new questions: which account does a gain or loss go into, and what reference price is it judged against? Without Module 3, this module would make little sense, so if the value function is not fresh in your mind, look at it again tonight.</p>
+<h3 class="code-line has-line-data" data-line-start="75" data-line-end="76"><a id="Slide_5_What_you_will_be_able_to_do_007_to_008_75"></a>Slide 5 · What you will be able to do · 0:07 to 0:08</h3>
+<p class="has-line-data" data-line-start="77" data-line-end="78">By the end of the module you should be able to do four things.</p>
+<p class="has-line-data" data-line-start="79" data-line-end="80">One: explain why money is not fungible in people’s minds, using mental accounting. Two: separate the value of a product from the value of the deal. Three: explain how reference prices, split prices and payment timing change what people pay. Four: use decoys, compromise options and assortment size, and judge when they cross the line.</p>
+<p class="has-line-data" data-line-start="81" data-line-end="82">Notice the second half of the fourth one. I do not only want you to know how to use these tools. I want you to be able to say when using them becomes manipulation.</p>
+<p class="has-line-data" data-line-start="83" data-line-end="84">Today covers the first two outcomes and most of the third. The next session covers the rest.</p>
+<h3 class="code-line has-line-data" data-line-start="85" data-line-end="86"><a id="Slide_6_Outline_008_to_010_85"></a>Slide 6 · Outline · 0:08 to 0:10</h3>
+<p class="has-line-data" data-line-start="87" data-line-end="88">Eight concepts in all.</p>
+<p class="has-line-data" data-line-start="89" data-line-end="90">The first four are about how people keep score with money: mental accounting, acquisition and transaction utility, reference prices, and partitioned pricing. Those are today.</p>
+<p class="has-line-data" data-line-start="91" data-line-end="92">The last four are about how firms design payments and menus: payment decoupling, the decoy effect, the compromise effect, and assortment design. Those are next session.</p>
+<p class="has-line-data" data-line-start="93" data-line-end="94">Every concept follows the same pattern: a definition, the theory, a real experiment, a business case, and a question for you to discuss. And the thread that links all eight is this: each one is a case of a reference point or a mental account shaping a decision.</p>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="97" data-line-end="98"><a id="The_theatre_problem_010_to_021_97"></a>The theatre problem · 0:10 to 0:21</h2>
+<h3 class="code-line has-line-data" data-line-start="99" data-line-end="100"><a id="Slide_7_Two_evenings_at_the_theatre_010_to_014_99"></a>Slide 7 · Two evenings at the theatre · 0:10 to 0:14</h3>
+<p class="has-line-data" data-line-start="101" data-line-end="102">Before any theory, a problem.</p>
+<p class="has-line-data" data-line-start="103" data-line-end="104"><em>[Split the room in two.]</em></p>
+<p class="has-line-data" data-line-start="105" data-line-end="106">Everyone on my left, read only Evening 1. Everyone on my right, read only Evening 2. Please do not read the other one. Write “yes” or “no” on your sheet. Would you buy a ticket? Thirty seconds, and do not look at your neighbour.</p>
+<p class="has-line-data" data-line-start="107" data-line-end="108"><em>[Wait 30 seconds.]</em></p>
+<p class="has-line-data" data-line-start="109" data-line-end="110">Left side, Evening 1. You lost a ₹500 note. Hands up if you would still buy a ticket.</p>
+<p class="has-line-data" data-line-start="111" data-line-end="112"><em>[Count roughly and write the share on the board.]</em></p>
+<p class="has-line-data" data-line-start="113" data-line-end="114">Right side, Evening 2. You lost the ticket you had already bought. Hands up if you would buy another one.</p>
+<p class="has-line-data" data-line-start="115" data-line-end="116"><em>[Count and write it next to the first.]</em></p>
+<p class="has-line-data" data-line-start="117" data-line-end="118"><strong>Ask:</strong> Now look at both evenings together. What is different between them?</p>
+<p class="has-line-data" data-line-start="119" data-line-end="120"><strong>Listen for:</strong> In money terms, nothing. In both evenings you are ₹500 poorer, and in both you face the same choice: pay ₹500 to see the play, or go home. Only the form of the loss is different, cash in one case, a ticket in the other.</p>
+<p class="has-line-data" data-line-start="121" data-line-end="122">So standard economics says the share of people who buy should be the same on both sides of the room. Let us see what happened when this was first tested.</p>
+<h3 class="code-line has-line-data" data-line-start="123" data-line-end="124"><a id="Slide_8_What_people_answered_014_to_017_123"></a>Slide 8 · What people answered · 0:14 to 0:17</h3>
+<p class="has-line-data" data-line-start="125" data-line-end="126">This is from Kahneman and Tversky, 1984. 88% said they would still buy a ticket after losing the cash. Only 46% would buy again after losing the ticket. The share who buy falls by almost half.</p>
+<p class="has-line-data" data-line-start="127" data-line-end="128"><em>[Compare with the numbers on the board.]</em> <em>[If the room matched:]</em> Our room shows the same pattern. <em>[If it did not:]</em> Our room is small, and this is one group; the original result has been repeated many times, with different sums and in different countries.</p>
+<p class="has-line-data" data-line-start="129" data-line-end="130">Why does this happen? People keep a mental account for the theatre trip.</p>
+<p class="has-line-data" data-line-start="131" data-line-end="132">When the cash is lost, the loss goes to a general “cash” account. The theatre account is untouched, so the play still costs ₹500.</p>
+<p class="has-line-data" data-line-start="133" data-line-end="134">When the ticket is lost, the loss goes to the theatre account. Buying a second ticket puts ₹1,000 into that account for one play. That feels too expensive for one evening, so many people go home.</p>
+<p class="has-line-data" data-line-start="135" data-line-end="136">A note on the original: it used a $10 ticket and a $10 bill, with students in the United States. I have put it in rupees.</p>
+<h3 class="code-line has-line-data" data-line-start="137" data-line-end="138"><a id="Slide_9_The_question_this_module_answers_017_to_019_137"></a>Slide 9 · The question this module answers · 0:17 to 0:19</h3>
+<p class="has-line-data" data-line-start="139" data-line-end="140">So here is the question of the whole module: why is a rupee not always a rupee?</p>
+<p class="has-line-data" data-line-start="141" data-line-end="142">In both evenings you are ₹500 poorer. People keep money in mental accounts, and the lost ticket was charged to the theatre account.</p>
+<p class="has-line-data" data-line-start="143" data-line-end="144">Now think like a firm. If customers sort money into accounts, a firm can choose which account its price lands in. A gift card puts money in a “treat” account, so it is spent more freely. A subscription puts the cost in a monthly bills account, so each use feels free. A bonus feels like extra money, so more of it is spent.</p>
+<p class="has-line-data" data-line-start="145" data-line-end="146">And notice the last line on the slide: “where it crosses the line.” We will keep asking when using these effects stops being good design and becomes manipulation. It comes back at the end of the next session as the honesty test.</p>
+<h3 class="code-line has-line-data" data-line-start="147" data-line-end="148"><a id="Slide_10_The_link_to_Module_3_019_to_020_147"></a>Slide 10 · The link to Module 3 · 0:19 to 0:20</h3>
+<p class="has-line-data" data-line-start="149" data-line-end="150">Two steps.</p>
+<p class="has-line-data" data-line-start="151" data-line-end="152">Step one: mental accounting decides which account a gain or a loss goes into. The lost ticket goes into the theatre account.</p>
+<p class="has-line-data" data-line-start="153" data-line-end="154">Step two: the value function from Module 3 decides how it feels. It is judged as a gain or loss from a reference point, and losses weigh about twice as much as gains.</p>
+<p class="has-line-data" data-line-start="155" data-line-end="156">Three things return from Module 3. Reference points, which today become reference prices. Loss aversion, because paying feels like a loss. And Thaler’s four rules for segregating and integrating outcomes, which explain why firms bundle costs together and split bonuses apart.</p>
+<p class="has-line-data" data-line-start="157" data-line-end="158">So mental accounting is not a separate theory. It is prospect theory applied to how we label and group money.</p>
+<h3 class="code-line has-line-data" data-line-start="159" data-line-end="160"><a id="Slide_11_Eight_concepts_020_to_021_159"></a>Slide 11 · Eight concepts · 0:20 to 0:21</h3>
+<p class="has-line-data" data-line-start="161" data-line-end="162">Here is how each concept will run: a definition with its original author; the theory, often a small table or formula; a real experiment, usually in the field or with real money; a business case; and a question for you.</p>
+<p class="has-line-data" data-line-start="163" data-line-end="164">Where the evidence is weak or mixed, I will say so. You will see two such cautions in the next session.</p>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="167" data-line-end="168"><a id="Concept_1_Mental_accounting_021_to_040_167"></a>Concept 1: Mental accounting · 0:21 to 0:40</h2>
+<h3 class="code-line has-line-data" data-line-start="169" data-line-end="170"><a id="Slide_12_Concept_1_definition_021_to_024_169"></a>Slide 12 · Concept 1: definition · 0:21 to 0:24</h3>
+<p class="has-line-data" data-line-start="171" data-line-end="172">Richard Thaler defined mental accounting as the set of mental operations people use to organise, evaluate and keep track of money. Thaler developed the idea from 1980 onwards and won the Nobel Prize in Economics in 2017.</p>
+<p class="has-line-data" data-line-start="173" data-line-end="174">In economics, money is fungible. A rupee won in a lottery buys the same rice as a rupee earned at work. In our heads, it is not. We label money in two ways.</p>
+<p class="has-line-data" data-line-start="175" data-line-end="176">By source: salary feels like hard-earned money. A bonus, a gift or a win feels like free money, and is spent more easily.</p>
+<p class="has-line-data" data-line-start="177" data-line-end="178">By use: we keep budgets for rent, food, fun and savings, and we do not like to move money between them.</p>
+<p class="has-line-data" data-line-start="179" data-line-end="180"><strong>Ask:</strong> Here is a common one. A person keeps savings in a fixed deposit earning 7%, while carrying a credit card balance at 36%. What should they do?</p>
+<p class="has-line-data" data-line-start="181" data-line-end="182"><strong>Listen for:</strong> Pay off the card. In pure money terms, every rupee moved from the deposit to the card saves 29 percentage points of interest. People still do not do it, because the fixed deposit is labelled “savings” and they do not want to touch it.</p>
+<p class="has-line-data" data-line-start="183" data-line-end="184">Another: people spend a tax refund on a holiday, but would never take the same sum out of savings for that holiday.</p>
+<h3 class="code-line has-line-data" data-line-start="185" data-line-end="186"><a id="Slide_13_Mental_accounting_the_theory_024_to_027_185"></a>Slide 13 · Mental accounting: the theory · 0:24 to 0:27</h3>
+<p class="has-line-data" data-line-start="187" data-line-end="188">Thaler describes three parts.</p>
+<p class="has-line-data" data-line-start="189" data-line-end="190">First, coding outcomes. Each gain or loss is judged with the value function from Module 3. A loss of ₹500 hurts more than a gain of ₹500 pleases.</p>
+<p class="has-line-data" data-line-start="191" data-line-end="192">Second, assigning to accounts. Money is put into labelled budgets: rent, food, fun, savings. Each has its own limit. When the fun account is empty, people stop spending on fun, even if there is money elsewhere.</p>
+<p class="has-line-data" data-line-start="193" data-line-end="194">Third, balancing accounts. Accounts are opened and closed over a period: a day, a week, a month, a trip. A taxi driver with a daily income target stops early on a busy day, because the daily account is full. A tourist who has “already spent the holiday budget” refuses a cheap but good meal on the last day.</p>
+<p class="has-line-data" data-line-start="195" data-line-end="196"><strong>Ask:</strong> Give me one mental account you keep yourself.</p>
+<p class="has-line-data" data-line-start="197" data-line-end="198"><em>[Take two or three answers: a monthly “eating out” limit, a festival budget, a separate account for rent.]</em></p>
+<p class="has-line-data" data-line-start="199" data-line-end="200">For a firm, this matters because the period and the labels change decisions. If you know which account a purchase falls in, and when that account closes, you can predict how customers will respond.</p>
+<h3 class="code-line has-line-data" data-line-start="201" data-line-end="202"><a id="Slide_14_Standard_economics_against_mental_accounting_027_to_029_201"></a>Slide 14 · Standard economics against mental accounting · 0:27 to 0:29</h3>
+<p class="has-line-data" data-line-start="203" data-line-end="204">The two views side by side.</p>
+<p class="has-line-data" data-line-start="205" data-line-end="206">Standard economics: money is fungible. If income rises by ₹10,000, spending should rise by the same amount, whatever the source.</p>
+<p class="has-line-data" data-line-start="207" data-line-end="208">Mental accounting: money is labelled. Two people each get an extra ₹10,000 this month. One gets it as a salary increase, and most of it goes to bills and savings. The other gets it as a festival bonus, and more of it goes to clothes, gifts or a trip. Same total wealth, different spending.</p>
+<p class="has-line-data" data-line-start="209" data-line-end="210">For managers, the point is that labels are cheap to change. A firm can change how customers spend just by changing what a payment is called.</p>
+<p class="has-line-data" data-line-start="211" data-line-end="212"><em>[Before moving on, ask for a prediction.]</em></p>
+<p class="has-line-data" data-line-start="213" data-line-end="214"><strong>Ask:</strong> Here is the next experiment. Students are given $25 in cash. One group is told it is a “rebate”. The other is told the same $25 is a “bonus”. Then they can buy snacks and office items. Which group spends more, and how much more?</p>
+<p class="has-line-data" data-line-start="215" data-line-end="216"><em>[Take two guesses, then move on.]</em></p>
+<h3 class="code-line has-line-data" data-line-start="217" data-line-end="218"><a id="Slide_15_Mental_accounting_an_experiment_029_to_032_217"></a>Slide 15 · Mental accounting: an experiment · 0:29 to 0:32</h3>
+<p class="has-line-data" data-line-start="219" data-line-end="220">This is Epley, Mak and Idson, 2006.</p>
+<p class="has-line-data" data-line-start="221" data-line-end="222">The rebate group spent on average $2.43. The bonus group spent $11.16. That is about 4.6 times as much.</p>
+<p class="has-line-data" data-line-start="223" data-line-end="224">Why is this strong evidence? The money was real. The amount was the same. People were assigned to groups at random. Only the word changed. So the word caused the difference.</p>
+<p class="has-line-data" data-line-start="225" data-line-end="226">The study came out of a real policy question. In 2001 the US government sent households tax rebates and wanted them spent, to support the economy. The research suggests that calling the payment a “bonus” would have raised spending.</p>
+<h3 class="code-line has-line-data" data-line-start="227" data-line-end="228"><a id="Slide_16_What_the_experiment_shows_032_to_034_227"></a>Slide 16 · What the experiment shows · 0:32 to 0:34</h3>
+<p class="has-line-data" data-line-start="229" data-line-end="230">The label decides the account.</p>
+<p class="has-line-data" data-line-start="231" data-line-end="232">A “rebate” feels like your own money coming back. It returns you to where you were before. So it goes into the savings account, and most of it is kept.</p>
+<p class="has-line-data" data-line-start="233" data-line-end="234">A “bonus” feels like extra money on top. It is a gain. So it goes into the spending account, and more of it is spent.</p>
+<p class="has-line-data" data-line-start="235" data-line-end="236">In Module 3 language: a rebate is coded as a return to the reference point. A bonus is coded as a gain above it. The reference point decides the account, and the account decides the spending.</p>
+<p class="has-line-data" data-line-start="237" data-line-end="238">Business uses: cashback credited as “bonus” wallet money tends to be spent quickly on the same platform. An employer who calls a payment a “performance bonus” rather than a “salary arrear” changes how staff use it. And a government that wants people to spend during a slowdown should call a transfer a bonus, not a refund.</p>
+<h3 class="code-line has-line-data" data-line-start="239" data-line-end="240"><a id="Slide_17_Business_case_cheaper_petrol_more_premium_petrol_034_to_037_239"></a>Slide 17 · Business case: cheaper petrol, more premium petrol · 0:34 to 0:37</h3>
+<p class="has-line-data" data-line-start="241" data-line-end="242">Now the same idea with real purchases at large scale. Hastings and Shapiro, 2013, in the Quarterly Journal of Economics.</p>
+<p class="has-line-data" data-line-start="243" data-line-end="244">They used loyalty card records of 61,494 US households. In the US, petrol comes in three grades: regular, midgrade and premium. For most cars, premium gives no real benefit.</p>
+<p class="has-line-data" data-line-start="245" data-line-end="246">The puzzle: in autumn 2008 the US was in a deep recession. Petrol prices fell sharply. Households cut spending almost everywhere. Yet their share of midgrade and premium petrol rose by almost 4 percentage points.</p>
+<p class="has-line-data" data-line-start="247" data-line-end="248">Standard economics says cheaper petrol makes a household slightly richer, and that small income effect should cause only a very small switch to premium. The switch they found was far larger. And it worked in reverse too: when petrol prices rose, households moved to regular far more than income could explain.</p>
+<p class="has-line-data" data-line-start="249" data-line-end="250">Households treat “petrol money” as its own account.</p>
+<h3 class="code-line has-line-data" data-line-start="251" data-line-end="252"><a id="Slide_18_Discussion_037_to_040_251"></a>Slide 18 · Discussion · 0:37 to 0:40</h3>
+<p class="has-line-data" data-line-start="253" data-line-end="254"><em>[Read the question aloud. Give pairs one minute, then take two or three answers.]</em></p>
+<p class="has-line-data" data-line-start="255" data-line-end="256">Why would a household in a recession buy more premium petrol when petrol becomes cheaper? And where else is money labelled this way in a business?</p>
+<p class="has-line-data" data-line-start="257" data-line-end="258"><strong>Listen for:</strong> The household has a monthly petrol budget. When petrol gets cheaper, the same budget buys the usual litres and leaves money over inside that account. That leftover money is not moved to food or rent. It stays labelled “petrol”, so it buys a better grade of petrol. A rational household in a recession would move the saving to where it matters most, such as food or debt.</p>
+<p class="has-line-data" data-line-start="259" data-line-end="260"><strong>Business examples to draw out:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="261" data-line-end="262">Department budgets. A team that underspends its travel budget often spends the rest before year end rather than return it, because the money is labelled “travel”.</li>
+<li class="has-line-data" data-line-start="262" data-line-end="263">Gift cards and app wallets. Wallet money is spent more freely than cash, often on items the buyer would not have chosen.</li>
+<li class="has-line-data" data-line-start="263" data-line-end="264">Bonuses and refunds. A tax refund or festival bonus goes on treats, while salary goes on bills.</li>
+<li class="has-line-data" data-line-start="264" data-line-end="266">Employer fuel and meal cards. Employees treat them as separate money, even though the employer could pay the same amount as salary.</li>
+</ul>
+<p class="has-line-data" data-line-start="266" data-line-end="267"><em>[Close the concept.]</em> So that is Concept 1: money is labelled, and the label changes what it is spent on.</p>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="270" data-line-end="271"><a id="Concept_2_Acquisition_and_transaction_utility_040_to_058_270"></a>Concept 2: Acquisition and transaction utility · 0:40 to 0:58</h2>
+<h3 class="code-line has-line-data" data-line-start="272" data-line-end="273"><a id="Slide_19_Concept_2_definition_040_to_043_272"></a>Slide 19 · Concept 2: definition · 0:40 to 0:43</h3>
+<p class="has-line-data" data-line-start="274" data-line-end="275">Thaler, 1985, split the value of a purchase into two parts.</p>
+<p class="has-line-data" data-line-start="276" data-line-end="277">Acquisition utility is the value of the good to you minus the price paid. It is what economists call consumer surplus. A jacket is worth ₹3,000 to you and costs ₹2,000: acquisition utility is ₹1,000.</p>
+<p class="has-line-data" data-line-start="278" data-line-end="279">Transaction utility is the pleasure or pain of the deal itself: the reference price minus the price paid. You expected the jacket to cost ₹2,500 and it costs ₹2,000: transaction utility is ₹500. You feel you got a good deal.</p>
+<p class="has-line-data" data-line-start="280" data-line-end="281">So we buy the product, and we also “buy” the feeling of a good deal or a bad deal.</p>
+<p class="has-line-data" data-line-start="282" data-line-end="283">This explains two things you have all seen. People buy things they do not need because the deal is too good to miss: transaction utility is high, acquisition utility is low. And people refuse things they value because the price feels unfair: transaction utility is negative, and it outweighs acquisition utility. Sales, coupons and “was” prices work mainly through transaction utility.</p>
+<h3 class="code-line has-line-data" data-line-start="284" data-line-end="285"><a id="Slide_20_The_theory_as_formulas_043_to_046_284"></a>Slide 20 · The theory as formulas · 0:43 to 0:46</h3>
+<p class="has-line-data" data-line-start="286" data-line-end="287">Two formulas. Acquisition utility is V minus p. Transaction utility is p-star minus p. V is the value of the good to you, p is the price you pay, and p-star is the reference price: what you think it should cost here. Thaler adds the two together for the total value of the purchase.</p>
+<p class="has-line-data" data-line-start="288" data-line-end="289"><em>[Write on the board and ask the class to work it out.]</em></p>
+<p class="has-line-data" data-line-start="290" data-line-end="291">A pair of shoes is worth ₹4,000 to you. The usual price is ₹3,500. Today it is on sale at ₹3,000.</p>
+<p class="has-line-data" data-line-start="292" data-line-end="293"><strong>Ask:</strong> Acquisition utility? Transaction utility?</p>
+<p class="has-line-data" data-line-start="294" data-line-end="295"><strong>Listen for:</strong> Acquisition utility is 4,000 minus 3,000, so ₹1,000. Transaction utility is 3,500 minus 3,000, so ₹500.</p>
+<p class="has-line-data" data-line-start="296" data-line-end="297">Now change one thing. Suppose the shop simply charged ₹3,000 all year. The reference price becomes ₹3,000, so transaction utility is zero. Same shoes, same price, less pleasure. Hold on to that; it is exactly what one large US retailer discovered, in a few minutes.</p>
+<p class="has-line-data" data-line-start="298" data-line-end="299">Where does p-star come from? The seller, the setting, past prices and printed “was” prices. That is Concept 3.</p>
+<p class="has-line-data" data-line-start="300" data-line-end="301"><em>[Before moving on, run a quick prediction.]</em></p>
+<p class="has-line-data" data-line-start="302" data-line-end="303">Imagine you are lying on a hot beach. A friend offers to fetch you a cold bottle of your favourite drink, and asks the most you would pay. Left side of the room: it will come from a fancy resort hotel. Right side: it will come from a small, run-down grocery store. Write down the most you would pay, in rupees.</p>
+<p class="has-line-data" data-line-start="304" data-line-end="305"><em>[Collect a few numbers from each side and write them on the board.]</em></p>
+<h3 class="code-line has-line-data" data-line-start="306" data-line-end="307"><a id="Slide_21_Beer_on_the_beach_046_to_049_306"></a>Slide 21 · Beer on the beach · 0:46 to 0:49</h3>
+<p class="has-line-data" data-line-start="308" data-line-end="309">This is Thaler’s 1985 “beer on the beach” study.</p>
+<p class="has-line-data" data-line-start="310" data-line-end="311">From the resort hotel, the median answer was $2.65. From the grocery store, $1.50.</p>
+<p class="has-line-data" data-line-start="312" data-line-end="313"><em>[Compare with the board.]</em></p>
+<p class="has-line-data" data-line-start="314" data-line-end="315">Why is this striking? The beer is the same. It is drunk on the same beach. You never enter the hotel or the shop, so there is no ambience to enjoy. Acquisition utility should be the same in both cases. Yet people would pay about 75% more if the seller is a resort.</p>
+<p class="has-line-data" data-line-start="316" data-line-end="317">What changed is the reference price. People think a resort is allowed to charge more. A high price there feels fair. The same price at a grocery store feels like a rip-off.</p>
+<p class="has-line-data" data-line-start="318" data-line-end="319">One note: these figures are from the early 1980s, so the prices look low. What matters is the gap.</p>
+<h3 class="code-line has-line-data" data-line-start="320" data-line-end="321"><a id="Slide_22_What_the_beer_shows_049_to_051_320"></a>Slide 22 · What the beer shows · 0:49 to 0:51</h3>
+<p class="has-line-data" data-line-start="322" data-line-end="323">Same beer, same beach, different reference price.</p>
+<p class="has-line-data" data-line-start="324" data-line-end="325">At a price of $2.50: from the resort, p-star minus p is about zero or positive, so the deal feels fair. From the grocery store, p-star minus p is negative, so it feels like a rip-off. People refuse to pay the grocery store a price they would happily pay the resort.</p>
+<p class="has-line-data" data-line-start="326" data-line-end="327">Three business lessons.</p>
+<p class="has-line-data" data-line-start="328" data-line-end="329">Context sets the fair price. Airports, cinemas and five-star hotels can charge more for the same bottle of water, because buyers expect it.</p>
+<p class="has-line-data" data-line-start="330" data-line-end="331">A low-cost seller cannot easily charge high prices, even for the same product, because buyers judge it against a low reference price.</p>
+<p class="has-line-data" data-line-start="332" data-line-end="333">And firms invest in setting, in store design and brand image, partly to raise the reference price.</p>
+<h3 class="code-line has-line-data" data-line-start="334" data-line-end="335"><a id="Slide_23_A_replication_051_to_053_334"></a>Slide 23 · A replication · 0:51 to 0:53</h3>
+<p class="has-line-data" data-line-start="336" data-line-end="337">The original study is from the 1980s with a small sample. So it matters that Shah, Shafir and Mullainathan repeated it in 2015, in Psychological Science.</p>
+<p class="has-line-data" data-line-start="338" data-line-end="339">Higher-income participants showed the classic effect: an average of $6.09 at the resort against $4.21 at the grocery store.</p>
+<p class="has-line-data" data-line-start="340" data-line-end="341">Lower-income participants would pay about the same in both places.</p>
+<p class="has-line-data" data-line-start="342" data-line-end="343">Why? The authors argue that scarcity changes how people think about value. When money is tight, people judge a price against what else the money could buy: a meal, a bus fare, part of a bill. That trade-off is the same whoever the seller is.</p>
+<p class="has-line-data" data-line-start="344" data-line-end="345">Two lessons. The effect replicates for people who are not under financial pressure. And it is not universal. So price framing tricks may work less well with price-sensitive customers who think hard about trade-offs.</p>
+<p class="has-line-data" data-line-start="346" data-line-end="347"><em>[Before moving on, set up the next case and ask. Slide 24 shows the answer.]</em></p>
+<p class="has-line-data" data-line-start="348" data-line-end="349">J.C. Penney is a large US department store chain. Before 2012 it ran constant sales and coupons; almost nothing sold at full price. In 2012 a new CEO, Ron Johnson, who had built Apple’s retail stores, cut regular prices permanently by about 40%. He removed some 600 sales and coupon events a year and replaced them with everyday “fair” prices. Honest pricing, no games.</p>
+<p class="has-line-data" data-line-start="350" data-line-end="351"><strong>Ask:</strong> Prices are 40% lower. What happens to sales?</p>
+<p class="has-line-data" data-line-start="352" data-line-end="353"><em>[Take a show of hands: up, same, down. Then move on.]</em></p>
+<h3 class="code-line has-line-data" data-line-start="354" data-line-end="355"><a id="Slide_24_Business_case_JC_Penney_053_to_055_354"></a>Slide 24 · Business case: J.C. Penney · 0:53 to 0:55</h3>
+<p class="has-line-data" data-line-start="356" data-line-end="357">In fiscal 2012, sales fell 24.8% to $12.985 billion. Comparable-store sales fell 25.2%. The company lost $985 million. Johnson called the pricing policy a mistake. Coupons came back, and he was replaced in April 2013, about 17 months after he started.</p>
+<h3 class="code-line has-line-data" data-line-start="358" data-line-end="359"><a id="Slide_25_Discussion_055_to_058_358"></a>Slide 25 · Discussion · 0:55 to 0:58</h3>
+<p class="has-line-data" data-line-start="360" data-line-end="361"><em>[Pairs for one minute, then take answers.]</em></p>
+<p class="has-line-data" data-line-start="362" data-line-end="363">J.C. Penney’s prices were lower. Why did customers leave? And when does chasing deals hurt the customer?</p>
+<p class="has-line-data" data-line-start="364" data-line-end="365"><strong>Listen for:</strong> J.C. Penney raised acquisition utility but removed transaction utility. Lower prices raised value minus price. But coupons and “was” prices had given shoppers a high reference price, so every purchase felt like a win. With everyday fair prices, there was no reference price to beat, so no feeling of a deal. Customers were not only buying shirts. They were buying the pleasure of a bargain, and rivals such as Kohl’s and Macy’s still sold that pleasure.</p>
+<p class="has-line-data" data-line-start="366" data-line-end="367">Link it back to the shoes: ₹3,000 all year gives zero transaction utility.</p>
+<p class="has-line-data" data-line-start="368" data-line-end="369"><strong>When chasing deals hurts the customer:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="370" data-line-end="371">They buy things they do not need because the discount feels good.</li>
+<li class="has-line-data" data-line-start="371" data-line-end="372">The “was” price is inflated, so the deal is not real.</li>
+<li class="has-line-data" data-line-start="372" data-line-end="373">They spend time and fuel travelling to a sale that saves less than it costs.</li>
+<li class="has-line-data" data-line-start="373" data-line-end="375">They choose a worse product because it is on offer.</li>
+</ul>
+<p class="has-line-data" data-line-start="375" data-line-end="376">Transaction utility is a real feeling, but it can lead people to pay for the deal rather than the product.</p>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="379" data-line-end="380"><a id="Concept_3_Reference_prices_058_to_112_379"></a>Concept 3: Reference prices · 0:58 to 1:12</h2>
+<h3 class="code-line has-line-data" data-line-start="381" data-line-end="382"><a id="Slide_26_Concept_3_definition_058_to_100_381"></a>Slide 26 · Concept 3: definition · 0:58 to 1:00</h3>
+<p class="has-line-data" data-line-start="383" data-line-end="384">A reference price is the price a buyer uses to judge whether a price is high or low. It is the p-star from Concept 2.</p>
+<p class="has-line-data" data-line-start="385" data-line-end="386">It comes in two kinds. Internal: held in memory, such as the last price paid, the usual price, or what the buyer thinks is fair. External: shown at the point of sale, such as an MRP, a “was” price, a competitor’s price or a price-match promise.</p>
+<p class="has-line-data" data-line-start="387" data-line-end="388">In Module 3 terms, it is a reference point for prices. Paying more than the reference price feels like a loss, and paying less feels like a gain. Because losses weigh more, a price above the reference price is resisted strongly.</p>
+<p class="has-line-data" data-line-start="389" data-line-end="390">Buyers rarely know the true value of a product. The reference price fills that gap, and firms can shape it.</p>
+<h3 class="code-line has-line-data" data-line-start="391" data-line-end="392"><a id="Slide_27_Where_buyers_get_their_reference_price_100_to_102_391"></a>Slide 27 · Where buyers get their reference price · 1:00 to 1:02</h3>
+<p class="has-line-data" data-line-start="393" data-line-end="394">Four sources.</p>
+<p class="has-line-data" data-line-start="395" data-line-end="396">Internal, the last price paid: “Tea was ₹15 last week.” If it is ₹20 today it feels expensive, even if ₹20 is normal elsewhere.</p>
+<p class="has-line-data" data-line-start="397" data-line-end="398">Internal, the usual or fair price: “A haircut should be ₹200.” This comes from experience and from what others pay.</p>
+<p class="has-line-data" data-line-start="399" data-line-end="400">External, a printed or “was” price: “MRP ₹2,999, now ₹1,499.” The printed number becomes the reference, so ₹1,499 feels like a ₹1,500 saving, whether or not anyone ever paid ₹2,999.</p>
+<p class="has-line-data" data-line-start="401" data-line-end="402">External, a competitor’s price: the same phone on another site. Comparison sites and price-match promises make this very easy to find.</p>
+<p class="has-line-data" data-line-start="403" data-line-end="404">For managers: internal references are hard to change in the short run. External ones are easy to change, which is why firms use them so often, and also where the risk of misleading customers is highest.</p>
+<p class="has-line-data" data-line-start="405" data-line-end="406">In India the MRP is printed by law on packaged goods. It is meant to be a maximum price, but it also works as an external reference price. Many sellers offer “discounts” on MRPs that are set high.</p>
+<p class="has-line-data" data-line-start="407" data-line-end="408"><strong>Ask:</strong> Quick test. What does a litre of milk cost? <em>[Most will know.]</em> A tube of toothpaste? <em>[Fewer.]</em> A phone charger? A pair of running shoes? <em>[Very few.]</em></p>
+<h3 class="code-line has-line-data" data-line-start="409" data-line-end="410"><a id="Slide_28_Why_cues_work_102_to_105_409"></a>Slide 28 · Why cues work · 1:02 to 1:05</h3>
+<p class="has-line-data" data-line-start="411" data-line-end="412">That is the point of Anderson and Simester’s 2003 Harvard Business Review article, “Mind Your Pricing Cues.”</p>
+<p class="has-line-data" data-line-start="413" data-line-end="414">Most shoppers cannot recall the prices of most items they buy, even ones bought recently. They know a few key prices, like milk or petrol, and not much else.</p>
+<p class="has-line-data" data-line-start="415" data-line-end="416">So they look for signals: a “Sale” sign, a price ending in 9 such as ₹499, a price-match promise, a “was” price next to the current price.</p>
+<p class="has-line-data" data-line-start="417" data-line-end="418">Why trust these? Because on average they are informative. Shops usually do put sale signs on discounted items. So trusting the cue is a sensible shortcut.</p>
+<p class="has-line-data" data-line-start="419" data-line-end="420">The risk is that a cue can be used even when the price is not good. The buyer trusts the signal and does not check. The next two slides test two cues with real field experiments.</p>
+<h3 class="code-line has-line-data" data-line-start="421" data-line-end="422"><a id="Slide_29_Price_endings_105_to_107_421"></a>Slide 29 · Price endings · 1:05 to 1:07</h3>
+<p class="has-line-data" data-line-start="423" data-line-end="424">Anderson and Simester, 2003, three field experiments.</p>
+<p class="has-line-data" data-line-start="425" data-line-end="426">A US mail-order catalogue retailer printed different versions of its catalogue and sent them to random groups of customers. The same item was shown at a price ending in 9, such as $39, or at a nearby price, such as $34 or $44.</p>
+<p class="has-line-data" data-line-start="427" data-line-end="428">A 9 ending raised demand in all three experiments. In some tests, items at $39 sold more than the same items at $34, even though $34 is cheaper.</p>
+<p class="has-line-data" data-line-start="429" data-line-end="430">The twist: the effect was stronger for new items than for items the retailer had sold in earlier years. Customers know less about new items, so they have no internal reference price and lean more on cues.</p>
+<p class="has-line-data" data-line-start="431" data-line-end="432">Because customers were randomly assigned, the difference was caused by the price ending, not by anything else.</p>
+<p class="has-line-data" data-line-start="433" data-line-end="434">For managers: price cues matter most where customers are least informed: new products, rare purchases and complex products.</p>
+<h3 class="code-line has-line-data" data-line-start="435" data-line-end="436"><a id="Slide_30_The_power_of_a_Sale_sign_107_to_109_435"></a>Slide 30 · The power of a “Sale” sign · 1:07 to 1:09</h3>
+<p class="has-line-data" data-line-start="437" data-line-end="438">Anderson and Simester again, 2001, in Marketing Science. A women’s clothing catalogue and grocery stores varied which items carried “Sale” signs.</p>
+<p class="has-line-data" data-line-start="439" data-line-end="440">Sale signs raised demand, in some cases by more than 50%, even when the price itself did not change.</p>
+<p class="has-line-data" data-line-start="441" data-line-end="442">But there was a limit. Signs worked less well as more items carried them. Total category sales were highest when some, but not all, products had signs.</p>
+<p class="has-line-data" data-line-start="443" data-line-end="444">Why? A sale sign works because it is a signal. On a few items it says, “this one is a good price.” On every item, it says nothing, and buyers start to doubt the store. Price cues are a shared resource. Overuse destroys their value.</p>
+<h3 class="code-line has-line-data" data-line-start="445" data-line-end="446"><a id="Slide_31_Discussion_109_to_112_445"></a>Slide 31 · Discussion · 1:09 to 1:12</h3>
+<p class="has-line-data" data-line-start="447" data-line-end="448"><em>[Pairs for one minute, then take answers.]</em></p>
+<p class="has-line-data" data-line-start="449" data-line-end="450">If a “Sale” sign alone raises demand, why not put one on every product? And when does an MRP or a “was” price become a false reference price?</p>
+<p class="has-line-data" data-line-start="451" data-line-end="452"><strong>Listen for:</strong> A sale sign carries information. If every product has one, it no longer tells shoppers anything. Anderson and Simester found exactly that: signs worked less well as more items carried them, and category sales peaked when only some items had signs. Overuse also damages trust in the store.</p>
+<p class="has-line-data" data-line-start="453" data-line-end="454"><strong>When a reference price becomes false:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="455" data-line-end="456">The “was” price was never actually charged, or was charged only for a few days to set up the discount.</li>
+<li class="has-line-data" data-line-start="456" data-line-end="457">The MRP is set far above any price the product ever sells at, so every sale looks like a big discount.</li>
+<li class="has-line-data" data-line-start="457" data-line-end="459">“Limited time” offers run all year.</li>
+</ul>
+<p class="has-line-data" data-line-start="459" data-line-end="460">The CCPA guidelines of 2023 list false urgency and misleading price claims among dark patterns. A useful test: would the shopper feel cheated if they learnt how the reference price was set?</p>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="463" data-line-end="464"><a id="Concept_4_Partitioned_pricing_112_to_127_463"></a>Concept 4: Partitioned pricing · 1:12 to 1:27</h2>
+<h3 class="code-line has-line-data" data-line-start="465" data-line-end="466"><a id="Slide_32_Concept_4_definition_112_to_114_465"></a>Slide 32 · Concept 4: definition · 1:12 to 1:14</h3>
+<p class="has-line-data" data-line-start="467" data-line-end="468">Partitioned pricing splits one price into a base price and one or more mandatory charges, such as delivery, packaging or a platform fee.</p>
+<p class="has-line-data" data-line-start="469" data-line-end="470">Food delivery: food price plus delivery fee plus platform fee plus packaging. Airline tickets: base fare plus taxes plus convenience fee plus seat selection. Hotels: room rate plus a “resort fee”.</p>
+<p class="has-line-data" data-line-start="471" data-line-end="472"><strong>Ask:</strong> Think of your last food delivery order. What did the menu price say, and what did you actually pay?</p>
+<p class="has-line-data" data-line-start="473" data-line-end="474"><em>[Take one or two answers.]</em></p>
+<p class="has-line-data" data-line-start="475" data-line-end="476">When the extra charges appear only step by step, at checkout, after the buyer has already decided, it is called drip pricing. That is the more harmful form. Partitioned pricing shows all the parts; drip pricing hides some until late. Both raise demand, and drip pricing raises it most. India’s CCPA lists drip pricing as a dark pattern.</p>
+<h3 class="code-line has-line-data" data-line-start="477" data-line-end="478"><a id="Slide_33_Partitioned_pricing_the_theory_114_to_116_477"></a>Slide 33 · Partitioned pricing: the theory · 1:14 to 1:16</h3>
+<p class="has-line-data" data-line-start="479" data-line-end="480">The first study was Morwitz, Greenleaf and Johnson, 1998.</p>
+<p class="has-line-data" data-line-start="481" data-line-end="482">Buyers anchor on the base price, the first and biggest number they see. They do not add the surcharges fully. So they recall a lower total cost than they paid, and demand is higher than with one all-in price of the same total.</p>
+<p class="has-line-data" data-line-start="483" data-line-end="484">Now a puzzle from Module 3. Thaler’s second hedonic editing rule says people prefer losses combined. One payment of ₹1,180 should hurt less than ₹1,000 plus ₹180. So why does splitting the price help the seller?</p>
+<p class="has-line-data" data-line-start="485" data-line-end="486">The answer is attention. The editing rules describe how people feel when they see all the numbers clearly. Partitioned pricing works through attention and anchoring. The first number becomes the anchor. Later numbers get less attention and less weight, and the buyer never fully adds them up.</p>
+<p class="has-line-data" data-line-start="487" data-line-end="488">So splitting a price can raise demand, but only because customers underestimate the total. If they later notice, they may feel cheated.</p>
+<h3 class="code-line has-line-data" data-line-start="489" data-line-end="490"><a id="Slide_34_A_simple_model_116_to_119_489"></a>Slide 34 · A simple model · 1:16 to 1:19</h3>
+<p class="has-line-data" data-line-start="491" data-line-end="492">Let us put a number on “people do not notice.”</p>
+<p class="has-line-data" data-line-start="493" data-line-end="494">In many US states, shelf prices do not include sales tax; it is added at the till. Here the shelf price is $10.00 and the tax is 7.375%. The price paid is 10 times 1.07375, which is $10.74. So the tax is about 74 cents.</p>
+<p class="has-line-data" data-line-start="495" data-line-end="496">The price felt is 10 plus w times 0.74, where w is the weight shoppers give the tax, between 0 and 1.</p>
+<p class="has-line-data" data-line-start="497" data-line-end="498"><em>[Write the three cases on the board.]</em></p>
+<p class="has-line-data" data-line-start="499" data-line-end="500"><strong>Ask:</strong> If w is 1, what price do shoppers react to? If w is 0? If w is half?</p>
+<p class="has-line-data" data-line-start="501" data-line-end="502"><strong>Listen for:</strong> w of 1 means they fully notice: $10.74. w of 0 means they ignore it: $10.00. w of half means about $10.37.</p>
+<p class="has-line-data" data-line-start="503" data-line-end="504">If w is small, shoppers react as if the price were close to $10. If the store showed the tax-inclusive price on the shelf, w would become 1 and demand would fall. That is a prediction we can test, and someone did.</p>
+<h3 class="code-line has-line-data" data-line-start="505" data-line-end="506"><a id="Slide_35_An_experiment_119_to_122_505"></a>Slide 35 · An experiment · 1:19 to 1:22</h3>
+<p class="has-line-data" data-line-start="507" data-line-end="508">Chetty, Looney and Kroft, 2009, in the American Economic Review.</p>
+<p class="has-line-data" data-line-start="509" data-line-end="510">A large US grocery store, where shelf prices exclude the 7.375% sales tax. For three weeks in 2006, the store put new tags on 750 taxed products in some aisles, such as cosmetics and hair care. The tags showed the price with tax included, next to the usual price.</p>
+<p class="has-line-data" data-line-start="511" data-line-end="512">Demand for those products fell by about 8%, compared with the same products in nearby stores and with other products in the same store.</p>
+<p class="has-line-data" data-line-start="513" data-line-end="514">The tax was always charged. Nothing about the actual price changed. Only its visibility changed, and sales fell 8%. So before the change, shoppers had been under-reacting to a cost they could not see. Their estimate implies that shoppers gave the tax well under half the weight of the shelf price.</p>
+<p class="has-line-data" data-line-start="515" data-line-end="516">It matters for tax policy too: taxes shown on the shelf affect demand more than taxes added at the till.</p>
+<h3 class="code-line has-line-data" data-line-start="517" data-line-end="518"><a id="Slide_36_Business_case_StubHub_122_to_124_517"></a>Slide 36 · Business case: StubHub · 1:22 to 1:24</h3>
+<p class="has-line-data" data-line-start="519" data-line-end="520">StubHub is an online ticket resale platform. Blake, Moshary, Sweeney and Tadelis studied it in Marketing Science, 2021.</p>
+<p class="has-line-data" data-line-start="521" data-line-end="522">In 2015 StubHub showed half of its US users ticket prices without fees. Fees of about 15% plus delivery appeared only at checkout. The other half saw the full price from the start.</p>
+<p class="has-line-data" data-line-start="523" data-line-end="524">Buyers who saw fees late spent about 21% more, were 14% more likely to complete a purchase, and chose more expensive seats.</p>
+<p class="has-line-data" data-line-start="525" data-line-end="526">Why? They compared seats using the lower, fee-free prices and moved up to seats that looked affordable. When the fees appeared at checkout, they had already chosen, and most went ahead.</p>
+<p class="has-line-data" data-line-start="527" data-line-end="528">StubHub then moved the whole site to fees at checkout. This was a randomised experiment by the firm itself on millions of users, so it shows the true size of the effect. And India’s CCPA guidelines of 2023 now list drip pricing as a dark pattern.</p>
+<h3 class="code-line has-line-data" data-line-start="529" data-line-end="530"><a id="Slide_37_Discussion_124_to_127_529"></a>Slide 37 · Discussion · 1:24 to 1:27</h3>
+<p class="has-line-data" data-line-start="531" data-line-end="532"><em>[Start with a show of hands, then discuss.]</em></p>
+<p class="has-line-data" data-line-start="533" data-line-end="534">StubHub earned more with fees shown late. Hands up if you would have kept the change. <em>[Count.]</em> Now, is a separate delivery fee always drip pricing?</p>
+<p class="has-line-data" data-line-start="535" data-line-end="536"><strong>Listen for:</strong> Not as a long-term policy. The short-run gain is real: 21% more spending, 14% more purchases. But the gain comes from a mistake by the buyer, who anchored on the lower price and did not add the fees. The costs come later: complaints, reviews, switching, and regulators. India’s CCPA names drip pricing a dark pattern, and US regulators have moved against hidden fees for live-event tickets. The better choice is to show the all-in price from the first page. If all sellers do this, no one loses out by being honest.</p>
+<p class="has-line-data" data-line-start="537" data-line-end="538"><strong>On the delivery fee:</strong> No, not always. A delivery fee is fair partitioned pricing when it is shown clearly and early next to the base price, when it reflects a real cost or a real choice such as express delivery, and when the buyer can see the total before deciding. The same fee becomes drip pricing when it appears for the first time at the last step of checkout.</p>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="541" data-line-end="542"><a id="Close_127_to_130_541"></a>Close · 1:27 to 1:30</h2>
+<p class="has-line-data" data-line-start="543" data-line-end="544"><em>[Optional: jump to slide 65, which summarises today’s four concepts, then return.]</em></p>
+<p class="has-line-data" data-line-start="545" data-line-end="546">Let me pull today together in four lines.</p>
+<p class="has-line-data" data-line-start="547" data-line-end="548">Mental accounting: money is labelled, and the label decides how it is spent. The lost ticket, the rebate and the bonus, the petrol account.</p>
+<p class="has-line-data" data-line-start="549" data-line-end="550">Transaction utility: the deal itself has value. Beer on the beach, and J.C. Penney losing customers while cutting prices.</p>
+<p class="has-line-data" data-line-start="551" data-line-end="552">Reference prices: buyers know few prices, so they lean on cues: price endings, sale signs, MRPs and “was” prices.</p>
+<p class="has-line-data" data-line-start="553" data-line-end="554">Partitioned pricing: split prices feel smaller because we anchor on the first number. The Chetty tax tags and StubHub.</p>
+<p class="has-line-data" data-line-start="555" data-line-end="556">The common thread is that buyers form and use a reference point whenever they think about money and prices.</p>
+<p class="has-line-data" data-line-start="557" data-line-end="558">Next session, we switch sides. Today was about how customers keep score. Next time is about how firms design around it: when and how customers pay, decoy options, middle options, and how many options to put on a menu.</p>
+<p class="has-line-data" data-line-start="559" data-line-end="560"><em>[Optional task.]</em> Before then, notice one price shown with a “was” price or a separate fee, and one menu or plan page with three options. Take a photo if you can. We will use them.</p>
+<p class="has-line-data" data-line-start="561" data-line-end="562">Thank you.</p>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="565" data-line-end="566"><a id="If_you_run_late_or_early_565"></a>If you run late or early</h2>
+<p class="has-line-data" data-line-start="567" data-line-end="568"><strong>Running late.</strong> Cut in this order, and keep every discussion slide:</p>
+<ol>
+<li class="has-line-data" data-line-start="569" data-line-end="570">Slide 23 (the replication): one sentence: “It replicates for higher-income people; lower-income people judge price against what else the money could buy.” Saves 1.5 minutes.</li>
+<li class="has-line-data" data-line-start="570" data-line-end="571">Slide 30 (sale signs): merge with slide 29 in one breath. Saves 1.5 minutes.</li>
+<li class="has-line-data" data-line-start="571" data-line-end="572">Slides 13 and 14: skip the “give me an account” question, and say slide 14 in one sentence. Saves 2 minutes.</li>
+<li class="has-line-data" data-line-start="572" data-line-end="573">Slide 10: fold into slide 9. Saves 1 minute.</li>
+<li class="has-line-data" data-line-start="573" data-line-end="575">The close: drop the optional task. Saves 1 minute.</li>
+</ol>
+<p class="has-line-data" data-line-start="575" data-line-end="576"><strong>Running early.</strong> Spend the time on the discussion slides, especially 25 and 37. On slide 37, take a second vote after the discussion and see who changed their mind.</p>
+<h1 class="code-line has-line-data" data-line-start="578" data-line-end="579"><a id="Module_4_Teaching_script_Session_2_of_2_578"></a>Module 4 · Teaching script · Session 2 of 2</h1>
+<h2 class="code-line has-line-data" data-line-start="580" data-line-end="581"><a id="How_firms_design_payments_and_menus_580"></a>How firms design payments and menus</h2>
+<p class="has-line-data" data-line-start="582" data-line-end="583">Slides 38 to 69 · 90 minutes · Concepts 5 to 8, synthesis and exit quiz</p>
+<p class="has-line-data" data-line-start="584" data-line-end="585"><strong>How to read this script</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="586" data-line-end="587">Plain text is what you say.</li>
+<li class="has-line-data" data-line-start="587" data-line-end="588"><em>[Text in italics and brackets]</em> is what you do.</li>
+<li class="has-line-data" data-line-start="588" data-line-end="589"><strong>Ask</strong> is a question to the class. <strong>Listen for</strong> is the answer you want to draw out.</li>
+<li class="has-line-data" data-line-start="589" data-line-end="591">Times are minutes from the start of class. Protect the discussion slide at the end of each concept and the exit quiz. If you run late, use the cut list at the end.</li>
+</ul>
+<p class="has-line-data" data-line-start="591" data-line-end="592"><strong>Before class</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="593" data-line-end="594">Open the deck on slide 6 (the outline) for the recap, then jump to slide 38. To jump, add the slide number to the end of the address, for example <code>.../mental-accounting-and-pricing/38</code>.</li>
+<li class="has-line-data" data-line-start="594" data-line-end="595">You need the board for slides 44, 49 and 50.</li>
+<li class="has-line-data" data-line-start="595" data-line-end="597">For the exit quiz on slide 69, students need a sheet of paper.</li>
+</ul>
+<p class="has-line-data" data-line-start="597" data-line-end="598"><strong>Timing at a glance</strong></p>
+<table class="table table-striped table-bordered">
+<thead>
+<tr>
+<th>Time</th>
+<th>Slides</th>
+<th>Part</th>
+<th>Minutes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0:00 to 0:06</td>
+<td>(6)</td>
+<td>Recap of Session 1</td>
+<td>6</td>
+</tr>
+<tr>
+<td>0:06 to 0:26</td>
+<td>38 to 44</td>
+<td>Concept 5: Payment decoupling</td>
+<td>20</td>
+</tr>
+<tr>
+<td>0:26 to 0:46</td>
+<td>45 to 51</td>
+<td>Concept 6: The decoy effect</td>
+<td>20</td>
+</tr>
+<tr>
+<td>0:46 to 1:02</td>
+<td>52 to 57</td>
+<td>Concept 7: The compromise effect</td>
+<td>16</td>
+</tr>
+<tr>
+<td>1:02 to 1:17</td>
+<td>58 to 64</td>
+<td>Concept 8: Assortment design</td>
+<td>15</td>
+</tr>
+<tr>
+<td>1:17 to 1:23</td>
+<td>65 to 68</td>
+<td>Putting it together, the checklist, the honesty test</td>
+<td>6</td>
+</tr>
+<tr>
+<td>1:23 to 1:30</td>
+<td>69</td>
+<td>Exit quiz</td>
+<td>7</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="611" data-line-end="612"><a id="Recap_of_Session_1_000_to_006_611"></a>Recap of Session 1 · 0:00 to 0:06</h2>
+<p class="has-line-data" data-line-start="613" data-line-end="614"><em>[Show slide 6, the outline.]</em></p>
+<p class="has-line-data" data-line-start="615" data-line-end="616">Good morning. Last session was about how people keep score with money. Let me check what stayed with you.</p>
+<p class="has-line-data" data-line-start="617" data-line-end="618"><strong>Ask:</strong> Two evenings at the theatre. Why do far fewer people buy a second ticket after losing the first one than after losing a ₹500 note?</p>
+<p class="has-line-data" data-line-start="619" data-line-end="620"><strong>Listen for:</strong> The lost ticket is charged to the theatre account, so a second ticket makes the play feel like it costs ₹1,000. The lost note is charged to general cash.</p>
+<p class="has-line-data" data-line-start="621" data-line-end="622"><strong>Ask:</strong> J.C. Penney cut prices by about 40% and lost a quarter of its sales. Why?</p>
+<p class="has-line-data" data-line-start="623" data-line-end="624"><strong>Listen for:</strong> It raised acquisition utility but removed transaction utility. With no “was” prices and no coupons, there was no reference price to beat, so no feeling of a deal.</p>
+<p class="has-line-data" data-line-start="625" data-line-end="626"><strong>Ask:</strong> What is the difference between partitioned pricing and drip pricing?</p>
+<p class="has-line-data" data-line-start="627" data-line-end="628"><strong>Listen for:</strong> Partitioned pricing shows all the parts of the price. Drip pricing reveals mandatory charges only step by step, at checkout, after the buyer has decided.</p>
+<p class="has-line-data" data-line-start="629" data-line-end="630">Good. So the first four concepts were about the customer: labels, the value of the deal, reference prices, and split prices.</p>
+<p class="has-line-data" data-line-start="631" data-line-end="632">Today we switch sides and look at the firm. Four concepts: when and how customers pay, which is payment decoupling; options built to sell other options, which is the decoy effect; why the middle option wins, which is the compromise effect; and how many options to offer, which is assortment design.</p>
+<p class="has-line-data" data-line-start="633" data-line-end="634"><em>[Optional: if students brought photos of prices or plan pages, say you will use them in the decoy and compromise discussions.]</em></p>
+<p class="has-line-data" data-line-start="635" data-line-end="636"><em>[Jump to slide 38.]</em></p>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="639" data-line-end="640"><a id="Concept_5_Payment_decoupling_006_to_026_639"></a>Concept 5: Payment decoupling · 0:06 to 0:26</h2>
+<h3 class="code-line has-line-data" data-line-start="641" data-line-end="642"><a id="Slide_38_Concept_5_definition_006_to_009_641"></a>Slide 38 · Concept 5: definition · 0:06 to 0:09</h3>
+<p class="has-line-data" data-line-start="643" data-line-end="644">Payment decoupling weakens the link between paying and consuming.</p>
+<p class="has-line-data" data-line-start="645" data-line-end="646">There are four ways to do it. Pay earlier: prepaid passes, annual memberships, advance tickets. Pay later: credit cards, buy now pay later, monthly bills. Pay by card or wallet instead of cash. Or pay for a bundle: one price for many items or many uses.</p>
+<p class="has-line-data" data-line-start="647" data-line-end="648">Why does this matter? Paying feels like a small loss. Each time we hand over money, we feel it. When payment and use are tightly linked, that pain is felt at the moment of use, and it reduces both enjoyment and use.</p>
+<p class="has-line-data" data-line-start="649" data-line-end="650">The looser the link, the less of that “pain of paying” is felt when we consume. That has two effects. People spend more, because paying hurts less. And people may use less of what they prepaid for, because the cost is no longer on their mind.</p>
+<p class="has-line-data" data-line-start="651" data-line-end="652">All-inclusive holidays, buffets, subscriptions, airline lounges, streaming services and theme park passes are all designed so that consumption feels free at the moment of use.</p>
+<h3 class="code-line has-line-data" data-line-start="653" data-line-end="654"><a id="Slide_39_The_pain_of_paying_009_to_012_653"></a>Slide 39 · The pain of paying · 0:09 to 0:12</h3>
+<p class="has-line-data" data-line-start="655" data-line-end="656">This is from Prelec and Loewenstein, 1998, “The Red and the Black.” They describe a double-entry mental account: each use brings pleasure, and thinking about its cost brings pain. How tightly the two are linked depends on how we pay.</p>
+<p class="has-line-data" data-line-start="657" data-line-end="658">Read the table from top to bottom.</p>
+<p class="has-line-data" data-line-start="659" data-line-end="660">Cash, item by item: the link is tight, so the pain at the moment of use is high. Think of paying for each ride at a fair.</p>
+<p class="has-line-data" data-line-start="661" data-line-end="662">Card, paid next month: the link is weaker. You do not see money leave, so the pain is lower.</p>
+<p class="has-line-data" data-line-start="663" data-line-end="664">Prepaid wallet or pass: payment happens before use, so at the moment of use the pain is low. A metro card.</p>
+<p class="has-line-data" data-line-start="665" data-line-end="666">Subscription or bundle: one price covers many uses, so each use feels free. A streaming service, or an all-you-can-eat buffet.</p>
+<p class="has-line-data" data-line-start="667" data-line-end="668">They also found that people like to prepay for things they will enjoy, such as holidays, so the cost does not spoil the experience. And they dislike paying after use for things already consumed.</p>
+<p class="has-line-data" data-line-start="669" data-line-end="670">For managers: moving customers down this table usually raises spending and satisfaction at the moment of use. But it can also lead customers to overspend.</p>
+<h3 class="code-line has-line-data" data-line-start="671" data-line-end="672"><a id="Slide_40_Payment_depreciation_012_to_014_671"></a>Slide 40 · Payment depreciation · 0:12 to 0:14</h3>
+<p class="has-line-data" data-line-start="673" data-line-end="674">Gourville and Soman, 1998, add a second idea: payment depreciation.</p>
+<p class="has-line-data" data-line-start="675" data-line-end="676">Right after paying, the cost is fresh in mind. People use what they paid for, to “get their money’s worth.” That is the sunk cost effect. In economics a sunk cost should not matter, but people feel it.</p>
+<p class="has-line-data" data-line-start="677" data-line-end="678">As time passes, the memory of the payment fades. The sunk cost matters less and less, and use falls.</p>
+<p class="has-line-data" data-line-start="679" data-line-end="680">Example: someone pays ₹12,000 for a year at the gym in January. In January and February they go often, because the payment feels recent. By June it feels distant, and they go rarely.</p>
+<p class="has-line-data" data-line-start="681" data-line-end="682">It is called depreciation because, like an asset losing value, the mental weight of a payment declines over time. If use drives renewal, a firm wants the payment to feel recent. We will come back to this with a real health club in a moment.</p>
+<h3 class="code-line has-line-data" data-line-start="683" data-line-end="684"><a id="Slide_41_A_Shakespeare_festival_014_to_017_683"></a>Slide 41 · A Shakespeare festival · 0:14 to 0:17</h3>
+<p class="has-line-data" data-line-start="685" data-line-end="686">Soman and Gourville, 2001, Journal of Marketing Research. They used ticket and attendance records from a 1997 summer Shakespeare festival in the United States.</p>
+<p class="has-line-data" data-line-start="687" data-line-end="688">Some theatregoers bought a ticket for a single play. Others paid once for a bundle of four plays.</p>
+<p class="has-line-data" data-line-start="689" data-line-end="690">Single-play buyers had a no-show rate below 1%. Bundle buyers had a no-show rate of 21.5%.</p>
+<p class="has-line-data" data-line-start="691" data-line-end="692">Why? With a single ticket, you know exactly what that evening cost. Missing it means wasting a clear, known sum. With a bundle, the cost of each play is blurred, so missing one does not feel like losing a definite amount. The authors called this transaction decoupling. They found the same pattern with ski passes: multi-day pass holders were more likely to skip a day than buyers of single-day tickets.</p>
+<p class="has-line-data" data-line-start="693" data-line-end="694">For managers: bundling can raise sales but lower use. If use matters for repeat purchase, word of mouth, or spending on extras such as food and parking, low use is a cost to the firm.</p>
+<p class="has-line-data" data-line-start="695" data-line-end="696"><em>[Before moving on, ask for a prediction. Slide 42 shows the answer.]</em></p>
+<p class="has-line-data" data-line-start="697" data-line-end="698"><strong>Ask:</strong> Next study. MIT MBA students bid in a sealed auction for tickets to a sold-out Boston Celtics basketball game. Half are told the winner must pay in cash. Half are told the winner must pay by credit card. Which group bids more, and by how much?</p>
+<p class="has-line-data" data-line-start="699" data-line-end="700"><em>[Take two guesses.]</em></p>
+<h3 class="code-line has-line-data" data-line-start="701" data-line-end="702"><a id="Slide_42_Cash_or_card_017_to_020_701"></a>Slide 42 · Cash or card? · 0:17 to 0:20</h3>
+<p class="has-line-data" data-line-start="703" data-line-end="704">Prelec and Simester, 2001, Marketing Letters.</p>
+<p class="has-line-data" data-line-start="705" data-line-end="706">Average bid paying in cash: $29. Average bid paying by credit card: $61. The card bidders bid about 2.1 times as much.</p>
+<p class="has-line-data" data-line-start="707" data-line-end="708">Cash makes the pain of paying vivid: handing over notes feels like a loss. A card makes the payment abstract and delays it to the monthly bill.</p>
+<p class="has-line-data" data-line-start="709" data-line-end="710">Why is this important evidence? The tickets were real, the payment was real, the groups were random. Only the payment method differed.</p>
+<p class="has-line-data" data-line-start="711" data-line-end="712"><strong>Ask:</strong> If a card raises willingness to pay this much, what about UPI and one-tap wallets?</p>
+<p class="has-line-data" data-line-start="713" data-line-end="714"><strong>Listen for:</strong> They make paying even less painful than a card. That is why so many retailers and apps push one-tap payment.</p>
+<h3 class="code-line has-line-data" data-line-start="715" data-line-end="716"><a id="Slide_43_The_health_club_bill_020_to_023_715"></a>Slide 43 · The health club bill · 0:20 to 0:23</h3>
+<p class="has-line-data" data-line-start="717" data-line-end="718">Back to payment depreciation, with a real club. Gourville and Soman, 1998.</p>
+<p class="has-line-data" data-line-start="719" data-line-end="720">A health club billed its members twice a year. Attendance jumped in the month after each bill arrived. Then it fell steadily, month by month, until the next bill. Then it jumped again.</p>
+<p class="has-line-data" data-line-start="721" data-line-end="722">Right after the bill, the payment is fresh and members go to get their money’s worth. As months pass, the payment fades, and so does the urge to go.</p>
+<p class="has-line-data" data-line-start="723" data-line-end="724">Here is why the club should care. Members who stop using a service are less likely to renew. A member who has not been to the gym for three months sees the renewal bill as money for nothing. So the club’s real problem is not attendance. It is renewals.</p>
+<p class="has-line-data" data-line-start="725" data-line-end="726">Gourville’s advice: encourage use in every period, because use drives renewal. More frequent billing, regular reminders of what members get, usage-based rewards. The same pattern applies to gyms, clubs, subscription apps, software licences and online courses.</p>
+<h3 class="code-line has-line-data" data-line-start="727" data-line-end="728"><a id="Slide_44_Discussion_023_to_026_727"></a>Slide 44 · Discussion · 0:23 to 0:26</h3>
+<p class="has-line-data" data-line-start="729" data-line-end="730"><em>[Start with a vote. Write the result on the board.]</em></p>
+<p class="has-line-data" data-line-start="731" data-line-end="732">A gym can bill ₹12,000 once a year or ₹1,000 a month. Hands up for annual. Hands up for monthly. Which gets more renewals, and why? And which is better for the customer?</p>
+<p class="has-line-data" data-line-start="733" data-line-end="734"><strong>Listen for: the monthly bill gets more renewals.</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="735" data-line-end="736">With one annual bill, members go often in the first month or two, then stop. By renewal time many have not been for months, so the membership feels useless and they do not renew.</li>
+<li class="has-line-data" data-line-start="736" data-line-end="738">With a monthly bill, each payment is a fresh reminder. Use stays steadier through the year, and members who use the gym renew.</li>
+</ul>
+<p class="has-line-data" data-line-start="738" data-line-end="739"><strong>Which is better for the customer? It depends on the customer.</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="740" data-line-end="741">The monthly plan keeps the cost visible. People who are not using the gym notice and can cancel early. It also keeps them going, which is the reason they joined.</li>
+<li class="has-line-data" data-line-start="741" data-line-end="742">The annual plan is usually cheaper per month, so it suits people who are sure to use it.</li>
+<li class="has-line-data" data-line-start="742" data-line-end="744">The worst case for the customer is an annual plan with automatic renewal that they forget about. They pay for a year they do not use.</li>
+</ul>
+<p class="has-line-data" data-line-start="744" data-line-end="745">For the firm, the honest approach is to encourage use in every period, as Gourville advised, rather than to profit from members who forget.</p>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="748" data-line-end="749"><a id="Concept_6_The_decoy_effect_026_to_046_748"></a>Concept 6: The decoy effect · 0:26 to 0:46</h2>
+<h3 class="code-line has-line-data" data-line-start="750" data-line-end="751"><a id="Slide_45_Concept_6_definition_026_to_029_750"></a>Slide 45 · Concept 6: definition · 0:26 to 0:29</h3>
+<p class="has-line-data" data-line-start="752" data-line-end="753">Huber, Payne and Puto, 1982. Adding an option that is clearly worse than one product, but not worse than the other, shifts choice towards the product it makes look good.</p>
+<p class="has-line-data" data-line-start="754" data-line-end="755">Some names. The added option is the decoy; it is not meant to sell. The option it makes look good is the target. The other option is the competitor. The effect is also called the attraction effect, or asymmetric dominance.</p>
+<p class="has-line-data" data-line-start="756" data-line-end="757">“Dominated” means worse on every feature, or worse on some and equal on the rest. The decoy is dominated by the target, but not by the competitor. The domination is one-sided: asymmetric.</p>
+<p class="has-line-data" data-line-start="758" data-line-end="759">A simple example. Two coffees: small at ₹150 and large at ₹250. Now add a medium at ₹240. The medium is only ₹10 cheaper than the large, but much smaller. Next to it, the large looks like a bargain. Sales of the large rise, though few people buy the medium.</p>
+<h3 class="code-line has-line-data" data-line-start="760" data-line-end="761"><a id="Slide_46_The_decoy_effect_the_theory_029_to_032_760"></a>Slide 46 · The decoy effect: the theory · 0:29 to 0:32</h3>
+<p class="has-line-data" data-line-start="762" data-line-end="763">Three options. T, the target: high quality, high price. C, the competitor: low quality, low price. D, the decoy: lower quality than T, at the same price as T.</p>
+<p class="has-line-data" data-line-start="764" data-line-end="765">Compare T and C: a trade-off. T is better but costs more. Without a decoy, buyers split, and choosing is hard.</p>
+<p class="has-line-data" data-line-start="766" data-line-end="767">Compare D with T: D is clearly worse. Same price, less quality. No sensible buyer picks D over T.</p>
+<p class="has-line-data" data-line-start="768" data-line-end="769">Compare D with C: still a trade-off. D is better but more expensive.</p>
+<p class="has-line-data" data-line-start="770" data-line-end="771">So D gives buyers an easy reason to pick T: “T is obviously better than D.” The T against D comparison is easy. The T against C comparison is hard. People choose the option that wins the easy comparison.</p>
+<p class="has-line-data" data-line-start="772" data-line-end="773">The key insight: decisions are often not made by valuing each option on its own. They are made by comparing options. Change the set, and you change the comparisons, and so the choice.</p>
+<h3 class="code-line has-line-data" data-line-start="774" data-line-end="775"><a id="Slide_47_Why_the_decoy_breaks_a_rule_032_to_034_774"></a>Slide 47 · Why the decoy breaks a rule · 0:32 to 0:34</h3>
+<p class="has-line-data" data-line-start="776" data-line-end="777">This is why the decoy effect matters for economic theory.</p>
+<p class="has-line-data" data-line-start="778" data-line-end="779">Standard choice theory has a regularity principle: adding a new option can never raise the share of an existing option. It can only take share away. If 40% choose A when A and B are offered, at most 40% should choose A when C is added.</p>
+<p class="has-line-data" data-line-start="780" data-line-end="781">The decoy does the opposite. If 40% chose T before, 60% might choose T after D is added, and almost no one chooses D.</p>
+<p class="has-line-data" data-line-start="782" data-line-end="783">Regularity is one of the most basic properties of rational choice. If it fails, the value of an option is not fixed. It depends on what else is on the menu.</p>
+<p class="has-line-data" data-line-start="784" data-line-end="785">In Module 3 terms, the decoy works like a reference point. It sets a local benchmark against which the target looks like a gain.</p>
+<p class="has-line-data" data-line-start="786" data-line-end="787">For managers: the menu itself is a tool. Options no one buys can still change what people buy.</p>
+<h3 class="code-line has-line-data" data-line-start="788" data-line-end="789"><a id="Slide_48_The_decoy_effect_in_real_sales_034_to_037_788"></a>Slide 48 · The decoy effect in real sales · 0:34 to 0:37</h3>
+<p class="has-line-data" data-line-start="790" data-line-end="791">Many decoy studies are in labs or classrooms, and some researchers doubt the effect in real markets. So here is real purchase data. Wu and Cosguner, 2020, Marketing Science.</p>
+<p class="has-line-data" data-line-start="792" data-line-end="793">A leading US online jewellery retailer listed thousands of diamonds, each with its price, carat, colour, clarity and cut. That makes it possible to see when one diamond clearly beats another.</p>
+<p class="has-line-data" data-line-start="794" data-line-end="795">Buyers did not always notice decoys. They spotted a decoy next to the diamond that beat it only 11% to 25% of the time. But when they did, the better diamond was 1.8 to 3.2 times as likely to sell.</p>
+<p class="has-line-data" data-line-start="796" data-line-end="797">The researchers estimate that the decoy effect raised the retailer’s gross profit by 14.3%.</p>
+<p class="has-line-data" data-line-start="798" data-line-end="799">Two lessons. The effect is real, in a market with real money and high stakes. And it depends on the buyer seeing the comparison, so where you place the decoy matters.</p>
+<p class="has-line-data" data-line-start="800" data-line-end="801"><em>[Before moving on, run a quick vote. Slide 49 shows the answer. Write the three options on the board.]</em></p>
+<p class="has-line-data" data-line-start="802" data-line-end="803"><strong>Ask:</strong> You are subscribing to The Economist. Option one: web only, $59. Option two: print only, $125. Option three: print and web, $125. Hands up for each.</p>
+<p class="has-line-data" data-line-start="804" data-line-end="805"><em>[Count and write the shares on the board.]</em></p>
+<h3 class="code-line has-line-data" data-line-start="806" data-line-end="807"><a id="Slide_49_The_Economist_subscription_037_to_040_806"></a>Slide 49 · The Economist subscription · 0:37 to 0:40</h3>
+<p class="has-line-data" data-line-start="808" data-line-end="809">This is from Dan Ariely’s book, Predictably Irrational, 2008, with 100 MIT students.</p>
+<p class="has-line-data" data-line-start="810" data-line-end="811">Those were the real options The Economist once offered. Print only looks strange: it costs the same as print and web but gives less. It is a decoy.</p>
+<p class="has-line-data" data-line-start="812" data-line-end="813">With the decoy, 16% chose web only, 0% chose print only, and 84% chose print and web.</p>
+<p class="has-line-data" data-line-start="814" data-line-end="815"><em>[Compare with the board.]</em></p>
+<p class="has-line-data" data-line-start="816" data-line-end="817">Then Ariely removed the decoy. Without it, 68% chose web only and 32% chose print and web.</p>
+<p class="has-line-data" data-line-start="818" data-line-end="819">Nobody chose the decoy. Yet removing it moved most students from the expensive bundle to the cheap web-only option. The decoy made print and web look like a free upgrade.</p>
+<p class="has-line-data" data-line-start="820" data-line-end="821">A caution: this is a classroom test with students choosing on paper, not real subscribers. It is a striking illustration. The diamond study is the stronger evidence.</p>
+<h3 class="code-line has-line-data" data-line-start="822" data-line-end="823"><a id="Slide_50_The_Economist_in_numbers_040_to_042_822"></a>Slide 50 · The Economist, in numbers · 0:40 to 0:42</h3>
+<p class="has-line-data" data-line-start="824" data-line-end="825"><em>[Work it out on the board with the class.]</em></p>
+<p class="has-line-data" data-line-start="826" data-line-end="827">Revenue per 100 subscribers.</p>
+<p class="has-line-data" data-line-start="828" data-line-end="829">Without the decoy: 68 times 59 is 4,012, plus 32 times 125 is 4,000. Total $8,012.</p>
+<p class="has-line-data" data-line-start="830" data-line-end="831">With the decoy: 16 times 59 is 944, plus 84 times 125 is 10,500. Total $11,444.</p>
+<p class="has-line-data" data-line-start="832" data-line-end="833">The difference is $3,432, an increase of about 43%. Nobody chose the decoy, and it earned nothing directly. Its presence alone raised revenue by 43%.</p>
+<p class="has-line-data" data-line-start="834" data-line-end="835">Now the caution. Frederick, Lee and Baskin, 2014, tested the decoy effect in many settings. It was much weaker when products were shown with pictures or real descriptions, rather than as numbers in a table. The diamond study found a real but more modest effect on profit, about 14%.</p>
+<p class="has-line-data" data-line-start="836" data-line-end="837">So decoys can work, but do not expect 43%. Test before relying on them.</p>
+<h3 class="code-line has-line-data" data-line-start="838" data-line-end="839"><a id="Slide_51_Discussion_042_to_046_838"></a>Slide 51 · Discussion · 0:42 to 0:46</h3>
+<p class="has-line-data" data-line-start="840" data-line-end="841"><em>[Pairs for one minute. Ask each pair for one real example. Use students’ photos if they brought them.]</em></p>
+<p class="has-line-data" data-line-start="842" data-line-end="843">Where have you seen a decoy on a menu or price page? Which option was it built to sell? Is using a decoy honest?</p>
+<p class="has-line-data" data-line-start="844" data-line-end="845"><strong>Examples to draw out:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="846" data-line-end="847">Coffee or popcorn sizes. Small ₹180, medium ₹320, large ₹350. The medium is the decoy: almost as expensive as the large, so the large looks like a bargain.</li>
+<li class="has-line-data" data-line-start="847" data-line-end="848">Subscription tiers. A “print only” plan at the same price as “print and web.”</li>
+<li class="has-line-data" data-line-start="848" data-line-end="849">Software and streaming plans. A middle plan with few extra features and a price close to the top plan, pushing buyers to the top.</li>
+<li class="has-line-data" data-line-start="849" data-line-end="851">Airline fares. A fare that costs almost as much as the flexible fare but has none of its benefits.</li>
+</ul>
+<p class="has-line-data" data-line-start="851" data-line-end="852"><strong>Which option it is built to sell:</strong> The decoy is always dominated by the target: worse on at least one feature and no better on any. The target is usually the higher-margin option.</p>
+<p class="has-line-data" data-line-start="853" data-line-end="854"><strong>Is it honest? It depends on how it is used.</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="855" data-line-end="856">Acceptable: every option is real, the prices are true, and the decoy simply helps buyers see the value of the target.</li>
+<li class="has-line-data" data-line-start="856" data-line-end="858">Not acceptable: the decoy is a fake option that cannot really be bought, or it pushes buyers to a product that does not fit their needs.</li>
+</ul>
+<p class="has-line-data" data-line-start="858" data-line-end="859">Hold on to one question for the end of today: would we be comfortable if the customer saw exactly why the decoy is there?</p>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="862" data-line-end="863"><a id="Concept_7_The_compromise_effect_046_to_102_862"></a>Concept 7: The compromise effect · 0:46 to 1:02</h2>
+<h3 class="code-line has-line-data" data-line-start="864" data-line-end="865"><a id="Slide_52_Concept_7_definition_046_to_048_864"></a>Slide 52 · Concept 7: definition · 0:46 to 0:48</h3>
+<p class="has-line-data" data-line-start="866" data-line-end="867">Itamar Simonson, 1989. An option gains share when it becomes the middle option in a set. People avoid the extremes.</p>
+<p class="has-line-data" data-line-start="868" data-line-end="869">So the same product sells better when something more expensive is placed above it. The product does not change at all. It only gets a new neighbour.</p>
+<p class="has-line-data" data-line-start="870" data-line-end="871">Restaurants put a very expensive wine at the top of the list, so the second most expensive looks reasonable. Coffee chains offer three or four cup sizes, and the middle one sells most. Phone makers launch a “Pro Max” above the “Pro”, which makes the “Pro” look like the sensible choice.</p>
+<p class="has-line-data" data-line-start="872" data-line-end="873">How is this different from a decoy? A decoy is clearly worse than the target. In the compromise effect, the new option is not worse. It is simply more extreme. It changes which option sits in the middle.</p>
+<h3 class="code-line has-line-data" data-line-start="874" data-line-end="875"><a id="Slide_53_Extremeness_aversion_048_to_051_874"></a>Slide 53 · Extremeness aversion · 0:48 to 0:51</h3>
+<p class="has-line-data" data-line-start="876" data-line-end="877">Why does the middle win?</p>
+<p class="has-line-data" data-line-start="878" data-line-end="879">Each extreme has a clear weakness. The cheapest may be too basic. The most expensive may cost too much. The middle avoids both. And it is easy to justify, to yourself and to others: “I did not buy the cheapest, but I did not waste money either.” Simonson argued that people choose options they can explain.</p>
+<p class="has-line-data" data-line-start="880" data-line-end="881">Now the link to Module 3. Think of each option as a set of features, such as quality and price. Moving from the middle to an extreme means gaining on one feature and losing on another. Losses weigh about twice as much as gains, so the loss looms larger, and people stay in the middle.</p>
+<p class="has-line-data" data-line-start="882" data-line-end="883">For managers, the position of a product in the range matters as much as its own features. Adding a top option can move buyers up. So can removing the cheapest option, because the old middle becomes the new bottom.</p>
+<h3 class="code-line has-line-data" data-line-start="884" data-line-end="885"><a id="Slide_54_The_evidence_cameras_051_to_053_884"></a>Slide 54 · The evidence: cameras · 0:51 to 0:53</h3>
+<p class="has-line-data" data-line-start="886" data-line-end="887">Simonson and Tversky, 1992, in the Journal of Marketing Research. Tversky was Kahneman’s long-time co-author on prospect theory.</p>
+<p class="has-line-data" data-line-start="888" data-line-end="889">Participants chose between a basic camera and a mid-range camera. They split about evenly.</p>
+<p class="has-line-data" data-line-start="890" data-line-end="891">Then a third, more expensive premium camera was added. The mid-range camera still won about half the buyers. The other half split between the basic and premium models.</p>
+<p class="has-line-data" data-line-start="892" data-line-end="893">So in the two-camera set, mid-range and basic were about equal. In the three-camera set, mid-range clearly beat basic. Adding the premium model made the mid-range camera the safe middle choice.</p>
+<p class="has-line-data" data-line-start="894" data-line-end="895">Like the decoy, this breaks the idea that the relative appeal of two options should not depend on a third. One caution: these were choices in a study, not real purchases. The next slide comes closer to real choices.</p>
+<h3 class="code-line has-line-data" data-line-start="896" data-line-end="897"><a id="Slide_55_Soft_drink_sizes_053_to_056_896"></a>Slide 55 · Soft drink sizes · 0:53 to 0:56</h3>
+<p class="has-line-data" data-line-start="898" data-line-end="899">Sharpe, Staelin and Huber, 2008, in the Journal of Consumer Research.</p>
+<p class="has-line-data" data-line-start="900" data-line-end="901">Participants chose among soft drink cup sizes. The researchers changed which sizes were offered: sometimes they removed the smallest, sometimes they added a larger one.</p>
+<p class="has-line-data" data-line-start="902" data-line-end="903">Buyers avoided the smallest and largest cups. Someone who chose 16 ounces when a 12-ounce cup was offered tended to choose 21 ounces once the 12-ounce cup was dropped. The 16-ounce cup had been the middle. When the smallest cup went, 16 became the smallest, and the buyer moved up.</p>
+<p class="has-line-data" data-line-start="904" data-line-end="905">The authors believe that the industry practice of dropping small sizes and adding larger ones has raised soft drink consumption by about 15%.</p>
+<p class="has-line-data" data-line-start="906" data-line-end="907">Look at the title of the paper: “Using extremeness aversion to fight obesity.” So the compromise effect affects health, not only sales. The authors suggest a policy use: requiring small sizes on menus could reduce consumption without a tax.</p>
+<p class="has-line-data" data-line-start="908" data-line-end="909">For managers, the size range is a powerful tool. It can move customers up, but ask whether that is in the customer’s interest.</p>
+<h3 class="code-line has-line-data" data-line-start="910" data-line-end="911"><a id="Slide_56_The_WilliamsSonoma_bread_maker_056_to_058_910"></a>Slide 56 · The Williams-Sonoma bread maker · 0:56 to 0:58</h3>
+<p class="has-line-data" data-line-start="912" data-line-end="913">A story you will find in many marketing books.</p>
+<p class="has-line-data" data-line-start="914" data-line-end="915">Williams-Sonoma, a US kitchenware retailer, sold a home bread maker for $275. It was a new kind of product, so few customers knew what one should cost. They had no reference price.</p>
+<p class="has-line-data" data-line-start="916" data-line-end="917">The firm added a larger, deluxe model at $429. Sales of the $275 machine almost doubled. Few people bought the $429 machine, but next to it, the $275 machine looked like the sensible middle choice, not an expensive gadget.</p>
+<p class="has-line-data" data-line-start="918" data-line-end="919">A caution: this is a widely told story, not a controlled study. The figures come from business books and consultants. Use it as an illustration; the camera and soft drink studies are the evidence.</p>
+<p class="has-line-data" data-line-start="920" data-line-end="921">It still shows two ideas together. A new product type has no internal reference price, so the range sets the reference. And the top option does not need to sell well to be valuable.</p>
+<h3 class="code-line has-line-data" data-line-start="922" data-line-end="923"><a id="Slide_57_Discussion_058_to_102_922"></a>Slide 57 · Discussion · 0:58 to 1:02</h3>
+<p class="has-line-data" data-line-start="924" data-line-end="925"><em>[Small groups for two minutes, then take answers.]</em></p>
+<p class="has-line-data" data-line-start="926" data-line-end="927">You sell two laptop plans. Should you add a premium plan you expect few people to buy? What could go wrong?</p>
+<p class="has-line-data" data-line-start="928" data-line-end="929"><strong>Listen for: usually yes, if the premium plan is a real product.</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="930" data-line-end="931">With two plans, buyers split. With a premium plan on top, the standard plan becomes the middle option, and middle options gain share.</li>
+<li class="has-line-data" data-line-start="931" data-line-end="932">The premium plan has its own value: a few buyers want it, at high margins.</li>
+<li class="has-line-data" data-line-start="932" data-line-end="934">It also sets a high reference price, so the standard plan looks reasonable.</li>
+</ul>
+<p class="has-line-data" data-line-start="934" data-line-end="935"><strong>What could go wrong:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="936" data-line-end="937">Buyers may see it as a trick. If the premium plan has no real extra value, they notice, and trust falls.</li>
+<li class="has-line-data" data-line-start="937" data-line-end="938">The wrong buyers may move up, then regret it, which raises returns and complaints.</li>
+<li class="has-line-data" data-line-start="938" data-line-end="939">The effect may be weak. Frederick, Lee and Baskin found context effects smaller with real products and well-informed buyers.</li>
+<li class="has-line-data" data-line-start="939" data-line-end="940">Cost: a third plan needs stock, support and training.</li>
+<li class="has-line-data" data-line-start="940" data-line-end="942">The basic plan may lose share, which hurts if it is how new customers enter the brand.</li>
+</ul>
+<p class="has-line-data" data-line-start="942" data-line-end="943">So test it first. Compare sales and margin with and without the premium plan, in a few stores or for some website visitors.</p>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="946" data-line-end="947"><a id="Concept_8_Assortment_design_102_to_117_946"></a>Concept 8: Assortment design · 1:02 to 1:17</h2>
+<h3 class="code-line has-line-data" data-line-start="948" data-line-end="949"><a id="Slide_58_Concept_8_definition_102_to_104_948"></a>Slide 58 · Concept 8: definition · 1:02 to 1:04</h3>
+<p class="has-line-data" data-line-start="950" data-line-end="951">Assortment design is deciding how many options to offer, and how to group and present them.</p>
+<p class="has-line-data" data-line-start="952" data-line-end="953">There is a trade-off. Too few options, and buyers find nothing that fits, and go elsewhere. Too many, and some buyers give up: they find the choice too hard, or fear choosing wrongly, and choose nothing. That second problem is called choice overload.</p>
+<p class="has-line-data" data-line-start="954" data-line-end="955">Many firms assume more variety is always better. Each new product may bring a few new customers. But the total effect on the range can be negative if the extra options make choosing harder for everyone.</p>
+<p class="has-line-data" data-line-start="956" data-line-end="957">And it is not only about the number. Grouping options into categories, using filters, or highlighting a “most popular” option can reduce the burden of a large range.</p>
+<h3 class="code-line has-line-data" data-line-start="958" data-line-end="959"><a id="Slide_59_More_choice_has_benefits_and_costs_104_to_106_958"></a>Slide 59 · More choice has benefits and costs · 1:04 to 1:06</h3>
+<p class="has-line-data" data-line-start="960" data-line-end="961">Benefits: a better match, because with more options each buyer is more likely to find one that fits. And attention: a large display draws people in and signals that the store is a specialist.</p>
+<p class="has-line-data" data-line-start="962" data-line-end="963">Costs: first, effort. Each extra option adds comparisons. With 6 options there are 15 pairs to compare. With 24, there are 276. Second, regret: with many options, it is more likely a better one was missed, which lowers satisfaction even after buying. Third, delay: when choosing is hard, the easiest choice is not to choose. People delay, and delay often becomes never.</p>
+<p class="has-line-data" data-line-start="964" data-line-end="965">The link to Module 3: choosing one option means giving up all the others. With many options, the sense of loss from what was given up grows.</p>
+<p class="has-line-data" data-line-start="966" data-line-end="967">So the best range is not the largest. It depends on how easy the options are to compare and how clear buyers’ preferences are.</p>
+<p class="has-line-data" data-line-start="968" data-line-end="969"><em>[Before moving on, ask for a prediction. Slide 60 shows the answer.]</em></p>
+<p class="has-line-data" data-line-start="970" data-line-end="971"><strong>Ask:</strong> A tasting stall in a grocery store. Some days it shows 24 jams. Other days, 6 jams. Which display gets more shoppers to stop? Which sells more jam?</p>
+<p class="has-line-data" data-line-start="972" data-line-end="973"><em>[Take a quick show of hands for each.]</em></p>
+<h3 class="code-line has-line-data" data-line-start="974" data-line-end="975"><a id="Slide_60_The_jam_study_106_to_109_974"></a>Slide 60 · The jam study · 1:06 to 1:09</h3>
+<p class="has-line-data" data-line-start="976" data-line-end="977">Iyengar and Lepper, 2000. An upscale grocery store in California. Shoppers who stopped got a discount coupon.</p>
+<p class="has-line-data" data-line-start="978" data-line-end="979">Row one: 60% of shoppers stopped at the 24-jam display, against 40% at the 6-jam display. The big display attracted more people.</p>
+<p class="has-line-data" data-line-start="980" data-line-end="981">Row two: of those who stopped, 3% bought with 24 jams, against 30% with 6 jams.</p>
+<p class="has-line-data" data-line-start="982" data-line-end="983">Row three, buyers per 100 passers-by: 60 times 3% is 1.8. 40 times 30% is 12.</p>
+<p class="has-line-data" data-line-start="984" data-line-end="985">So the small display sold about 6.7 times as much as the large one.</p>
+<p class="has-line-data" data-line-start="986" data-line-end="987">This study became famous because it challenged the belief that more choice is always better. But one study in one store is not enough. Let us see what happened when researchers looked at many studies together.</p>
+<h3 class="code-line has-line-data" data-line-start="988" data-line-end="989"><a id="Slide_61_A_caution_109_to_111_988"></a>Slide 61 · A caution · 1:09 to 1:11</h3>
+<p class="has-line-data" data-line-start="990" data-line-end="991">Scheibehenne, Greifeneder and Todd, 2010, Journal of Consumer Research. This is a meta-analysis: it combines the results of many studies on the same question.</p>
+<p class="has-line-data" data-line-start="992" data-line-end="993">They combined 63 conditions from 50 experiments, with 5,036 people. The average choice overload effect was virtually zero. But the results varied a lot. Some studies found strong overload. Others found that more choice increased buying.</p>
+<p class="has-line-data" data-line-start="994" data-line-end="995">So choice overload is real in some settings, but it is not a general law. It is more likely when options are hard to compare, when buyers have no clear preferences, when the decision is complex or important, such as pensions or insurance, and when there is time pressure.</p>
+<p class="has-line-data" data-line-start="996" data-line-end="997">The lesson: do not assume that cutting options will raise sales. Test it. The jam study is a good story, but the evidence is mixed.</p>
+<h3 class="code-line has-line-data" data-line-start="998" data-line-end="999"><a id="Slide_62_Retirement_plans_111_to_113_998"></a>Slide 62 · Retirement plans · 1:11 to 1:13</h3>
+<p class="has-line-data" data-line-start="1000" data-line-end="1001">Here is a setting where overload is likely: a complex, important decision. Iyengar, Huberman and Jiang, 2004.</p>
+<p class="has-line-data" data-line-start="1002" data-line-end="1003">401(k) plans are US retirement savings plans offered by employers. The data came from Vanguard: nearly 800,000 employees in about 650 plans, offering anywhere from a few funds to more than 50.</p>
+<p class="has-line-data" data-line-start="1004" data-line-end="1005">Participation was highest in plans with a handful of funds. For every 10 extra funds, participation fell by about 2 percentage points.</p>
+<p class="has-line-data" data-line-start="1006" data-line-end="1007">This matters because joining brings tax benefits, and many employers add matching contributions, which is free money. Not joining is a costly mistake. Yet more choice led some employees to put off the decision and never join.</p>
+<p class="has-line-data" data-line-start="1008" data-line-end="1009">This is stronger than the jam study: real decisions, large sums, a very large number of people, over a long time. In complex, important decisions, fewer and simpler options, or a good default, help people act in their own interest. That links back to default effects in Module 3.</p>
+<h3 class="code-line has-line-data" data-line-start="1010" data-line-end="1011"><a id="Slide_63_Procter_Gamble_cuts_its_brands_113_to_114_1010"></a>Slide 63 · Procter &amp; Gamble cuts its brands · 1:13 to 1:14</h3>
+<p class="has-line-data" data-line-start="1012" data-line-end="1013">Assortment design at the level of a whole company.</p>
+<p class="has-line-data" data-line-start="1014" data-line-end="1015">In 2014, CEO A. G. Lafley announced that P&amp;G would shed up to 100 brands and focus on 70 to 80. Those 70 to 80 brought in about 90% of sales and 95% of profit. Lafley said the industry was offering shoppers more products than they wanted.</p>
+<p class="has-line-data" data-line-start="1016" data-line-end="1017">To be fair, the decision was driven by profit and focus, not only by choice overload. But the logic is the same: too many brands confuse shoppers on the shelf, spread marketing money thinly, and raise costs. P&amp;G sold or merged many brands over the next years, including a large set of beauty brands sold to Coty in 2016.</p>
+<h3 class="code-line has-line-data" data-line-start="1018" data-line-end="1019"><a id="Slide_64_Discussion_114_to_117_1018"></a>Slide 64 · Discussion · 1:14 to 1:17</h3>
+<p class="has-line-data" data-line-start="1020" data-line-end="1021"><em>[Pairs for one minute, then take answers. Collect redesign ideas first, then testing ideas.]</em></p>
+<p class="has-line-data" data-line-start="1022" data-line-end="1023">Your app offers 40 plans. How would you redesign the menu? What would you test before cutting any plan?</p>
+<p class="has-line-data" data-line-start="1024" data-line-end="1025"><strong>Redesign ideas to draw out:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="1026" data-line-end="1027">Start with three or four clear plans that cover most buyers: basic, standard, premium.</li>
+<li class="has-line-data" data-line-start="1027" data-line-end="1028">Put the rest behind a “see all plans” link, grouped by use, such as data, calls or family.</li>
+<li class="has-line-data" data-line-start="1028" data-line-end="1029">Use filters or a short quiz: two or three questions, such as budget and data use, then show the best match.</li>
+<li class="has-line-data" data-line-start="1029" data-line-end="1030">Mark a default or a “most popular” plan, for buyers with no clear preference.</li>
+<li class="has-line-data" data-line-start="1030" data-line-end="1032">Show the same features in the same order for each plan, so they are easy to compare.</li>
+</ul>
+<p class="has-line-data" data-line-start="1032" data-line-end="1033"><strong>What to test before cutting:</strong></p>
+<ul>
+<li class="has-line-data" data-line-start="1034" data-line-end="1035">Which plans sell, and which bring profit. Remember P&amp;G: 70 to 80 brands made 90% of sales and 95% of profit.</li>
+<li class="has-line-data" data-line-start="1035" data-line-end="1036">Who buys the small plans. A plan with few sales may serve a group you want to keep.</li>
+<li class="has-line-data" data-line-start="1036" data-line-end="1037">Whether buyers of a cut plan move to another plan or leave.</li>
+<li class="has-line-data" data-line-start="1037" data-line-end="1039">An A/B test of the new menu against the old: sign-ups, revenue per user, time to decide, and complaints.</li>
+</ul>
+<p class="has-line-data" data-line-start="1039" data-line-end="1040">And remember the meta-analysis: choice overload does not always appear. Test before assuming fewer plans will sell more.</p>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="1043" data-line-end="1044"><a id="Putting_it_together_117_to_123_1043"></a>Putting it together · 1:17 to 1:23</h2>
+<h3 class="code-line has-line-data" data-line-start="1045" data-line-end="1046"><a id="Slide_65_Putting_the_module_together_117_to_118_1045"></a>Slide 65 · Putting the module together · 1:17 to 1:18</h3>
+<p class="has-line-data" data-line-start="1047" data-line-end="1048">Here is the whole module on two slides. This first one is Session 1.</p>
+<p class="has-line-data" data-line-start="1049" data-line-end="1050">Mental accounting: money is labelled, and accounts set the reference point. Transaction utility: the deal itself has value, a gain against a reference price. Reference prices: the reference point for prices. Partitioned pricing: split prices feel smaller, because we anchor on the first number.</p>
+<p class="has-line-data" data-line-start="1051" data-line-end="1052">All four are about how buyers form and use a reference point when they think about money.</p>
+<h3 class="code-line has-line-data" data-line-start="1053" data-line-end="1054"><a id="Slide_66_Putting_the_module_together_continued_118_to_119_1053"></a>Slide 66 · Putting the module together, continued · 1:18 to 1:19</h3>
+<p class="has-line-data" data-line-start="1055" data-line-end="1056">And today.</p>
+<p class="has-line-data" data-line-start="1057" data-line-end="1058">Payment decoupling: paying early or later hurts less, because the loss of paying is felt less when it is separated from use. Decoy effect: a worse option sells the target, because the comparison sets the zero point. Compromise effect: the middle wins, because of loss aversion on each attribute. Assortment design: how many options, and how grouped, because more options bring more effort and more regret.</p>
+<p class="has-line-data" data-line-start="1059" data-line-end="1060">These four work because buyers judge options against each other and against reference points, as prospect theory predicts. Taken together, the module says the value of a rupee, a price or an option is not fixed. It depends on labels, timing and context.</p>
+<h3 class="code-line has-line-data" data-line-start="1061" data-line-end="1062"><a id="Slide_67_A_checklist_119_to_121_1061"></a>Slide 67 · A checklist · 1:19 to 1:21</h3>
+<p class="has-line-data" data-line-start="1063" data-line-end="1064">If you remember one practical thing, make it these four questions, before you launch any price, payment or menu.</p>
+<p class="has-line-data" data-line-start="1065" data-line-end="1066">One: which mental account will the customer charge this to? A treat, a necessity, a bill, a windfall? That changes how much they spend and how they feel.</p>
+<p class="has-line-data" data-line-start="1067" data-line-end="1068">Two: what is the customer’s reference price, and is the one we show true? If we show a “was” price or an MRP, it must be real.</p>
+<p class="has-line-data" data-line-start="1069" data-line-end="1070">Three: is the full price clear before the customer commits? Splitting a price is not wrong. Hiding mandatory charges until checkout is drip pricing.</p>
+<p class="has-line-data" data-line-start="1071" data-line-end="1072">Four: does the menu help the customer choose, or push them where they would not go? Decoys, middle options and the number of options can help customers find what fits. They can also steer them to options that suit the firm but not the customer.</p>
+<h3 class="code-line has-line-data" data-line-start="1073" data-line-end="1074"><a id="Slide_68_The_honesty_test_121_to_123_1073"></a>Slide 68 · The honesty test · 1:21 to 1:23</h3>
+<p class="has-line-data" data-line-start="1075" data-line-end="1076">And one question to judge any pricing idea: would we be comfortable if the customer saw exactly how and why we designed this price?</p>
+<p class="has-line-data" data-line-start="1077" data-line-end="1078">If yes, it is good design: a sensible mid-range plan, or a full price shown clearly with a separate delivery fee. A customer who knew the reasoning would not object.</p>
+<p class="has-line-data" data-line-start="1079" data-line-end="1080">If no, it is manipulation: an invented “was” price, fees hidden until the last step, or a fake option that cannot really be bought. A customer who knew the reasoning would feel cheated.</p>
+<p class="has-line-data" data-line-start="1081" data-line-end="1082">And in India it may now be illegal. The CCPA Guidelines for Prevention and Regulation of Dark Patterns, 2023, list 13 dark patterns, including false urgency, basket sneaking, drip pricing, subscription traps and disguised advertisements. Using them can be treated as an unfair trade practice under the Consumer Protection Act, 2019.</p>
+<p class="has-line-data" data-line-start="1083" data-line-end="1084">These tools are powerful. The honesty test helps you use them in ways that build trust rather than destroy it.</p>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="1087" data-line-end="1088"><a id="Exit_quiz_123_to_130_1087"></a>Exit quiz · 1:23 to 1:30</h2>
+<h3 class="code-line has-line-data" data-line-start="1089" data-line-end="1090"><a id="Slide_69_Exit_quiz_1089"></a>Slide 69 · Exit quiz</h3>
+<p class="has-line-data" data-line-start="1091" data-line-end="1092"><em>[Students answer alone on paper for four minutes. Then go through the answers for three minutes. If time is short, go through questions 2 and 5 only, and collect the sheets.]</em></p>
+<p class="has-line-data" data-line-start="1093" data-line-end="1094">Five short questions, one for each main idea. Work alone, four minutes.</p>
+<p class="has-line-data" data-line-start="1095" data-line-end="1096"><em>[After four minutes, go through the answers.]</em></p>
+<p class="has-line-data" data-line-start="1097" data-line-end="1098"><strong>1. The three parts of mental accounting.</strong> Coding outcomes: each gain or loss is judged with the value function. Assigning to accounts: money goes into labelled budgets such as rent, food and fun. Balancing accounts: accounts are closed daily, weekly or per trip.</p>
+<p class="has-line-data" data-line-start="1099" data-line-end="1100"><strong>2. Value ₹1,500, price ₹1,200, reference price ₹1,400.</strong> Acquisition utility is 1,500 minus 1,200, which is ₹300. Transaction utility is 1,400 minus 1,200, which is ₹200. The buyer gains ₹300 from the product and feels a ₹200 good deal.</p>
+<p class="has-line-data" data-line-start="1101" data-line-end="1102"><strong>3. A separate ₹40 delivery fee.</strong> Buyers anchor on the base price and do not fully add the fee, so the total feels lower than it is. The fee can also feel like a fair charge for a service. The effect is stronger when the fee appears late, and then it becomes drip pricing.</p>
+<p class="has-line-data" data-line-start="1103" data-line-end="1104"><strong>4. What makes an option a decoy.</strong> It is clearly worse than the target on at least one feature and no better on any, but not clearly worse than the competitor. It is not meant to sell. It makes the target look like the obvious choice.</p>
+<p class="has-line-data" data-line-start="1105" data-line-end="1106"><strong>5. Six jams against 24.</strong> With 24 jams, shoppers found it hard to compare and feared choosing wrong, so more of them gave up: 3% bought, against 30% with six. But this does not always happen. A review of 50 experiments found an average effect of about zero. Overload appears when options are hard to compare and buyers have no clear preference.</p>
+<p class="has-line-data" data-line-start="1107" data-line-end="1108">That is the end of Module 4. Thank you.</p>
+<hr>
+<h2 class="code-line has-line-data" data-line-start="1111" data-line-end="1112"><a id="If_you_run_late_or_early_1111"></a>If you run late or early</h2>
+<p class="has-line-data" data-line-start="1113" data-line-end="1114"><strong>Running late.</strong> Cut in this order, and keep every discussion slide and the exit quiz:</p>
+<ol>
+<li class="has-line-data" data-line-start="1115" data-line-end="1116">Slide 63 (P&amp;G): mention it in one sentence inside the slide 64 discussion. Saves 1 minute.</li>
+<li class="has-line-data" data-line-start="1116" data-line-end="1117">Slide 56 (bread maker): one sentence: “A $429 model almost doubled sales of the $275 one, though it is a story, not a study.” Saves 1.5 minutes.</li>
+<li class="has-line-data" data-line-start="1117" data-line-end="1118">Slide 54 (cameras): one sentence, then go straight to soft drinks. Saves 1.5 minutes.</li>
+<li class="has-line-data" data-line-start="1118" data-line-end="1119">Slides 65 and 66: show both, but say only the last paragraph of slide 66. Saves 1.5 minutes.</li>
+<li class="has-line-data" data-line-start="1119" data-line-end="1121">Exit quiz: set it as homework and go through only question 5 in class. Saves 4 minutes.</li>
+</ol>
+<p class="has-line-data" data-line-start="1121" data-line-end="1122"><strong>Running early.</strong> Spend the time on the discussion slides, especially 51 and 57. On slide 51, ask students to rebuild one real price page they found so that it passes the honesty test.</p>
+
+</body>
+</html>
