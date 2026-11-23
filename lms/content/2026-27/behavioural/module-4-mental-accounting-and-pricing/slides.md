@@ -168,6 +168,31 @@ You plan to see a play. The ticket costs ₹500. At the door you find you have *
 
 |||
 
+
+Note:
+**About this slide.** This is the opening problem of the module. It comes from Kahneman and Tversky (1984), who used a $10 theatre ticket. Here it is set at ₹500. Students should answer before seeing the results on the next slide.
+
+**The key point to notice.** In both evenings the loss is exactly ₹500. Nothing about the play, the price or the person has changed. Only the form of the loss is different: cash in one case, a ticket in the other.
+
+**Answer.** In standard economics the two evenings are the same. In both, you are ₹500 poorer and you face the same choice: pay ₹500 to see the play, or go home. So the share of people who buy should be the same.
+
+**What people actually do.** In Kahneman and Tversky (1984), 88% said they would still buy a ticket after losing the cash, but only 46% would buy again after losing the ticket.
+
+**Why.** People keep a mental "theatre" account. The lost note is charged to general cash, so the play still costs ₹500. The lost ticket is charged to the theatre account, so a second ticket makes the evening feel like it costs ₹1,000, which is too much for one play.
+
+**The lesson.** The label on a loss, not its size, changes the decision. This is mental accounting, the first concept of the module.
+
+---
+<!-- layout: compare -->
+## Before we start: two evenings at the theatre <!-- slide 7 -->
+### Would you still buy a ticket?
+
+|||
+
+
+
+|||
+
 ### Evening 2
 
 You bought a ₹500 ticket earlier. At the door you find you have **lost the ticket**. Do you buy another one?
