@@ -274,7 +274,7 @@ Note:
 Each one: definition, theory, an experiment, a business case and a question
 
 Note:
-**What this slide is.** The section divider for the eight concepts, the main body of the module.
+The section divider for the eight concepts, the main body of the module.
 
 **The structure of each concept.**
 
