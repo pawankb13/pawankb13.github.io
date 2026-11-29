@@ -343,11 +343,33 @@
   const prev = () => show(st.i - 1);
   const typing = (el) => el && el.closest && el.closest("input, textarea, select, [contenteditable]");
 
+  /* Full screen. On a phone it also turns the slide sideways where the browser allows it
+     (Android). Where real full screen is missing (iPhone), the page hides its own bars instead. */
+  const touch = matchMedia("(pointer: coarse)").matches;
+  const phoneLandscape = matchMedia("(orientation: landscape) and (max-height: 500px) and (pointer: coarse)");
+  const fsElement = () => document.fullscreenElement || document.webkitFullscreenElement;
+  const fakeFs = () => document.body.classList.contains("fs-fallback");
+  const fullView = () => !!fsElement() || fakeFs() || phoneLandscape.matches;
+  function setFakeFs(on) {
+    document.body.classList.toggle("fs-fallback", on);
+    $("fs-btn").textContent = on ? "Exit full screen" : "Full screen";
+    requestAnimationFrame(fit);
+  }
+  function lockLandscape() {
+    const o = screen.orientation;
+    if (touch && o && o.lock) o.lock("landscape").catch(() => {});
+  }
   function toggleFullscreen() {
-    const d = document;
-    if (d.fullscreenElement) { d.exitFullscreen && d.exitFullscreen().catch(() => {}); return; }
-    const p = d.documentElement.requestFullscreen && d.documentElement.requestFullscreen();
-    if (p && p.catch) p.catch(() => {});
+    const d = document, el = d.documentElement;
+    if (fakeFs()) { setFakeFs(false); return; }
+    if (fsElement()) {
+      const exit = d.exitFullscreen || d.webkitExitFullscreen;
+      if (exit) Promise.resolve(exit.call(d)).catch(() => {});
+      return;
+    }
+    const req = el.requestFullscreen || el.webkitRequestFullscreen;
+    if (!req) { setFakeFs(true); return; }
+    Promise.resolve(req.call(el)).then(lockLandscape).catch(() => setFakeFs(true));
   }
   function toggleNotes() {
     if (!st.allowNotes) return;
@@ -360,6 +382,7 @@
   $("next").addEventListener("click", next);
   $("prev").addEventListener("click", prev);
   $("fs-btn").addEventListener("click", toggleFullscreen);
+  $("fs-exit").addEventListener("click", () => setFakeFs(false));
   $("pdf-btn").addEventListener("click", () => window.print());
   $("notes-btn").addEventListener("click", toggleNotes);
 
@@ -403,7 +426,7 @@
     if (sx === null) return;
     const dx = e.clientX - sx; sx = null;
     if (Math.abs(dx) > 50) { dx < 0 ? next() : prev(); }
-    else if (document.fullscreenElement) next();
+    else if (fullView()) next();
   });
 
   /* Printing or saving as PDF: every slide on its own page, notes left out. */
@@ -422,10 +445,15 @@
 
   if (window.ResizeObserver) new ResizeObserver(fit).observe($("viewport"));
   addEventListener("resize", () => { applyNotesHeight(); fit(); });
-  document.addEventListener("fullscreenchange", () => {
-    $("fs-btn").textContent = document.fullscreenElement ? "Exit full screen" : "Full screen";
+  function onFsChange() {
+    const on = !!fsElement();
+    $("fs-btn").textContent = on ? "Exit full screen" : "Full screen";
+    if (!on && screen.orientation && screen.orientation.unlock) { try { screen.orientation.unlock(); } catch (e) { /* not supported */ } }
     requestAnimationFrame(fit);
-  });
+  }
+  document.addEventListener("fullscreenchange", onFsChange);
+  document.addEventListener("webkitfullscreenchange", onFsChange);
+  phoneLandscape.addEventListener("change", () => requestAnimationFrame(fit));
 
   fit();
   init();

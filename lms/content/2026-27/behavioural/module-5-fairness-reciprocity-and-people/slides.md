@@ -59,13 +59,19 @@ Note:
 
 ### Decisions you will make
 
-How to raise prices when demand rises. How much to pay staff, and how to explain pay differences. Whether to use fines or bonuses. How to build trust with customers and partners.
+- How to raise prices when demand rises
+- How much to pay staff, and how to explain pay gaps
+- Whether to use fines or bonuses
+- How to build trust with customers and partners
 
 |||
 
 ### What is at stake
 
-Customer anger and boycotts. Staff effort, morale and quality of work. Reputation, which takes years to build and a day to lose. In India, rules on surge pricing now set limits.
+- Customer anger and boycotts
+- Staff effort, morale and quality of work
+- Reputation, which takes years to build and a day to lose
+- In India, rules on surge pricing now set limits
 
 Note:
 **What this slide says.** Fairness is not only a moral question. It changes how customers and employees behave, so it changes revenue and costs.
@@ -88,6 +94,7 @@ Note:
 
 ---
 
+<!-- layout: table -->
 ## Where this module fits
 ### Behavioural Economics for Managers
 
@@ -119,14 +126,13 @@ Note:
 
 ---
 
-<!-- layout: steps -->
 ## What you will be able to do
 ### By the end of this module
 
-1. Explain why people reject unfair offers and give money away.
-2. Use inequity aversion to predict when an offer is rejected.
-3. Judge whether a price or wage change will be seen as fair.
-4. Explain gift exchange, crowding out and the value of trust.
+- **Explain** why people reject unfair offers and give money away
+- **Predict** when an offer is rejected, using inequity aversion
+- **Judge** whether a price or wage change will be seen as fair
+- **Explain** gift exchange, crowding out and the value of trust
 
 Note:
 **What this slide says.** The four learning outcomes for the module.
@@ -477,6 +483,8 @@ $$\text{envy} = \max(x_j - x_i,\ 0)$$
 
 $$\text{guilt} = \max(x_i - x_j,\ 0)$$
 
+$x_i$ is your payoff and $x_j$ the other person's. $\alpha$ measures envy, $\beta$ guilt, and usually $\alpha > \beta$.
+
 Note:
 **What this slide shows.** The Fehr and Schmidt (1999) model of inequity aversion for two people.
 
@@ -520,7 +528,7 @@ U = 200 − 300 = −100
 
 Reject: U = 0
 
-Reject is better.
+**Reject is better.**
 
 |||
 
@@ -532,7 +540,7 @@ U = 400 − 100 = 300
 
 Reject: U = 0
 
-Accept is better.
+**Accept is better.**
 
 Note:
 **What this slide shows.** How the Fehr and Schmidt model predicts when a responder rejects an offer.
@@ -703,14 +711,25 @@ Note:
 
 ---
 
-<!-- layout: steps -->
+<!-- layout: compare -->
 ## Costly punishment: the public goods game
 ### How economists study cooperation in groups
 
-1. Four members each get 20 tokens and choose how many to put into a group project.
-2. The project total is multiplied and shared equally, whoever contributed.
-3. The group gains most if all contribute. Each person gains most by contributing nothing.
-4. In some rounds, members can pay to cut the earnings of others.
+|||
+
+### The rules
+
+- Four members each get 20 tokens and choose how many to put into a group project
+- The project total is multiplied and shared equally, whoever contributed
+- In some rounds, members can pay to cut the earnings of others
+
+|||
+
+### The dilemma
+
+The **group** gains most if everyone contributes.
+
+Each **person** gains most by contributing nothing and free riding on the rest.
 
 Note:
 **What this slide shows.** The public goods game, the standard experiment for studying cooperation in groups. The version described here follows Fehr and Gächter (2000).
@@ -872,6 +891,7 @@ Note:
 
 ---
 
+<!-- layout: table -->
 ## Dual entitlement: what people see as fair
 ### The reason for a price or wage change decides whether it is accepted
 
@@ -1519,10 +1539,11 @@ The economist Kenneth Arrow (1972) wrote that virtually every commercial transac
 ## The trust game
 ### Berg, Dickhaut and McCabe (1995)
 
-1. The sender gets $10 and chooses how much to send to a stranger.
-2. Whatever is sent is tripled.
-3. The receiver chooses how much to send back.
-4. A selfish receiver returns nothing, so a selfish sender sends nothing.
+1. **Send.** The sender gets $10 and chooses how much to send to a stranger.
+2. **Triple.** Whatever is sent is tripled.
+3. **Return.** The receiver chooses how much to send back.
+
+**Prediction:** a selfish receiver returns nothing, so a selfish sender sends nothing.
 
 Note:
 **What this slide shows.** The trust game, also called the investment game, designed by Joyce Berg, John Dickhaut and Kevin McCabe (1995).
@@ -1673,6 +1694,7 @@ Note:
 
 ---
 
+<!-- layout: table -->
 ## Putting the module together
 ### People are fair to those who are fair to them
 
@@ -1706,14 +1728,14 @@ Note:
 
 ---
 
-<!-- layout: steps -->
+<!-- layout: takeaways -->
 ## A fairness checklist for prices and pay
 ### Questions to ask before you act
 
-1. What is the other side's reference price, wage or share?
-2. Is the change explained by higher costs, or does it exploit demand?
-3. How will people compare their outcome with others'?
-4. Will a payment or fine strengthen people's own reasons, or replace them?
+- What is the other side's reference price, wage or share?
+- Is the change explained by higher costs, or does it exploit demand?
+- How will people compare their outcome with others'?
+- Will a payment or fine strengthen people's own reasons, or replace them?
 
 Note:
 **What this slide shows.** Four questions that bring the module together into a practical tool for managers.
@@ -1742,16 +1764,15 @@ Note:
 
 ---
 
+<!-- layout: activity -->
 ## Exit quiz
-### Five questions on the module
+Five questions on the module. Answer on your own, then compare with a neighbour.
 
-| | Question |
-|---|---|
-| 1 | In the ultimatum game, what does standard economics predict, and what do people actually do? |
-| 2 | With α = 0.5, what is the smallest share of ₹1,000 a responder will accept? |
-| 3 | Why did 82% see a $15 to $20 snow shovel price rise after a storm as unfair? |
-| 4 | Why did late pick-ups rise when the day-care centres introduced a fine? |
-| 5 | Why did buyers pay more on eBay to an established seller for the same postcards? |
+1. In the ultimatum game, what does standard economics predict, and what do people actually do?
+2. With α = 0.5, what is the smallest share of ₹1,000 a responder will accept?
+3. Why did 82% see a $15 to $20 snow shovel price rise after a storm as unfair?
+4. Why did late pick-ups rise when the day-care centres introduced a fine?
+5. Why did buyers pay more on eBay to an established seller for the same postcards?
 
 Note:
 **About this slide.** The exit quiz has five short questions covering the main ideas of the module. Below are model answers.
