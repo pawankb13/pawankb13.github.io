@@ -60,10 +60,12 @@ a { color: var(--accent); }
 }
 
 /* Header */
+/* 70px tall including the 1px bottom line, the same as the main website's masthead ($masthead-height in _sass/_variables.scss).
+   min-height, so the header can still grow if the name and institution wrap onto two lines on a phone. */
 .site { background: var(--bg); border-bottom: 1px solid var(--line); }
 .site .inner {
   display: flex; align-items: center; justify-content: space-between;
-  gap: 16px; padding-block: 16px 14px;
+  gap: 16px; min-height: 69px; padding-block: 8px;
 }
 .site-id { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; min-width: 0; }
 .brand { color: var(--heading); text-decoration: none; font-weight: 700; font-size: 1.1rem; }
