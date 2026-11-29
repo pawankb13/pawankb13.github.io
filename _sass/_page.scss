@@ -72,7 +72,7 @@
     }
   }
 
-  a {
+  a:not(.btn) { /* buttons are never underlined */
     text-decoration: underline;
 
     &:hover {
