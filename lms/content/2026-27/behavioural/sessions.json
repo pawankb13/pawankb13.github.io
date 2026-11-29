@@ -48,6 +48,16 @@
       "folder": "module-4-mental-accounting-and-pricing",
       "updated": "2026-11-23",
       "visibility": "public"
+    }, 
+
+    {
+      "id": "fairness-reciprocity-and-people",
+      "title": "Fairness, Reciprocity and People",
+      "type": "Module",
+      "number": 5,
+      "folder": "module-5-fairness-reciprocity-and-people",
+      "updated": "2026-11-29",
+      "visibility": "public"
     }
 
   ]

@@ -232,6 +232,15 @@
      "folder": "module-4-mental-accounting-and-pricing",
      "updated": "2026-11-23",
      "visibility": "public"
+    },
+    {
+     "id": "fairness-reciprocity-and-people",
+     "title": "Fairness, Reciprocity and People",
+     "type": "Module",
+     "number": 5,
+     "folder": "module-5-fairness-reciprocity-and-people",
+     "updated": "2026-11-29",
+     "visibility": "public"
     }
    ]
   },
@@ -298,6 +307,7 @@
   "content/2026-27/behavioural/module-2-biases-in-your-own-judgement/readings.md",
   "content/2026-27/behavioural/module-3-reference-points-and-framing/readings.md",
   "content/2026-27/behavioural/module-4-mental-accounting-and-pricing/readings.md",
+  "content/2026-27/behavioural/module-5-fairness-reciprocity-and-people/readings.md",
   "content/2026-27/macro/module-1-measuring-output/readings.md",
   "content/2026-27/macro/module-3-inflation-unemployment/readings.md",
   "content/2026-27/macro/module-4-income-spending/readings.md",
