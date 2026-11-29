@@ -12,7 +12,6 @@ Currently, I am an Assistant Professor at the Birla Institute of Management Tech
 
 <a href="/documents/resume_latex/resume1.pdf" class="btn"><i class="fas fa-download" aria-hidden="true"></i> Download my resumé</a>
 
----
 
 ## Education
 
