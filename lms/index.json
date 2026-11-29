@@ -5,7 +5,7 @@
   "$schema": "./courses.schema.json",
   "site": {
    "title": "Courses",
-   "instructor": "Dr. Pawan Ashok Kamble",
+   "instructor": "Pawan Ashok Kamble",
    "institution": "",
    "homepage": "https://pawankb13.github.io",
    "showNotes": true,
