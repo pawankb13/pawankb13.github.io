@@ -405,6 +405,83 @@ $$
 **India, October 2026:** c = 42.6 ÷ 289.2 ≈ 0.15 and r ≈ 0.03 (CRR), so m ≈ 1.15 ÷ 0.18 ≈ **6.5**.
 
 ---
+<!-- layout: activity -->
+## Activity: Money Multiplier Numericals
+
+### Use m = 1 ÷ R and m = (1 + c) ÷ (c + r)
+
+1. **Simple multiplier:** A customer deposits ₹5,000 of cash in a bank. The reserve ratio is R = 20%. Find the money multiplier, the total deposits created and the new loans made by the banking system.
+2. **With currency:** Reserve money M0 = ₹10,000 crore. The public holds currency equal to 20% of deposits (c = 0.20) and banks keep reserves of 5% of deposits (r = 0.05). Find m and the money supply M.
+3. **Policy change:** RBI cuts CRR so that r falls to 0.04. Find the new m and the change in M.
+
+---
+## Solution 1: Simple Multiplier
+
+### Given: cash deposit = ₹5,000, R = 20% = 0.20
+
+<div style="font-size: 1.15em;">
+
+**Step 1: Money multiplier** \
+m = 1 ÷ R = 1 ÷ 0.20 = **5**
+
+**Step 2: Total deposits created** \
+Total deposits = m × initial deposit = 5 × 5,000 = **₹25,000**
+
+**Step 3: Total reserves held** \
+Reserves = R × total deposits = 0.20 × 25,000 = **₹5,000** (the original cash)
+
+**Step 4: New loans made** \
+New loans = total deposits − reserves = 25,000 − 5,000 = **₹20,000**
+
+</div>
+
+---
+## Solution 2: Multiplier with Currency
+
+### Given: M0 = ₹10,000 crore, c = 0.20, r = 0.05
+
+<div style="font-size: 1.15em;">
+
+**Step 1: Money multiplier** \
+m = (1 + c) ÷ (c + r) = (1 + 0.20) ÷ (0.20 + 0.05) = 1.20 ÷ 0.25 = **4.8**
+
+**Step 2: Money supply** \
+M = m × M0 = 4.8 × 10,000 = **₹48,000 crore**
+
+**Step 3: Deposits** \
+M0 = currency + reserves = cD + rD = (0.20 + 0.05)D = 0.25D \
+D = 10,000 ÷ 0.25 = **₹40,000 crore**
+
+**Step 4: Currency and reserves** \
+C = 0.20 × 40,000 = **₹8,000 crore**; reserves = 0.05 × 40,000 = **₹2,000 crore**
+
+**Step 5: Check** \
+M = C + D = 8,000 + 40,000 = ₹48,000 crore; M0 = 8,000 + 2,000 = ₹10,000 crore
+
+</div>
+
+---
+## Solution 3: Effect of a CRR Cut
+
+### Given: r falls from 0.05 to 0.04; M0 = ₹10,000 crore and c = 0.20 unchanged
+
+<div style="font-size: 1.15em;">
+
+**Step 1: New money multiplier** \
+m = (1 + 0.20) ÷ (0.20 + 0.04) = 1.20 ÷ 0.24 = **5**
+
+**Step 2: New money supply** \
+M = m × M0 = 5 × 10,000 = **₹50,000 crore**
+
+**Step 3: Change in money supply** \
+ΔM = 50,000 − 48,000 = **+₹2,000 crore**, a rise of 2,000 ÷ 48,000 ≈ **4.2%**
+
+**Step 4: Interpretation** \
+A lower CRR raises the multiplier from 4.8 to 5, so the same M0 supports more money. Without currency holding, m would be 1 ÷ 0.04 = 25.
+
+</div>
+
+---
 <!-- layout: stat -->
 ## India's Money Multiplier
 
