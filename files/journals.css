@@ -681,3 +681,112 @@ html.jrk-dark-mode #jrk .jrk-theme-thumb {
 }
 html.jrk-dark-mode #jrk .jrk-theme-toggle .jrk-icon-moon { display: none; }
 html.jrk-dark-mode #jrk .jrk-theme-toggle .jrk-icon-sun { display: block; }
+
+
+/* ── Option 1: match main site (Minimal Mistakes / Academic Pages) ── */
+body { background: #fff; }
+
+#jrk {
+  --primary:   #3f4549;
+  --navy:      #52adc8;   /* site $link-color / $info-color */
+  --navy-deep: #3e8296;   /* site $link-color-hover */
+  --teal:      #52adc8;
+  --teal-dark: #3e8296;
+  --ink:       #3d4144;   /* site text */
+  --text:      #494e52;
+  --muted:     #7a8288;   /* site $primary-color / $gray */
+  --faint:     #a4a9ad;
+  --rule:      #f2f3f3;
+  --bg:        #fff;
+  --surface:   #fff;
+  --shadow:       0 1px 3px rgba(0,0,0,.08);
+  --shadow-hover: 0 4px 12px rgba(0,0,0,.12);
+  font-family: -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
+}
+#jrk .card-title, #jrk h1, #jrk h2, #jrk h3, #jrk button, #jrk input, #jrk select { font-family: inherit !important; }
+
+/* Hero → plain white like the site masthead + page title */
+#jrk .jrk-hero { background: #fff; color: #494e52; border-bottom: 1px solid #f2f3f3; }
+#jrk .jrk-brand { color: #7a8288; }
+#jrk .jrk-hero h1 { color: #3d4144; font-weight: 700; }
+#jrk .jrk-title-accent { background: none; -webkit-text-fill-color: #52adc8; color: #52adc8; }
+#jrk .jrk-hero h1::after { background: #52adc8; }
+#jrk .jrk-hero-sub, #jrk #jrk-total { color: #7a8288; }
+#jrk .jrk-home-link, #jrk .jrk-theme-toggle .jrk-theme-track {
+  color: #7a8288; background: #fff; border-color: #dfe2e4;
+}
+#jrk .jrk-home-link:hover { color: #52adc8; border-color: #52adc8; background: #fff; }
+#jrk .jrk-theme-toggle .jrk-theme-track { background: #cbd5e1; }
+#jrk #jrk-search { border: 1px solid #dfe2e4; box-shadow: 0 1px 3px rgba(0,0,0,.06); color: #3d4144; }
+#jrk #jrk-search:focus { border-color: #52adc8; box-shadow: 0 0 0 3px rgba(82,173,200,.25); }
+
+/* Stats strip → light gray band */
+#jrk .jrk-glance { background: #f7f8f8; color: #494e52; border-top: 0; border-bottom: 1px solid #f2f3f3; box-shadow: none; }
+#jrk .jrk-glance .stat-n { color: #52adc8; }
+#jrk .jrk-glance .stat-l { color: #7a8288; }
+#jrk .jrk-glance-stat, #jrk .jrk-glance-stat:first-child { border-color: #e6e8e9; }
+
+#jrk .meta-tag.year { color: #3e8296; background: #eef7fa; border-color: #c9e6ef; }
+#jrk .pg.on { background: #52adc8; border-color: #52adc8; }
+
+/* Footer → like the site footer (light gray, gray text) */
+#jrk .jrk-footer { background: #f2f3f3; color: #7a8288; border-top: 1px solid #e6e8e9; }
+#jrk .jrk-footer h3, #jrk .jrk-footer strong { color: #494e52; }
+
+/* ── Dark mode → site dark palette (#141414 / #2a2a2a) ── */
+html.jrk-dark-mode body { background: #141414; }
+html.jrk-dark-mode #jrk {
+  --ink: #e5e7eb; --text: #d1d5db; --muted: #9ca3af; --faint: #6b7280;
+  --rule: #2a2a2a; --bg: #141414; --surface: #1c1c1c;
+  --navy: #52adc8; --teal: #6cc0d9; --teal-dark: #8fd0e3;
+}
+html.jrk-dark-mode #jrk .jrk-hero { background: #141414; border-bottom-color: #2a2a2a; }
+html.jrk-dark-mode #jrk .jrk-hero h1 { color: #e5e7eb; }
+html.jrk-dark-mode #jrk .jrk-home-link { background: #1c1c1c; border-color: #2a2a2a; color: #d1d5db; }
+html.jrk-dark-mode #jrk #jrk-search { background: #1c1c1c; border-color: #2a2a2a; color: #e5e7eb; }
+html.jrk-dark-mode #jrk .jrk-glance { background: #1c1c1c; border-bottom-color: #2a2a2a; }
+html.jrk-dark-mode #jrk .jrk-glance-stat { border-color: #2a2a2a; }
+html.jrk-dark-mode #jrk .meta-tag.year { background: #16262c; border-color: #234552; color: #8fd0e3; }
+html.jrk-dark-mode #jrk .jrk-footer { background: #1c1c1c; border-top-color: #2a2a2a; color: #9ca3af; }
+html.jrk-dark-mode #jrk .jrk-footer h3, html.jrk-dark-mode #jrk .jrk-footer strong { color: #e5e7eb; }
+
+/* ── Soft neutral off-whites (light mode only) ── */
+html:not(.jrk-dark-mode) body { background: #f7f9fa; }
+html:not(.jrk-dark-mode) #jrk {
+  --bg: #f7f9fa;
+  --surface: #ffffff;
+  --rule: #e9eef1;
+  --shadow:       0 1px 2px rgba(60,80,95,.05), 0 2px 8px rgba(60,80,95,.04);
+  --shadow-hover: 0 6px 18px rgba(60,80,95,.10);
+}
+html:not(.jrk-dark-mode) #jrk .jrk-hero {
+  background: linear-gradient(180deg, #ffffff 0%, #f3f6f8 100%);
+  border-bottom: 0;
+}
+html:not(.jrk-dark-mode) #jrk #jrk-search { background: #fff; border-color: #e1e8ec; box-shadow: 0 2px 10px rgba(82,173,200,.08); }
+html:not(.jrk-dark-mode) #jrk .jrk-filters { background: #fff; border-color: #e9eef1; }
+html:not(.jrk-dark-mode) #jrk .jrk-pill { background: #fff; border-color: #e3e9ed; }
+html:not(.jrk-dark-mode) #jrk .jrk-footer { background: #f1f4f6; border-top-color: #e6ebee; }
+
+/* ── Highlighted blue stats bar ── */
+html:not(.jrk-dark-mode) #jrk .jrk-glance {
+  background: linear-gradient(90deg, #5fb3cc 0%, #6fbdd4 50%, #5fb3cc 100%);
+  border-top: 0; border-bottom: 0;
+  box-shadow: 0 4px 14px rgba(82,173,200,.25);
+}
+html:not(.jrk-dark-mode) #jrk .jrk-glance .stat-n { color: #fff; }
+html:not(.jrk-dark-mode) #jrk .jrk-glance .stat-l { color: #f2fafc; }
+html:not(.jrk-dark-mode) #jrk .jrk-glance-stat,
+html:not(.jrk-dark-mode) #jrk .jrk-glance-stat:first-child { border-color: rgba(255,255,255,.3); }
+
+/* ── Small back arrow ── */
+#jrk .jrk-left { display: flex; align-items: center; gap: 0.5rem; }
+#jrk .jrk-back {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 28px; height: 28px; border-radius: 50%;
+  color: #7a8288; text-decoration: none;
+  transition: color .15s, background .15s, transform .15s;
+}
+#jrk .jrk-back svg { width: 18px; height: 18px; }
+#jrk .jrk-back:hover { color: #52adc8; background: rgba(82,173,200,.1); transform: translateX(-2px); }
+html.jrk-dark-mode #jrk .jrk-back { color: #9ca3af; }

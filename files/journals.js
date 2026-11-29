@@ -18,9 +18,7 @@ if(themeToggle){
   setThemeToggleState();
   themeToggle.addEventListener('click', () => {
     const isDark = themeRoot.classList.toggle('jrk-dark-mode');
-    try {
-      localStorage.setItem('jrk-theme', isDark ? 'dark' : 'light');
-    } catch (e) {}
+    try { localStorage.removeItem('jrk-theme'); } catch (e) {}
     setThemeToggleState();
   });
 }

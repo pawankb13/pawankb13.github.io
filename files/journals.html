@@ -8,17 +8,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-<script>
-(function(){
-  try {
-    var saved = localStorage.getItem('jrk-theme');
-    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-    if (saved === 'dark' || (!saved && prefersDark)) {
-      document.documentElement.classList.add('jrk-dark-mode');
-    }
-  } catch (e) {}
-})();
-</script>
+<!-- Page always opens in light mode; the toggle switches to dark for the current visit. -->
 
 <link rel="stylesheet" href="journals.css">
 </head>
@@ -29,7 +19,12 @@
   <header class="jrk-hero">
     <div class="jrk-container">
       <div class="jrk-topbar">
-        <span class="jrk-brand">Research Resources</span>
+        <div class="jrk-left">
+          <a class="jrk-back" href="https://pawankb13.github.io/resources/" aria-label="Back to Resources" title="Back to Resources">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          </a>
+          <span class="jrk-brand">Research Resources</span>
+        </div>
         <div class="jrk-header-actions">
           <button class="jrk-theme-toggle" id="jrk-theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch to dark mode" title="Switch to dark mode">
             <span class="jrk-theme-track">
