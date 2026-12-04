@@ -58,6 +58,16 @@
       "folder": "module-5-fairness-reciprocity-and-people",
       "updated": "2026-11-29",
       "visibility": "public"
+    }, 
+
+    {
+      "id": "time-and-self-control-and-commitment",
+      "title": "Time and Self-Control and Commitment",
+      "type": "Module",
+      "number": 6,
+      "folder": "module-6-time-and-self-control-and-commitment",
+      "updated": "2026-11-29",
+      "visibility": "public"
     }
 
   ]
