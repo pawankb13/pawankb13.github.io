@@ -243,11 +243,11 @@
      "visibility": "public"
     },
     {
-     "id": "time-and-self-control-and-commitment",
-     "title": "Time and Self-Control and Commitment",
+     "id": "time-self-control-and-commitment",
+     "title": "Time, Self-Control and Commitment",
      "type": "Module",
      "number": 6,
-     "folder": "module-6-time-and-self-control-and-commitment",
+     "folder": "module-6-time-self-control-and-commitment",
      "updated": "2026-11-29",
      "visibility": "public"
     }
