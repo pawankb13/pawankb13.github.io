@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 600" width="1240" height="600" font-family="Arial, sans-serif">
+<defs><marker id="mc0504d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0504d"/></marker></defs>
+<rect width="1240" height="600" fill="#fff"/>
+<line x1="110.0" y1="100.0" x2="110.0" y2="470.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt"/>
+<line x1="110.0" y1="470.0" x2="570.0" y2="470.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt"/>
+<text x="570.0" y="540.0" font-size="28" fill="#555c61" text-anchor="end" font-weight="400">Real money balances, M/P</text>
+<text x="102.0" y="84.0" font-size="28" fill="#555c61" text-anchor="start" font-weight="400">Interest rate, i</text>
+<text x="335.0" y="50.0" font-size="30" fill="#2f3437" text-anchor="middle" font-weight="700">Money market</text>
+<line x1="335.0" y1="470.0" x2="335.0" y2="123.1" stroke="#2f3437" stroke-width="6" stroke-linecap="round"/>
+<text x="347.0" y="141.1" font-size="28" fill="#2f3437" text-anchor="start" font-weight="700">M/P</text>
+<line x1="149.4" y1="123.1" x2="439.1" y2="460.2" stroke="#3d8296" stroke-width="6" stroke-linecap="round"/>
+<text x="425.0" y="149.3" font-size="28" fill="#3d8296" text-anchor="start" font-weight="700">L(Y₁)</text>
+<line x1="205.6" y1="123.1" x2="495.3" y2="460.2" stroke="#c0504d" stroke-width="6" stroke-linecap="round"/>
+<text x="425.0" y="188.5" font-size="28" fill="#c0504d" text-anchor="start" font-weight="700">L(Y₂): higher Y</text>
+<circle cx="335.0" cy="339.1" r="11" fill="#3d8296" stroke="#fff" stroke-width="3"/>
+<text x="98.0" y="349.1" font-size="28" fill="#3d8296" text-anchor="end" font-weight="700">i₁</text>
+<circle cx="335.0" cy="273.6" r="11" fill="#c0504d" stroke="#fff" stroke-width="3"/>
+<text x="98.0" y="283.6" font-size="28" fill="#c0504d" text-anchor="end" font-weight="700">i₂</text>
+<line x1="740.0" y1="100.0" x2="740.0" y2="470.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt"/>
+<line x1="740.0" y1="470.0" x2="1190.0" y2="470.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt"/>
+<text x="1190.0" y="540.0" font-size="28" fill="#555c61" text-anchor="end" font-weight="400">Income, output, Y</text>
+<text x="732.0" y="84.0" font-size="28" fill="#555c61" text-anchor="start" font-weight="400">Interest rate, i</text>
+<text x="960.0" y="50.0" font-size="30" fill="#2f3437" text-anchor="middle" font-weight="700">LM curve</text>
+<line x1="754.7" y1="384.9" x2="1165.3" y2="201.6" stroke="#c0504d" stroke-width="6" stroke-linecap="round"/>
+<text x="1145.3" y="205.6" font-size="32" fill="#c0504d" text-anchor="end" font-weight="700">LM</text>
+<line x1="335.0" y1="339.1" x2="857.3" y2="339.1" stroke="#3d8296" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 7"/>
+<line x1="857.3" y1="339.1" x2="857.3" y2="470.0" stroke="#3d8296" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 7"/>
+<circle cx="857.3" cy="339.1" r="11" fill="#3d8296" stroke="#fff" stroke-width="3"/>
+<text x="857.3" y="506.0" font-size="28" fill="#3d8296" text-anchor="middle" font-weight="700">Y₁</text>
+<line x1="335.0" y1="273.6" x2="1004.0" y2="273.6" stroke="#c0504d" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 7"/>
+<line x1="1004.0" y1="273.6" x2="1004.0" y2="470.0" stroke="#c0504d" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 7"/>
+<circle cx="1004.0" cy="273.6" r="11" fill="#c0504d" stroke="#fff" stroke-width="3"/>
+<text x="1004.0" y="506.0" font-size="28" fill="#c0504d" text-anchor="middle" font-weight="700">Y₂</text>
+<line x1="407.0" y1="362.0" x2="465.5" y2="339.1" stroke="#c0504d" stroke-width="4" stroke-linecap="round" marker-end="url(#mc0504d)"/>
+</svg>

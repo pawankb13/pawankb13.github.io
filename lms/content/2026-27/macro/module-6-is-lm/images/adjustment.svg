@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" width="800" height="650" font-family="Arial, sans-serif">
+<defs><marker id="mb5852a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5852a"/></marker><marker id="m3a8a3a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3a8a3a"/></marker></defs>
+<rect width="800" height="650" fill="#fff"/>
+<line x1="120.0" y1="70.0" x2="120.0" y2="530.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt"/>
+<line x1="120.0" y1="530.0" x2="750.0" y2="530.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt"/>
+<text x="750.0" y="600.0" font-size="28" fill="#555c61" text-anchor="end" font-weight="400">Income, output, Y</text>
+<text x="112.0" y="54.0" font-size="28" fill="#555c61" text-anchor="start" font-weight="400">Interest rate, i</text>
+<line x1="187.8" y1="95.9" x2="565.6" y2="508.8" stroke="#3d8296" stroke-width="6" stroke-linecap="round"/>
+<text x="197.8" y="99.9" font-size="30" fill="#3d8296" text-anchor="start" font-weight="700">IS</text>
+<line x1="131.6" y1="460.1" x2="716.8" y2="140.4" stroke="#c0504d" stroke-width="6" stroke-linecap="round"/>
+<text x="726.8" y="152.4" font-size="30" fill="#c0504d" text-anchor="start" font-weight="700">LM</text>
+<circle cx="178.1" cy="159.4" r="12" fill="#b5852a" stroke="#fff" stroke-width="3"/>
+<text x="178.1" y="139.4" font-size="30" fill="#b5852a" text-anchor="middle" font-weight="700">A</text>
+<line x1="178.1" y1="177.9" x2="178.1" y2="410.9" stroke="#b5852a" stroke-width="5" stroke-linecap="round" marker-end="url(#mb5852a)"/>
+<circle cx="178.1" cy="434.7" r="11" fill="#b5852a" stroke="#fff" stroke-width="3"/>
+<text x="178.1" y="474.7" font-size="30" fill="#b5852a" text-anchor="middle" font-weight="700">B</text>
+<line x1="205.2" y1="419.9" x2="369.9" y2="329.9" stroke="#3a8a3a" stroke-width="5" stroke-linecap="round" marker-end="url(#m3a8a3a)"/>
+<circle cx="391.2" cy="318.2" r="13" fill="#2f3437" stroke="#fff" stroke-width="3"/>
+<text x="391.2" y="296.2" font-size="32" fill="#2f3437" text-anchor="middle" font-weight="700">E</text>
+<text x="191.7" y="254.7" font-size="24" fill="#b5852a" text-anchor="start" font-weight="700">Fast:</text>
+<text x="191.7" y="282.7" font-size="24" fill="#b5852a" text-anchor="start" font-weight="400">i falls</text>
+<text x="220.8" y="461.2" font-size="24" fill="#3a8a3a" text-anchor="start" font-weight="700">Slow: output</text>
+<text x="220.8" y="489.2" font-size="24" fill="#3a8a3a" text-anchor="start" font-weight="400">rises along LM</text>
+</svg>

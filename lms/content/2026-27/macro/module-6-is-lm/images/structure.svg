@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" font-family="Arial, sans-serif">
+<defs><marker id="m2f3437" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f3437"/></marker><marker id="mc0504d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0504d"/></marker><marker id="m3d8296" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d8296"/></marker></defs>
+<rect width="900" height="560" fill="#fff"/>
+<rect x="40.0" y="40.0" width="360.0" height="300.0" rx="10" fill="#fbf3f3" stroke="#c0504d" stroke-width="3"/>
+<text x="220.0" y="85.0" font-size="30" fill="#2f3437" text-anchor="middle" font-weight="700">Assets markets</text>
+<rect x="70.0" y="115.0" width="145.0" height="190.0" rx="10" fill="#fff" stroke="#c0504d" stroke-width="3"/>
+<text x="142.0" y="160.0" font-size="28" fill="#c0504d" text-anchor="middle" font-weight="700">Money</text>
+<text x="142.0" y="200.0" font-size="28" fill="#c0504d" text-anchor="middle" font-weight="700">market</text>
+<text x="142.0" y="250.0" font-size="26" fill="#555c61" text-anchor="middle" font-weight="400">L = M/P</text>
+<rect x="230.0" y="115.0" width="145.0" height="190.0" rx="10" fill="#fff" stroke="#9aa0a4" stroke-width="3"/>
+<text x="302.0" y="160.0" font-size="28" fill="#555c61" text-anchor="middle" font-weight="700">Bond</text>
+<text x="302.0" y="200.0" font-size="28" fill="#555c61" text-anchor="middle" font-weight="700">market</text>
+<text x="302.0" y="250.0" font-size="24" fill="#555c61" text-anchor="middle" font-weight="400">(clears too)</text>
+<rect x="500.0" y="40.0" width="360.0" height="300.0" rx="10" fill="#eef5f7" stroke="#3d8296" stroke-width="3"/>
+<text x="680.0" y="85.0" font-size="30" fill="#2f3437" text-anchor="middle" font-weight="700">Goods market</text>
+<text x="680.0" y="150.0" font-size="28" fill="#3d8296" text-anchor="middle" font-weight="700">Aggregate demand</text>
+<text x="680.0" y="200.0" font-size="30" fill="#555c61" text-anchor="middle" font-weight="400">↓</text>
+<text x="680.0" y="250.0" font-size="28" fill="#3d8296" text-anchor="middle" font-weight="700">Output, Y = AD</text>
+<line x1="400.0" y1="120.0" x2="495.0" y2="120.0" stroke="#2f3437" stroke-width="5" stroke-linecap="round" marker-end="url(#m2f3437)"/>
+<text x="450.0" y="108.0" font-size="22" fill="#555c61" text-anchor="middle" font-weight="400"></text>
+<text x="450.0" y="108.0" font-size="32" fill="#2f3437" text-anchor="middle" font-weight="700">i</text>
+<line x1="500.0" y1="270.0" x2="405.0" y2="270.0" stroke="#2f3437" stroke-width="5" stroke-linecap="round" marker-end="url(#m2f3437)"/>
+<text x="452.0" y="258.0" font-size="32" fill="#2f3437" text-anchor="middle" font-weight="700">Y</text>
+<text x="450.0" y="160.0" font-size="22" fill="#555c61" text-anchor="middle" font-weight="400">Interest</text>
+<text x="450.0" y="184.0" font-size="22" fill="#555c61" text-anchor="middle" font-weight="400">rate</text>
+<text x="452.0" y="305.0" font-size="22" fill="#555c61" text-anchor="middle" font-weight="400">Income</text>
+<rect x="70.0" y="410.0" width="300.0" height="100.0" rx="10" fill="#fff" stroke="#c0504d" stroke-width="3"/>
+<text x="220.0" y="470.0" font-size="28" fill="#c0504d" text-anchor="middle" font-weight="700">Monetary policy</text>
+<line x1="220.0" y1="405.0" x2="220.0" y2="345.0" stroke="#c0504d" stroke-width="5" stroke-linecap="round" marker-end="url(#mc0504d)"/>
+<rect x="530.0" y="410.0" width="300.0" height="100.0" rx="10" fill="#fff" stroke="#3d8296" stroke-width="3"/>
+<text x="680.0" y="470.0" font-size="28" fill="#3d8296" text-anchor="middle" font-weight="700">Fiscal policy</text>
+<line x1="680.0" y1="405.0" x2="680.0" y2="345.0" stroke="#3d8296" stroke-width="5" stroke-linecap="round" marker-end="url(#m3d8296)"/>
+</svg>
