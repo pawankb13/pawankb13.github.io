@@ -57,28 +57,15 @@ Spending sets the interest rate. The interest rate sets spending.
 
 ---
 <!-- layout: table -->
-## Where This Module Fits
-
-### From two separate markets to one model
-
-| Module | Market | What it explains | What it took as given |
-|---|---|---|---|
-| **4** Income and spending | Goods | Output from spending: Y = AD | The interest rate |
-| **5** Monetary system | Money | The interest rate from money demand and supply | Income |
-| **6** IS-LM | Both | Output **and** the interest rate together | The price level |
-| **Next** Aggregate supply | All | Output **and** prices | Nothing |
-
----
-<!-- layout: table -->
 ## How We Build the Model
 
 ### One market at a time, then both together
 
 | Step | Market | Unknowns | What we get |
 |---|---|---|---|
-| **1** | Goods market | Y and i | The **IS curve**: pairs of i and Y that clear the goods market |
-| **2** | Money market | Y and i | The **LM curve**: pairs of i and Y that clear the money market |
-| **3** | Both markets | Y and i | **Equilibrium**: the one pair on both curves |
+| **1** | Goods market | $Y$ and $i$ | The **IS curve**: pairs of $i$ and $Y$ that clear the goods market |
+| **2** | Money market | $Y$ and $i$ | The **LM curve**: pairs of $i$ and $Y$ that clear the money market |
+| **3** | Both markets | $Y$ and $i$ | **Equilibrium**: the one pair on both curves |
 
 > At each step, ask: **which market am I in?** This one habit makes IS-LM easy to follow.
 
@@ -107,51 +94,35 @@ Spending sets the interest rate. The interest rate sets spending.
 
 ### What we hold fixed in this module
 
-**1. The price level P is fixed**
+**1. The price level $P$ is fixed**
 - Firms supply any output demanded at the given price. We relax this when we derive the AD curve.
 
 **2. A closed economy**
 - No exports or imports here. The open economy comes in a later module.
 
 **3. Two assets: money and bonds**
-- Money pays no interest. Bonds earn interest i.
+- Money pays no interest. Bonds earn interest $i$.
 - When the money market clears, the bond market also clears.
 
 **4. Expected inflation is zero**
 - So the nominal and real interest rates are the same.
 
 ---
-## Our Model Economy
-
-### One set of numbers for the whole module
-
-**Goods market**
-- Consumption: C = 0.8 × disposable income. Tax rate t = 0.25. So **C = 0.6Y**.
-- Investment: **I = 900 − 50i**
-- Government purchases: **G = 800**
-
-**Money market**
-- Money demand: **L = 0.25Y − 62.5i**
-- Real money supply: **M/P = 500**
-
-> Y is in ₹ crore. i is in percent: i = 6 means 6%. Every worked problem in this module uses these numbers.
-
----
 <!-- layout: table -->
 ## Symbols in Plain Words
 
-### Each symbol, what it means, and its value in our economy
+### Each symbol and what it means
 
-| Symbol | Meaning | Our value |
-|---|---|---|
-| Ā | Autonomous spending: spending that does not depend on Y or i | 1,700 |
-| α<sub>G</sub> | Goods market multiplier: 1 ÷ [1 − c(1 − t)] | 2.5 |
-| b | Fall in investment when i rises by 1 point | 50 |
-| k | Rise in money demand when income rises by ₹1 | 0.25 |
-| h | Fall in money demand when i rises by 1 point | 62.5 |
-| γ | Fiscal multiplier in IS-LM, after i adjusts | 1.67 |
+| Symbol | Meaning |
+|---|---|
+| $\bar{A}$ | Autonomous spending: spending that does not depend on $Y$ or $i$ |
+| $\alpha_G$ | Goods market multiplier: $1 / [1 - c(1 - t)]$ |
+| $b$ | Fall in investment when $i$ rises by 1 point |
+| $k$ | Rise in money demand when income rises by ₹1 |
+| $h$ | Fall in money demand when $i$ rises by 1 point |
+| $\gamma$ | Fiscal multiplier in IS-LM, after $i$ adjusts |
 
-> **Labels:** 0 marks the start and 1 the result. A prime (′) marks a curve or point after a change: IS → IS′, E → E′.
+> $Y$ is in ₹ crore. $i$ is in percent: $i = 6$ means 6%. **Labels:** 0 marks the start and 1 the result. A prime ($'$) marks a curve or point after a change: $\text{IS} \rightarrow \text{IS}'$, $E \rightarrow E'$.
 
 ---
 <!-- layout: section -->
@@ -168,15 +139,15 @@ Where investment equals saving
 
 <div style="flex: 1;">
 
-- Investment: **I = Ī − bi**
-- Ī is autonomous investment. b shows how strongly investment reacts to i.
-- The interest rate is the **cost of borrowing** for a firm. A higher i makes fewer projects profitable.
-- Our economy: I = 900 − 50i.
-- At i = 8%, I = 500. At i = 4%, I = 700.
+- Investment: $\boldsymbol{I = \bar{I} - bi}$
+- $\bar{I}$ is autonomous investment. $b$ shows how strongly investment reacts to $i$.
+- The interest rate is the **cost of borrowing** for a firm. A higher $i$ makes fewer projects profitable.
+- Example: $I = 450 - 20i$.
+- At $i = 10\%$, $I = 250$. At $i = 5\%$, $I = 350$.
 
 </div>
 
-<img src="images/investment.svg" alt="Investment schedule I = 900 − 50i" style="height: 440px; width: auto; max-width: 56%; flex: none;">
+<img src="images/investment.svg" alt="Investment schedule I = 450 − 20i" style="height: 440px; width: auto; max-width: 56%; flex: none;">
 
 </div>
 
@@ -189,21 +160,59 @@ Where investment equals saving
 - **Firms:** compare the return on a new plant with the cost of a loan. A higher rate drops marginal projects.
 - **The RBI's moves:** the repo rate fell from 6.50% to 5.25% in 2025. It rose to 5.50% in October 2026 and to **6.00%** in December 2026. Loan rates follow these moves.
 
-> The interest rate also affects spending on durables such as cars. We include this in b.
+> The interest rate also affects spending on durables such as cars. We include this in $b$.
 
 ---
 ## Aggregate Demand with the Interest Rate
 
-### Add I = Ī − bi to the Keynesian cross
+### Build AD from its parts, now with $I = \bar{I} - bi$
 
 $$
-AD = \bar{A} + c(1 - t)Y - bi
+\begin{aligned}
+AD &= C + I + G \\[4pt]
+Y_D &= Y - tY + \overline{TR} && \text{disposable income} \\
+C &= \bar{C} + cY_D && \text{households} \\
+  &= \bar{C} + c\,\overline{TR} + c(1 - t)Y \\[4pt]
+I &= \bar{I} - bi && \text{firms: higher } i \text{, less investment} \\
+G &= \bar{G} && \text{government} \\[4pt]
+AD &= \bar{C} + c\,\overline{TR} + c(1 - t)Y + \bar{I} - bi + \bar{G} \\
+   &= \underbrace{(\bar{C} + c\,\overline{TR} + \bar{I} + \bar{G})}_{\bar{A}\ \text{(autonomous)}} + c(1 - t)Y - bi \\[4pt]
+AD &= \bar{A} + c(1 - t)Y - bi
+\end{aligned}
 $$
 
-- Ā = C̄ + cTR + Ī + Ḡ is autonomous spending.
-- A **higher i** lowers AD at every level of income.
-- Our economy: **AD = 1,700 + 0.6Y − 50i**
-- The goods market clears when **Y = AD**.
+> A **higher $i$** lowers AD at every level of income. The goods market clears when $\boldsymbol{Y = AD}$.
+
+---
+<!-- layout: activity -->
+## Numerical: Aggregate Demand
+
+### The situation
+
+- Autonomous consumption $\bar{C} = 100$ and transfers $\overline{TR} = 50$
+- Marginal propensity to consume $c = 0.8$ and tax rate $t = 0.25$
+- Investment: $I = 500 - 30i$
+- Government purchases: $\bar{G} = 400$
+
+1. Calculate autonomous spending $\bar{A}$.
+2. Write the AD equation.
+3. Calculate AD when $Y = 2{,}000$ and $i = 6\%$.
+
+---
+## Numerical: Aggregate Demand (Solution)
+
+$$
+\begin{aligned}
+\bar{A} &= \bar{C} + c\,\overline{TR} + \bar{I} + \bar{G} \\
+&= 100 + 0.8(50) + 500 + 400 \\
+&= \mathbf{1{,}040} \\[6pt]
+c(1 - t) &= 0.8(1 - 0.25) = 0.6 \\[6pt]
+AD &= \bar{A} + c(1 - t)Y - bi \\
+&= \mathbf{1{,}040 + 0.6Y - 30i} \\[6pt]
+Y = 2{,}000,\ i = 6: \quad AD &= 1{,}040 + 0.6(2{,}000) - 30(6) \\
+&= 1{,}040 + 1{,}200 - 180 = \mathbf{2{,}060}
+\end{aligned}
+$$
 
 ---
 ## Deriving the IS Curve Graphically
@@ -212,12 +221,14 @@ $$
 
 <div style="flex: 1;">
 
+**Example:** $AD = 1{,}200 + 0.5Y - 40i$
+
 **Top: Keynesian cross**
-- At i₁ = 8%: AD = 1,300 + 0.6Y. Output is Y₁ = 3,250 (E₁).
-- At i₂ = 4%: investment is higher. AD = 1,500 + 0.6Y. Output is Y₂ = 3,750 (E₂).
+- At $i_1 = 10\%$: $AD = 800 + 0.5Y$. Output is $Y_1 = 1{,}600$ ($E_1$).
+- At $i_2 = 5\%$: investment is higher. $AD = 1{,}000 + 0.5Y$. Output is $Y_2 = 2{,}000$ ($E_2$).
 
 **Bottom: IS curve**
-- Plot E₁ (3,250, 8%) and E₂ (3,750, 4%).
+- Plot $E_1\ (1{,}600,\ 10\%)$ and $E_2\ (2{,}000,\ 5\%)$.
 - Join them: the **IS curve**.
 
 </div>
@@ -229,17 +240,18 @@ $$
 ---
 ## The IS Curve: Equation
 
-### Solve Y = AD for Y, step by step
+### Solve $Y = AD$ for $Y$
 
-**Step 1:** $Y = \bar{A} + c(1 - t)Y - bi$
-
-**Step 2:** $Y - c(1 - t)Y = \bar{A} - bi$
-
-**Step 3:** $Y\,[1 - c(1 - t)] = \bar{A} - bi$
-
-**Step 4:** $Y = \alpha_G(\bar{A} - bi)$, where $\alpha_G = \dfrac{1}{1 - c(1 - t)}$
-
-**Our economy:** Y = 2.5(1,700 − 50i), so **Y = 4,250 − 125i**
+$$
+\begin{aligned}
+Y &= AD && \text{goods market clears} \\
+Y &= \bar{A} + c(1 - t)Y - bi \\
+Y - c(1 - t)Y &= \bar{A} - bi \\
+Y\,[1 - c(1 - t)] &= \bar{A} - bi \\
+Y &= \frac{1}{1 - c(1 - t)}\,(\bar{A} - bi) \\[6pt]
+Y &= \alpha_G(\bar{A} - bi) && \alpha_G = \frac{1}{1 - c(1 - t)}
+\end{aligned}
+$$
 
 ---
 ## The Slope of the IS Curve
@@ -250,11 +262,11 @@ $$
 
 <div style="flex: 1;">
 
-- Along IS, a 1-point fall in i raises Y by **α<sub>G</sub> × b**.
-- Our economy: 2.5 × 50 = **125**.
-- **Flat IS:** investment reacts strongly to i (large b), or the multiplier is large.
-- **Steep IS:** small b or a small multiplier.
-- A higher tax rate t lowers α<sub>G</sub>. IS gets steeper.
+- Along IS, a 1-point fall in $i$ raises $Y$ by $\boldsymbol{\alpha_G \times b}$.
+- Example: if $\alpha_G = 2$ and $b = 40$, $Y$ rises by $2 \times 40 = \boldsymbol{80}$.
+- **Flat IS:** investment reacts strongly to $i$ (large $b$), or the multiplier is large.
+- **Steep IS:** small $b$ or a small multiplier.
+- A higher tax rate $t$ lowers $\alpha_G$. IS gets steeper.
 
 </div>
 
@@ -271,10 +283,10 @@ $$
 
 <div style="flex: 1;">
 
-- A rise in Ā shifts IS **right** by **α<sub>G</sub> × ΔĀ** at every i.
-- Example: G rises by 150. IS moves right by 2.5 × 150 = 375.
-- New IS: Y = 4,625 − 125i.
-- **Right shift:** higher G, tax cuts, higher transfers, stronger confidence.
+- A rise in $\bar{A}$ shifts IS **right** by $\boldsymbol{\alpha_G \times \Delta\bar{A}}$ at every $i$.
+- Example: IS is $Y = 2(1{,}500 - 40i) = 3{,}000 - 80i$. $G$ rises by 100. IS moves right by $2 \times 100 = 200$.
+- New IS: $Y = 2(1{,}600 - 40i) = 3{,}200 - 80i$.
+- **Right shift:** higher $G$, tax cuts, higher transfers, stronger confidence.
 - **Left shift:** the reverse.
 
 </div>
@@ -289,30 +301,32 @@ $$
 
 ### A different economy
 
-- Consumption: C = 0.75 × disposable income, with t = 0.2
-- Investment: I = 1,000 − 40i
-- Government purchases: G = 600
+- Consumption: $C = 0.75\,Y_D$, with $t = 0.2$
+- Investment: $I = 1{,}000 - 40i$
+- Government purchases: $G = 600$
 
-1. Find the multiplier α<sub>G</sub>.
+1. Find the multiplier $\alpha_G$.
 2. Find the equation of the IS curve.
-3. What is output on the IS curve when i = 5%?
+3. What is output on the IS curve when $i = 5\%$?
 
 ---
 ## Quick Check: Solution
 
-### Set Y = C + I + G
+### Set $Y = C + I + G$
 
-**Step 1:** Y = 0.75(0.8)Y + 1,000 − 40i + 600
-
-**Step 2:** Y = 0.6Y + 1,600 − 40i
-
-**Step 3:** 0.4Y = 1,600 − 40i
-
-**Step 4:** α<sub>G</sub> = 1 ÷ 0.4 = **2.5**
-
-**Step 5:** IS: Y = 2.5(1,600 − 40i), so **Y = 4,000 − 100i**
-
-**Step 6:** At i = 5: Y = 4,000 − 500 = **3,500**
+$$
+\begin{aligned}
+C &= 0.75(1 - 0.2)Y = 0.6Y \\[6pt]
+Y &= C + I + G \\
+Y &= 0.6Y + 1{,}000 - 40i + 600 \\
+Y &= 0.6Y + 1{,}600 - 40i \\
+0.4Y &= 1{,}600 - 40i \\
+Y &= \frac{1}{0.4}\,(1{,}600 - 40i) && \alpha_G = \frac{1}{0.4} = \mathbf{2.5} \\
+Y &= 2.5(1{,}600 - 40i) \\
+Y &= \mathbf{4{,}000 - 100i} && \text{IS curve} \\[6pt]
+i = 5: \quad Y &= 4{,}000 - 100(5) = \mathbf{3{,}500}
+\end{aligned}
+$$
 
 ---
 <!-- layout: section -->
@@ -329,40 +343,40 @@ $$
 L = kY - hi
 $$
 
-**1. Income raises money demand (k)**
+**1. Income raises money demand ($k$)**
 - More income means more spending. People hold more money for transactions.
-- Our economy: k = 0.25. Each extra ₹100 of income raises money demand by ₹25.
+- Example: if $k = 0.5$, each extra ₹100 of income raises money demand by ₹50.
 
-**2. The interest rate lowers money demand (h)**
-- Money pays no interest. Bonds do. A higher i raises the **cost of holding money**.
-- Our economy: h = 62.5. A 1-point rise in i cuts money demand by 62.5.
+**2. The interest rate lowers money demand ($h$)**
+- Money pays no interest. Bonds do. A higher $i$ raises the **cost of holding money**.
+- Example: if $h = 40$, a 1-point rise in $i$ cuts money demand by 40.
 
-> The RBI sets the **nominal** money supply M. With P fixed, it also sets **real** money M/P.
+> The RBI sets the **nominal** money supply $M$. With $P$ fixed, it also sets **real** money $M/P$.
 
 ---
 ## Deriving the LM Curve Graphically
 
 <img src="images/lm-derivation.svg" alt="LM curve derived from the money market" style="display: block; height: 370px; width: auto; max-width: 100%; margin: 0 auto;">
 
-- **Left:** at Y₁ = 3,000, money demand meets M/P = 500 at i₁ = 4%. At Y₂ = 3,500, demand is higher, so i₂ = 6%.
-- **Right:** plot (3,000, 4%) and (3,500, 6%). Join them: the **LM curve**.
+- **Example:** $L = 0.5Y - 100i$ and $M/P = 600$.
+- **Left:** at $Y_1 = 1{,}600$, money demand meets $M/P = 600$ at $i_1 = 2\%$. At $Y_2 = 2{,}000$, demand is higher, so $i_2 = 4\%$.
+- **Right:** plot $(1{,}600,\ 2\%)$ and $(2{,}000,\ 4\%)$. Join them: the **LM curve**.
 
 ---
 ## The LM Curve: Equation
 
 ### Set money demand equal to real money supply
 
-**Step 1:** $kY - hi = \dfrac{M}{P}$
+$$
+\begin{aligned}
+L &= \frac{M}{P} && \text{money market clears} \\
+kY - hi &= \frac{M}{P} \\
+hi &= kY - \frac{M}{P} \\
+i &= \frac{1}{h}\left(kY - \frac{M}{P}\right) && \text{LM curve}
+\end{aligned}
+$$
 
-**Step 2:** $hi = kY - \dfrac{M}{P}$
-
-**Step 3:** $i = \dfrac{1}{h}\left(kY - \dfrac{M}{P}\right)$
-
-**Our economy:** 62.5i = 0.25Y − 500
-
-Solve for Y: 0.25Y = 500 + 62.5i, so **Y = 2,000 + 250i**
-
-- The curve slopes **up**: higher income raises money demand. With fixed money, i must rise to bring demand back down.
+- The curve slopes **up**: higher income raises money demand. With fixed money, $i$ must rise to bring demand back down.
 
 ---
 ## The Slope of the LM Curve
@@ -373,11 +387,11 @@ Solve for Y: 0.25Y = 500 + 62.5i, so **Y = 2,000 + 250i**
 
 <div style="flex: 1;">
 
-- Along LM, a 1-point rise in i goes with a rise in Y of **h ÷ k**.
-- Our economy: 62.5 ÷ 0.25 = **250**.
-- **Steep LM:** money demand barely reacts to i (small h).
-- **Flat LM:** money demand reacts strongly to i (large h).
-- Extremes: h = 0 gives a **vertical** LM. A very large h gives a **horizontal** LM.
+- Along LM, a 1-point rise in $i$ goes with a rise in $Y$ of $\boldsymbol{h / k}$.
+- Example: if $h = 80$ and $k = 0.4$, $Y$ rises by $80 / 0.4 = \boldsymbol{200}$.
+- **Steep LM:** money demand barely reacts to $i$ (small $h$).
+- **Flat LM:** money demand reacts strongly to $i$ (large $h$).
+- Extremes: $h = 0$ gives a **vertical** LM. A very large $h$ gives a **horizontal** LM.
 
 </div>
 
@@ -394,8 +408,8 @@ Solve for Y: 0.25Y = 500 + 62.5i, so **Y = 2,000 + 250i**
 
 <div style="flex: 1;">
 
-- A rise in M/P shifts LM **right**: at the same Y, i is lower.
-- At Y = 3,500, a rise in M/P from 500 to 600 cuts i from 6% to 4.4%.
+- A rise in $M/P$ shifts LM **right**: at the same $Y$, $i$ is lower.
+- Example: $L = 0.25Y - 50i$. At $Y = 4{,}000$, a rise in $M/P$ from 800 to 900 cuts $i$ from 4% to 2%.
 - **Right shift:** the RBI adds money, or the price level falls.
 - **Left shift:** the RBI drains money, or the price level rises.
 - The price-level effect gives us the AD curve later.
@@ -412,29 +426,32 @@ Solve for Y: 0.25Y = 500 + 62.5i, so **Y = 2,000 + 250i**
 
 ### A different economy
 
-- Money demand: L = 0.2Y − 50i
-- Real money supply: M/P = 600
+- Money demand: $L = 0.2Y - 50i$
+- Real money supply: $M/P = 600$
 
 1. Find the equation of the LM curve.
-2. What is the interest rate on the LM curve when Y = 4,000?
-3. M/P rises to 700. Find the new LM curve.
+2. What is the interest rate on the LM curve when $Y = 4{,}000$?
+3. $M/P$ rises to 700. Find the new LM curve.
 
 ---
 ## Quick Check: Solution
 
-### Set L = M/P
+### Set $L = M/P$
 
-**Step 1:** 600 = 0.2Y − 50i
-
-**Step 2:** 0.2Y = 600 + 50i
-
-**Step 3:** LM curve: **Y = 3,000 + 250i**
-
-**Step 4:** At Y = 4,000: 50i = 800 − 600 = 200, so **i = 4%**
-
-**Step 5:** New money: 0.2Y = 700 + 50i
-
-**Step 6:** New LM: **Y = 3,500 + 250i**. It moves right by 500.
+$$
+\begin{aligned}
+0.2Y - 50i &= 600 \\
+0.2Y &= 600 + 50i \\
+Y &= \frac{600 + 50i}{0.2} \\
+Y &= \mathbf{3{,}000 + 250i} && \text{LM curve} \\[6pt]
+Y = 4{,}000: \quad 0.2(4{,}000) - 50i &= 600 \\
+800 - 50i &= 600 \\
+50i &= 200 \\
+i &= \mathbf{4\%} \\[6pt]
+M/P = 700: \quad 0.2Y &= 700 + 50i \\
+Y &= \mathbf{3{,}500 + 250i} && \text{LM shifts right by 500}
+\end{aligned}
+$$
 
 ---
 <!-- layout: section -->
@@ -451,10 +468,10 @@ Both markets clear together
 
 <div style="flex: 1;">
 
-- **E** is the only point on both curves.
-- At E, the goods market clears: Y = AD.
-- At E, the money market clears: L = M/P.
-- The equilibrium values are **i₀** and **Y₀**.
+- $\boldsymbol{E}$ is the only point on both curves.
+- At $E$, the goods market clears: $Y = AD$.
+- At $E$, the money market clears: $L = M/P$.
+- The equilibrium values are $\boldsymbol{i_0}$ and $\boldsymbol{Y_0}$.
 
 </div>
 
@@ -463,40 +480,60 @@ Both markets clear together
 </div>
 
 ---
-## Solving Our Model Economy
+<!-- layout: activity -->
+## Numerical: Find the Equilibrium
+
+### The situation
+
+- Consumption: $C = 100 + 0.5Y$
+- Investment: $I = 400 - 20i$
+- Government purchases: $G = 300$
+- Money demand: $L = 0.5Y - 40i$
+- Real money supply: $M/P = 500$
+
+1. Find the IS curve and the LM curve.
+2. Calculate the equilibrium interest rate and output.
+3. Calculate investment and consumption, and check that $C + I + G = Y$.
+
+---
+## Numerical: Find the Equilibrium (Solution)
 
 <div style="display: flex; gap: 36px; align-items: center;">
 
 <div style="flex: 1;">
 
-**Step 1:** IS = LM: 4,250 − 125i = 2,000 + 250i
-
-**Step 2:** 375i = 2,250, so **i = 6%**
-
-**Step 3:** Y = 2,000 + 250 × 6 = **3,500**
-
-**Step 4:** I = 900 − 50 × 6 = **600**
-
-**Step 5:** Check: C + I + G = 2,100 + 600 + 800 = 3,500
+$$
+\begin{aligned}
+\text{IS:}\quad 0.5Y = 800 - 20i \;\Rightarrow\; Y &= 1{,}600 - 40i \\
+\text{LM:}\quad 0.5Y = 500 + 40i \;\Rightarrow\; Y &= 1{,}000 + 80i \\[6pt]
+1{,}600 - 40i &= 1{,}000 + 80i \\
+600 &= 120i \\
+i &= \mathbf{5\%} \\[6pt]
+Y &= 1{,}000 + 80(5) = \mathbf{1{,}400} \\
+I &= 400 - 20(5) = \mathbf{300} \\
+C &= 100 + 0.5(1{,}400) = 800 \\[6pt]
+C + I + G &= 800 + 300 + 300 = 1{,}400 \;\checkmark
+\end{aligned}
+$$
 
 </div>
 
-<img src="images/equilibrium-num.svg" alt="Equilibrium of the model economy at i = 6% and Y = 3,500" style="height: 420px; width: auto; max-width: 52%; flex: none;">
+<img src="images/equilibrium-num.svg" alt="Equilibrium at i = 5% and Y = 1,400" style="height: 420px; width: auto; max-width: 52%; flex: none;">
 
 </div>
 
 ---
 ## Points Off the Curves
 
-### Every point off E has excess demand or supply
+### Every point off $E$ has excess demand or supply
 
 <div style="display: flex; gap: 36px; align-items: center;">
 
 <div style="flex: 1;">
 
-- **Above IS:** i is too high, so AD < Y. Excess supply of goods (**ESG**).
+- **Above IS:** $i$ is too high, so $AD < Y$. Excess supply of goods (**ESG**).
 - **Below IS:** excess demand for goods (**EDG**).
-- **Above LM:** i is too high, so people want less money than there is. Excess supply of money (**ESM**).
+- **Above LM:** $i$ is too high, so people want less money than there is. Excess supply of money (**ESM**).
 - **Below LM:** excess demand for money (**EDM**).
 
 </div>
@@ -506,7 +543,7 @@ Both markets clear together
 </div>
 
 ---
-## How the Economy Reaches E
+## How the Economy Reaches $E$
 
 ### The money market is fast. The goods market is slow.
 
@@ -514,10 +551,10 @@ Both markets clear together
 
 <div style="flex: 1;">
 
-- At **A**, there is excess supply of money. People buy bonds. Bond prices rise and **i falls fast** to B, on LM.
-- At **B**, i is low. AD is above output. Firms raise output **slowly**.
-- As Y rises, money demand rises. i rises a little.
-- The economy moves **up along LM** to E.
+- At $\boldsymbol{A}$, there is excess supply of money. People buy bonds. Bond prices rise and **$i$ falls fast** to $B$, on LM.
+- At $\boldsymbol{B}$, $i$ is low. AD is above output. Firms raise output **slowly**.
+- As $Y$ rises, money demand rises. $i$ rises a little.
+- The economy moves **up along LM** to $E$.
 
 </div>
 
@@ -536,25 +573,45 @@ Both markets clear together
 
 **Step 3:** Substitute: $Y = \alpha_G\left[\bar{A} - \dfrac{b}{h}\left(kY - \dfrac{M}{P}\right)\right]$
 
-**Step 4:** Collect Y: $Y\left(1 + \dfrac{\alpha_G\, b\, k}{h}\right) = \alpha_G\bar{A} + \alpha_G\dfrac{b}{h}\dfrac{M}{P}$
+**Step 4:** Collect $Y$: $Y\left(1 + \dfrac{\alpha_G\, b\, k}{h}\right) = \alpha_G\bar{A} + \alpha_G\dfrac{b}{h}\dfrac{M}{P}$
 
 **Step 5:** Solve: $Y = \gamma\bar{A} + \gamma\dfrac{b}{h}\dfrac{M}{P}$, where $\gamma = \dfrac{\alpha_G}{1 + \alpha_G\, b\, k / h}$
 
 ---
-## Reading the Solution
+<!-- layout: activity -->
+## Numerical: The Two Multipliers
 
-### Two multipliers, with our numbers
+### The situation
 
-**Step 1:** γ = 2.5 ÷ (1 + 2.5 × 50 × 0.25 ÷ 62.5) = 2.5 ÷ 1.5 = **1.67**
+- Goods market multiplier: $\alpha_G = 2$
+- Investment sensitivity: $b = 40$
+- Money demand: $k = 0.5$ and $h = 80$
+- Autonomous spending: $\bar{A} = 900$
+- Real money supply: $M/P = 300$
 
-**Step 2:** γ × b/h = 1.67 × 50 ÷ 62.5 = **1.33**
+1. Calculate the fiscal policy multiplier $\gamma$.
+2. Calculate the monetary policy multiplier $\gamma\, b/h$.
+3. Calculate equilibrium output $Y$.
 
-**Step 3:** Y = 1.67 × 1,700 + 1.33 × 500 = 2,833 + 667 = **3,500**
+---
+## Numerical: The Two Multipliers (Solution)
 
-- **γ** is the **fiscal policy multiplier**: the rise in Y for ₹1 of extra G.
-- **γ × b/h** is the **monetary policy multiplier**: the rise in Y for ₹1 of extra M/P.
+$$
+\begin{aligned}
+\gamma &= \frac{\alpha_G}{1 + \alpha_G\, b\, k / h} \\
+&= \frac{2}{1 + 2 \times 40 \times 0.5 / 80} \\
+&= \frac{2}{1 + 0.5} = \frac{2}{1.5} = \mathbf{1.33} \\[6pt]
+\gamma\,\frac{b}{h} &= 1.33 \times \frac{40}{80} = 1.33 \times 0.5 = \mathbf{0.67} \\[6pt]
+Y &= \gamma\bar{A} + \gamma\,\frac{b}{h}\,\frac{M}{P} \\
+&= 1.33(900) + 0.67(300) \\
+&= 1{,}200 + 200 = \mathbf{1{,}400}
+\end{aligned}
+$$
 
-> γ = 1.67 is smaller than α<sub>G</sub> = 2.5. Extra spending raises i, and higher i holds back investment.
+- $\boldsymbol{\gamma}$ is the **fiscal policy multiplier**: the rise in $Y$ for ₹1 of extra $G$.
+- $\boldsymbol{\gamma \times b/h}$ is the **monetary policy multiplier**: the rise in $Y$ for ₹1 of extra $M/P$.
+
+> Here $\gamma = 1.33$ is smaller than $\alpha_G = 2$. Extra spending raises $i$, and higher $i$ holds back investment.
 
 ---
 <!-- layout: section -->
@@ -565,17 +622,17 @@ The RBI shifts the LM curve
 ---
 ## Monetary Expansion
 
-### More money lowers i and raises Y
+### More money lowers $i$ and raises $Y$
 
 <div style="display: flex; gap: 36px; align-items: center;">
 
 <div style="flex: 1;">
 
-- The RBI buys government bonds. M rises. With P fixed, M/P rises.
-- LM shifts **right** to LM′.
-- At E, people hold more money than they want. They buy bonds. Bond prices rise. **i falls.**
-- Lower i raises investment and output.
-- New equilibrium E′: **lower i, higher Y**.
+- The RBI buys government bonds. $M$ rises. With $P$ fixed, $M/P$ rises.
+- LM shifts **right** to $\text{LM}'$.
+- At $E$, people hold more money than they want. They buy bonds. Bond prices rise. **$i$ falls.**
+- Lower $i$ raises investment and output.
+- New equilibrium $E'$: **lower $i$, higher $Y$**.
 
 </div>
 
@@ -589,12 +646,12 @@ The RBI shifts the LM curve
 
 ### Four links from money to output
 
-1. **Real money changes**: the RBI buys bonds and M/P rises
-2. **Portfolios adjust**: people buy bonds, bond prices rise and i falls
-3. **Spending adjusts**: lower i raises investment and spending on durables
+1. **Real money changes**: the RBI buys bonds and $M/P$ rises
+2. **Portfolios adjust**: people buy bonds, bond prices rise and $i$ falls
+3. **Spending adjusts**: lower $i$ raises investment and spending on durables
 4. **Output adjusts**: higher spending raises output through the multiplier
 
-> If i does not fall (link 2), or spending does not respond to i (link 3), money does not reach output.
+> If $i$ does not fall (link 2), or spending does not respond to $i$ (link 3), money does not reach output.
 
 ---
 ## The Monetary Policy Multiplier
@@ -606,34 +663,51 @@ $$
 $$
 
 **Monetary policy is strong when**
-- **h is small:** a small rise in money cuts i a lot (steep LM).
-- **b is large:** investment reacts strongly to i (flat IS).
-- **α<sub>G</sub> is large:** extra investment has a big multiplier effect.
+- **$h$ is small:** a small rise in money cuts $i$ a lot (steep LM).
+- **$b$ is large:** investment reacts strongly to $i$ (flat IS).
+- **$\alpha_G$ is large:** extra investment has a big multiplier effect.
 
-> Our economy: γ × b/h = **1.33**. Each extra ₹1 of real money raises output by ₹1.33.
+> Example: if $\gamma = 1.5$ and $b/h = 0.8$, then $\gamma \times b/h = \boldsymbol{1.2}$. Each extra ₹1 of real money raises output by ₹1.20.
 
 ---
-## Worked Problem: Monetary Expansion
+<!-- layout: activity -->
+## Numerical: Monetary Expansion
+
+### The situation
+
+- IS curve: $Y = 2{,}000 - 50i$
+- Money demand: $L = 0.5Y - 50i$
+- Real money supply: $M/P = 700$
+- The RBI raises real money supply to $M/P = 775$.
+
+1. Calculate the interest rate and output before the change.
+2. Find the new LM curve.
+3. Calculate the new interest rate and output.
+4. By how much does output rise per ₹1 of extra real money?
+
+---
+## Numerical: Monetary Expansion (Solution)
 
 <div style="display: flex; gap: 36px; align-items: center;">
 
 <div style="flex: 1;">
 
-**Step 1:** M/P rises from 500 to 575
-
-**Step 2:** New LM: 0.25Y = 575 + 62.5i, so Y = 2,300 + 250i
-
-**Step 3:** IS = LM: 4,250 − 125i = 2,300 + 250i
-
-**Step 4:** 375i = 1,950, so **i = 5.2%**
-
-**Step 5:** Y = 4,250 − 125 × 5.2 = **3,600**
-
-**Step 6:** Check: ΔY = 1.33 × 75 = 100
+$$
+\begin{aligned}
+\text{Old LM:}\quad 0.5Y - 50i = 700 \;\Rightarrow\; Y &= 1{,}400 + 100i \\
+2{,}000 - 50i &= 1{,}400 + 100i \\
+150i = 600 \;\Rightarrow\; i &= 4\%,\ Y = 1{,}800 \\[6pt]
+\text{New LM:}\quad 0.5Y - 50i = 775 \;\Rightarrow\; Y &= \mathbf{1{,}550 + 100i} \\
+2{,}000 - 50i &= 1{,}550 + 100i \\
+150i = 450 \;\Rightarrow\; i &= \mathbf{3\%} \\
+Y &= 2{,}000 - 50(3) = \mathbf{1{,}850} \\[6pt]
+\frac{\Delta Y}{\Delta(M/P)} &= \frac{50}{75} = \mathbf{0.67}
+\end{aligned}
+$$
 
 </div>
 
-<img src="images/monetary-num.svg" alt="Worked problem: LM shifts right, i falls to 5.2% and Y rises to 3,600" style="height: 420px; width: auto; max-width: 50%; flex: none;">
+<img src="images/monetary-num.svg" alt="Worked problem: LM shifts right, i falls to 3% and Y rises to 1,850" style="height: 420px; width: auto; max-width: 50%; flex: none;">
 
 </div>
 
@@ -648,8 +722,8 @@ $$
 
 - CPI inflation reached **6.1%** in October 2026, above the 6% upper limit.
 - The MPC raised the repo rate to 5.50% in October. On **4 December 2026**, it raised it by 0.50 points to **6.00%**.
-- In IS-LM, **LM shifts left**. i rises from i₀ to i₁.
-- Investment and output fall from Y₀ to Y₁. Demand pressure on prices eases.
+- In IS-LM, **LM shifts left**. $i$ rises from $i_0$ to $i_1$.
+- Investment and output fall from $Y_0$ to $Y_1$. Demand pressure on prices eases.
 
 </div>
 
@@ -672,7 +746,7 @@ $$
 
 - The RBI does not announce a money supply target. It sets the **repo rate**.
 - It then supplies whatever liquidity keeps market rates close to the repo rate.
-- So the RBI picks a point on the money demand curve. Setting i or setting M are two sides of the same coin.
+- So the RBI picks a point on the money demand curve. Setting $i$ or setting $M$ are two sides of the same coin.
 - In IS-LM, a rate **hike** works like a **left** shift of LM. A rate **cut** works like a **right** shift.
 
 > The conclusions do not change: a rate cut raises investment and output; a rate hike lowers them.
@@ -686,9 +760,9 @@ $$
 
 <div style="flex: 1;">
 
-- At a very low i, people will hold **any** extra money. LM is **flat**.
-- Extra money does not lower i. Monetary policy has **no effect** on output.
-- Fiscal policy works with **full force**: i does not rise, so there is no crowding out.
+- At a very low $i$, people will hold **any** extra money. LM is **flat**.
+- Extra money does not lower $i$. Monetary policy has **no effect** on output.
+- Fiscal policy works with **full force**: $i$ does not rise, so there is no crowding out.
 - When rates are near zero, they cannot fall much further. Examples: Japan from the late 1990s; the US and Europe after 2008.
 
 </div>
@@ -706,9 +780,9 @@ $$
 
 <div style="flex: 1;">
 
-- Money demand does not react to i: **h = 0**.
-- LM is **vertical**. Output depends only on money: M/P = kY.
-- Higher G only raises i. Investment falls by the same amount. **Full crowding out.**
+- Money demand does not react to $i$: $\boldsymbol{h = 0}$.
+- LM is **vertical**. Output depends only on money: $M/P = kY$.
+- Higher $G$ only raises $i$. Investment falls by the same amount. **Full crowding out.**
 - Monetary policy has its **largest** effect on output.
 - This is the quantity theory of money from Module 5.
 
@@ -727,17 +801,17 @@ The government shifts the IS curve
 ---
 ## Fiscal Expansion
 
-### Higher G raises both Y and i
+### Higher $G$ raises both $Y$ and $i$
 
 <div style="display: flex; gap: 36px; align-items: center;">
 
 <div style="flex: 1;">
 
-- G rises. IS shifts **right** by α<sub>G</sub> × ΔG.
-- At the old i₀, output would reach **E″**: the full Module 4 multiplier.
-- But higher income raises money demand. With fixed money, **i rises**.
-- Higher i cuts investment. The economy ends at **E′**.
-- The gap from Y₁ to Y″ is **crowding out**.
+- $G$ rises. IS shifts **right** by $\alpha_G \times \Delta G$.
+- At the old $i_0$, output would reach $\boldsymbol{E''}$: the full Module 4 multiplier.
+- But higher income raises money demand. With fixed money, **$i$ rises**.
+- Higher $i$ cuts investment. The economy ends at $\boldsymbol{E'}$.
+- The gap from $Y_1$ to $Y''$ is **crowding out**.
 
 </div>
 
@@ -751,52 +825,69 @@ The government shifts the IS curve
 
 ### Why the multiplier is smaller in IS-LM
 
-1. **G rises**: spending and output start to rise
+1. **$G$ rises**: spending and output start to rise
 2. **Money demand rises**: higher income needs more money
 3. **Interest rate rises**: the money supply is fixed
 4. **Investment falls**: borrowing costs more
-5. **Output rises by less**: part of the extra G is offset
+5. **Output rises by less**: part of the extra $G$ is offset
 
 > Crowding out happens when fiscal policy **raises the interest rate** and so lowers private spending.
 
 ---
 ## The Fiscal Policy Multiplier
 
-### How much output rises per rupee of extra G
+### How much output rises per rupee of extra $G$
 
 $$
 \gamma = \frac{\Delta Y}{\Delta G} = \frac{\alpha_G}{1 + \alpha_G\, b\, k / h}
 $$
 
 **Fiscal policy is strong when**
-- **h is large:** i rises very little (flat LM). In the limit, a liquidity trap.
-- **b is small:** investment barely reacts to the higher i.
-- **k is small:** money demand rises little with income.
+- **$h$ is large:** $i$ rises very little (flat LM). In the limit, a liquidity trap.
+- **$b$ is small:** investment barely reacts to the higher $i$.
+- **$k$ is small:** money demand rises little with income.
 
-> If b = 0 or h is very large, γ = α<sub>G</sub>. There is no crowding out. Our economy: γ = 1.67, α<sub>G</sub> = 2.5.
+> If $b = 0$ or $h$ is very large, $\gamma = \alpha_G$. There is no crowding out. Example: $\alpha_G = 3$, $b = 20$, $k = 0.5$, $h = 60$ give $\gamma = 3 / (1 + 0.5) = 2$.
 
 ---
-## Worked Problem: Fiscal Expansion
+<!-- layout: activity -->
+## Numerical: Fiscal Expansion
+
+### The situation
+
+- IS curve: $Y = 2(1{,}000 - 25i)$, so $\alpha_G = 2$
+- LM curve: $Y = 1{,}000 + 200i$
+- The government raises $G$ by 125.
+
+1. Calculate the interest rate and output before the change.
+2. Find the new IS curve.
+3. Calculate the new interest rate and output.
+4. How much output is crowded out?
+5. Calculate the fiscal multiplier $\gamma$.
+
+---
+## Numerical: Fiscal Expansion (Solution)
 
 <div style="display: flex; gap: 36px; align-items: center;">
 
 <div style="flex: 1;">
 
-**Step 1:** G rises by 150. New IS: Y = 2.5(1,850 − 50i) = 4,625 − 125i
-
-**Step 2:** IS = LM: 4,625 − 125i = 2,000 + 250i
-
-**Step 3:** 375i = 2,625, so **i = 7%** and **Y = 3,750**
-
-**Step 4:** At i = 6%, Y would be 3,500 + 2.5 × 150 = 3,875
-
-**Step 5:** Crowding out: 3,875 − 3,750 = **125**
-
-**Step 6:** γ = 250 ÷ 150 = **1.67**
+$$
+\begin{aligned}
+2{,}000 - 50i &= 1{,}000 + 200i \\
+250i = 1{,}000 \;\Rightarrow\; i &= 4\%,\ Y = 1{,}800 \\[6pt]
+\text{New IS:}\quad Y &= 2(1{,}125 - 25i) = \mathbf{2{,}250 - 50i} \\
+2{,}250 - 50i &= 1{,}000 + 200i \\
+250i = 1{,}250 \;\Rightarrow\; i &= \mathbf{5\%},\ Y = \mathbf{2{,}000} \\[6pt]
+\text{At } i = 4:\quad Y &= 2{,}250 - 50(4) = 2{,}050 \\
+\text{Crowding out} &= 2{,}050 - 2{,}000 = \mathbf{50} \\[6pt]
+\gamma = \frac{\Delta Y}{\Delta G} &= \frac{200}{125} = \mathbf{1.6}
+\end{aligned}
+$$
 
 </div>
 
-<img src="images/worked-fiscal.svg" alt="Worked problem: IS shifts from Y = 4,250 − 125i to Y = 4,625 − 125i" style="height: 420px; width: auto; max-width: 50%; flex: none;">
+<img src="images/worked-fiscal.svg" alt="Worked problem: IS shifts from Y = 2,000 − 50i to Y = 2,250 − 50i" style="height: 420px; width: auto; max-width: 50%; flex: none;">
 
 </div>
 
@@ -808,8 +899,8 @@ $$
 
 | Situation | LM curve | Crowding out | Fiscal policy |
 |---|---|---|---|
-| Liquidity trap | Flat | None | Full multiplier α<sub>G</sub> |
-| Normal case | Upward sloping | Partial | Multiplier γ < α<sub>G</sub> |
+| Liquidity trap | Flat | None | Full multiplier $\alpha_G$ |
+| Normal case | Upward sloping | Partial | Multiplier $\gamma < \alpha_G$ |
 | Classical case | Vertical | Full | No effect on output |
 | Full employment | (Next module) | Full, through prices | Raises prices, not output |
 
@@ -826,7 +917,7 @@ $$
 
 - Fiscal expansion shifts IS right.
 - The RBI raises money at the same time. LM shifts right.
-- i stays at i₀. **No crowding out.** Output rises by the full α<sub>G</sub> × ΔG.
+- $i$ stays at $i_0$. **No crowding out.** Output rises by the full $\alpha_G \times \Delta G$.
 - This is also called **monetising** the deficit.
 - Risk: near full capacity, it adds to inflation.
 
@@ -837,19 +928,35 @@ $$
 </div>
 
 ---
-## Worked Problem: Accommodation
+<!-- layout: activity -->
+## Numerical: Monetary Accommodation
 
-### How much money keeps i at 6% after G rises by 150?
+### The situation
 
-**Step 1:** On the new IS at i = 6: Y = 4,625 − 125 × 6 = **3,875**
+- IS curve: $Y = 2.5(1{,}000 - 40i)$
+- Money demand: $L = 0.5Y - 100i$
+- Real money supply: $M/P = 500$
+- The government raises $G$ by 80. The RBI wants to keep $i$ unchanged.
 
-**Step 2:** Money needed at Y = 3,875 and i = 6: M/P = 0.25 × 3,875 − 62.5 × 6
+1. Calculate the interest rate and output before the change.
+2. Calculate output on the new IS curve at the old interest rate.
+3. How much real money does the RBI need to supply?
+4. By how much does output rise?
 
-**Step 3:** M/P = 968.75 − 375 = **593.75**
+---
+## Numerical: Monetary Accommodation (Solution)
 
-**Step 4:** Extra real money: ΔM/P = 593.75 − 500 = **93.75**
-
-**Step 5:** Output rises by the full multiplier: 2.5 × 150 = **375**
+$$
+\begin{aligned}
+\text{IS:}\quad Y &= 2{,}500 - 100i \\
+\text{LM:}\quad 0.5Y - 100i = 500 \;\Rightarrow\; Y &= 1{,}000 + 200i \\
+2{,}500 - 100i = 1{,}000 + 200i \;\Rightarrow\; i &= 5\%,\ Y = 2{,}000 \\[6pt]
+\text{New IS at } i = 5:\quad Y &= 2.5(1{,}080 - 40 \times 5) = \mathbf{2{,}200} \\[6pt]
+\frac{M}{P} &= 0.5(2{,}200) - 100(5) = 1{,}100 - 500 = \mathbf{600} \\
+\Delta\frac{M}{P} &= 600 - 500 = \mathbf{100} \\[6pt]
+\Delta Y &= 2{,}200 - 2{,}000 = \mathbf{200} = 2.5 \times 80 \;\checkmark
+\end{aligned}
+$$
 
 ---
 <!-- layout: table -->
@@ -860,34 +967,34 @@ $$
 | Policy | Interest rate | Consumption | Investment | Output |
 |---|---|---|---|---|
 | Monetary expansion | Falls | Rises | Rises | Rises |
-| Higher G | Rises | Rises | Falls | Rises |
+| Higher $G$ | Rises | Rises | Falls | Rises |
 | Income tax cut | Rises | Rises | Falls | Rises |
 | Investment subsidy | Rises | Rises | Rises | Rises |
 
-> Want more **investment** for future growth? Use easy money or an investment subsidy. Want more **public goods**? Raise G and accept some crowding out.
+> Want more **investment** for future growth? Use easy money or an investment subsidy. Want more **public goods**? Raise $G$ and accept some crowding out.
 
 ---
 ## The Investment Subsidy
 
 <img src="images/investment-subsidy.svg" alt="An investment subsidy shifts the investment schedule and the IS curve right" style="display: block; height: 350px; width: auto; max-width: 100%; margin: 0 auto;">
 
-- A subsidy pays part of each firm's investment cost. I shifts to I′ and IS shifts right.
-- i rises from i₀ to i₁, but investment still rises: **I₁ > I₀**.
+- A subsidy pays part of each firm's investment cost. $I$ shifts to $I'$ and IS shifts right.
+- $i$ rises from $i_0$ to $i_1$, but investment still rises: $\boldsymbol{I_1 > I_0}$.
 - India's PLI schemes reward firms that invest and raise output in chosen sectors.
 
 ---
 <!-- layout: table -->
 ## Summary: Monetary and Fiscal Policy
 
-### Both raise output, but they move i in opposite directions
+### Both raise output, but they move $i$ in opposite directions
 
 | | Monetary expansion | Fiscal expansion |
 |---|---|---|
 | Curve that shifts | LM right | IS right |
-| Output Y | Rises | Rises |
-| Interest rate i | **Falls** | **Rises** |
+| Output $Y$ | Rises | Rises |
+| Interest rate $i$ | **Falls** | **Rises** |
 | Investment | Rises | Falls (crowding out) |
-| Strong when | h small, b large | h large, b small |
+| Strong when | $h$ small, $b$ large | $h$ large, $b$ small |
 | Weak when | Liquidity trap | Classical case |
 
 ---
@@ -899,12 +1006,12 @@ $$
 ---
 ## Using the Interactive
 
-### Four experiments with our model economy
+### Four experiments
 
-1. **Fiscal expansion:** set ΔG = 150. The green arrow shows the full multiplier. The gap to E is crowding out.
-2. **Monetary expansion:** set ΔG = 0 and raise ΔM. i falls and Y rises.
-3. **Accommodation:** set ΔG = 150 and tick **Keep i fixed**. Crowding out disappears.
-4. **Policy mix:** raise G and cut M at the same time. Output holds up, but i rises a lot.
+1. **Fiscal expansion:** set $\Delta G = 150$. The green arrow shows the full multiplier. The gap to $E$ is crowding out.
+2. **Monetary expansion:** set $\Delta G = 0$ and raise $\Delta M$. $i$ falls and $Y$ rises.
+3. **Accommodation:** set $\Delta G = 150$ and tick **Keep i fixed**. Crowding out disappears.
+4. **Policy mix:** raise $G$ and cut $M$ at the same time. Output holds up, but $i$ rises a lot.
 
 > The **Model** box shows the IS and LM equations as you move the sliders. Switch to **Derive AD** to see how the price level traces out the AD curve.
 
@@ -923,9 +1030,9 @@ Using fiscal and monetary policy together
 
 <div style="flex: 1;">
 
-- Goal: raise output from Y₀ to Y*.
-- **Route E₁:** fiscal expansion. i rises to i₁. Investment is low.
-- **Route E₂:** monetary expansion. i falls to i₂. Investment is high.
+- Goal: raise output from $Y_0$ to $Y^*$.
+- **Route $E_1$:** fiscal expansion. $i$ rises to $i_1$. Investment is low.
+- **Route $E_2$:** monetary expansion. $i$ falls to $i_2$. Investment is high.
 - Same output. Different **interest rate** and **composition** of output.
 - The **policy mix** is the combination of fiscal and monetary policy.
 
@@ -939,12 +1046,12 @@ Using fiscal and monetary policy together
 <!-- layout: table -->
 ## The Four Policy Mixes
 
-### What happens to Y and i
+### What happens to $Y$ and $i$
 
 | | **Easy money** (LM right) | **Tight money** (LM left) |
 |---|---|---|
-| **Easy fiscal** (IS right) | Y rises a lot. i is unclear. | i rises a lot. Y is unclear. |
-| **Tight fiscal** (IS left) | i falls a lot. Y is unclear. | Y falls a lot. i is unclear. |
+| **Easy fiscal** (IS right) | $Y$ rises a lot. $i$ is unclear. | $i$ rises a lot. $Y$ is unclear. |
+| **Tight fiscal** (IS left) | $i$ falls a lot. $Y$ is unclear. | $Y$ falls a lot. $i$ is unclear. |
 
 - When both policies push the **same way**, output moves strongly.
 - When they push **against** each other, the interest rate moves strongly.
@@ -1033,7 +1140,7 @@ Using fiscal and monetary policy together
 
 - **IS right:** the Budget keeps capital spending high at ₹12.2 lakh crore.
 - **LM left:** the RBI raised the repo rate to 6.00% by December 2026.
-- Result: **i rises clearly**. The effect on Y is small.
+- Result: **$i$ rises clearly**. The effect on $Y$ is small.
 - GDP grew **7.9%** in July to September 2026. Investment (fixed capital formation) grew **10.4%**.
 - The mix leans on **public investment** while tight money fights inflation.
 
@@ -1059,11 +1166,11 @@ Using fiscal and monetary policy together
 
 ### Tight fiscal policy with easy money
 
-**1. Fiscal policy:** tighten. Cut G or raise taxes. IS shifts **left**.
+**1. Fiscal policy:** tighten. Cut $G$ or raise taxes. IS shifts **left**.
 
-**2. Monetary policy:** ease. Raise M or cut the repo rate. LM shifts **right**.
+**2. Monetary policy:** ease. Raise $M$ or cut the repo rate. LM shifts **right**.
 
-**3. Diagram:** choose the shifts so the new IS and LM still meet at Y₀.
+**3. Diagram:** choose the shifts so the new IS and LM still meet at $Y_0$.
 
 **4. Result:**
 - The interest rate falls.
@@ -1081,12 +1188,12 @@ Let the price level change
 
 ### IS-LM holds the price level fixed
 
-- So far, P was fixed. IS-LM gave output for **one** price level.
-- But the price level changes. When P changes, **M/P** changes.
-- A change in M/P shifts the LM curve. Output changes.
+- So far, $P$ was fixed. IS-LM gave output for **one** price level.
+- But the price level changes. When $P$ changes, $\boldsymbol{M/P}$ changes.
+- A change in $M/P$ shifts the LM curve. Output changes.
 - The **aggregate demand curve** shows equilibrium output in IS-LM at **each** price level.
 
-> AD: the combinations of P and Y at which the **goods and money markets** both clear.
+> AD: the combinations of $P$ and $Y$ at which the **goods and money markets** both clear.
 
 ---
 ## Deriving the AD Curve Graphically
@@ -1096,11 +1203,11 @@ Let the price level change
 <div style="flex: 1;">
 
 **Top: IS-LM**
-- At a high price level P₁, real money M/P is low. LM(P₁) meets IS at E₁. Output is Y₁.
-- At a lower P₂, M/P is higher. LM shifts right. Output rises to Y₂.
+- At a high price level $P_1$, real money $M/P$ is low. $\text{LM}(P_1)$ meets IS at $E_1$. Output is $Y_1$.
+- At a lower $P_2$, $M/P$ is higher. LM shifts right. Output rises to $Y_2$.
 
 **Bottom: AD curve**
-- Plot (Y₁, P₁) and (Y₂, P₂).
+- Plot $(Y_1, P_1)$ and $(Y_2, P_2)$.
 - Join them: the **AD curve**. It slopes **down**.
 
 </div>
@@ -1112,21 +1219,44 @@ Let the price level change
 ---
 ## The AD Curve: Equation
 
-### Equilibrium output from IS-LM, for any P
+### Equilibrium output from IS-LM, for any $P$
 
 $$
 Y = \gamma\bar{A} + \gamma\,\frac{b}{h}\,\frac{M}{P}
 $$
 
-**Our economy** (M = 500):
+- $P \uparrow \;\rightarrow\; M/P \downarrow \;\rightarrow\; i \uparrow \;\rightarrow\; I \downarrow \;\rightarrow\; Y \downarrow$. So **AD slopes down**.
 
-**Step 1:** Y = 1.67 × 1,700 + 1.33 × 500 ÷ P = 2,833 + 667 ÷ P
+---
+<!-- layout: activity -->
+## Numerical: The AD Curve
 
-**Step 2:** P = 1: Y = 2,833 + 667 = **3,500**
+### The situation
 
-**Step 3:** P = 1.25: Y = 2,833 + 533 = **3,367**
+- Fiscal multiplier: $\gamma = 1.5$
+- Monetary multiplier: $\gamma\, b/h = 1$
+- Autonomous spending: $\bar{A} = 1{,}000$
+- Nominal money supply: $M = 600$
 
-- P up → M/P down → i up → I down → Y down. So **AD slopes down**.
+1. Write the AD equation.
+2. Calculate output when $P = 1$.
+3. Calculate output when $P = 1.5$.
+4. Does the AD curve slope down?
+
+---
+## Numerical: The AD Curve (Solution)
+
+$$
+\begin{aligned}
+Y &= \gamma\bar{A} + \gamma\,\frac{b}{h}\,\frac{M}{P} \\
+&= 1.5(1{,}000) + 1 \times \frac{600}{P} \\
+&= \mathbf{1{,}500 + \frac{600}{P}} \\[6pt]
+P = 1:\quad Y &= 1{,}500 + 600 = \mathbf{2{,}100} \\
+P = 1.5:\quad Y &= 1{,}500 + 400 = \mathbf{1{,}900}
+\end{aligned}
+$$
+
+- A higher $P$ gives lower $Y$, so the **AD curve slopes down**.
 
 ---
 ## Shifts in the AD Curve
@@ -1138,14 +1268,14 @@ $$
 <div style="flex: 1;">
 
 **AD shifts right when**
-- Ā rises: higher G, lower taxes, more confidence (IS right).
-- The nominal money supply M rises (LM right).
+- $\bar{A}$ rises: higher $G$, lower taxes, more confidence (IS right).
+- The nominal money supply $M$ rises (LM right).
 
 **AD shifts left when**
 - Spending cuts, higher taxes or weaker confidence.
 - The RBI tightens.
 
-**Size of the shift:** γ × ΔĀ for fiscal policy; γ(b/h) × Δ(M/P) for monetary policy.
+**Size of the shift:** $\gamma \times \Delta\bar{A}$ for fiscal policy; $\gamma(b/h) \times \Delta(M/P)$ for monetary policy.
 
 </div>
 
@@ -1160,8 +1290,8 @@ $$
 ### Three points to remember
 
 - The AD curve shows equilibrium output in IS-LM at each price level.
-- A lower P raises real money, lowers i and raises investment and output. So AD slopes down.
-- Fiscal and monetary policy shift AD. The next module adds aggregate supply to find P and Y together.
+- A lower $P$ raises real money, lowers $i$ and raises investment and output. So AD slopes down.
+- Fiscal and monetary policy shift AD. The next module adds aggregate supply to find $P$ and $Y$ together.
 
 ---
 <!-- layout: section -->
@@ -1206,7 +1336,7 @@ Relating the concepts to India's experience
 - The Government cut the deficit from 6.7% (FY22) to 6.4% (FY23) and 5.6% (FY24).
 
 **IS-LM reading**
-- LM shifted left: higher i, lower interest-sensitive spending.
+- LM shifted left: higher $i$, lower interest-sensitive spending.
 - IS shifted left a little: lower deficits.
 - Both policies pushed the **same way**. AD shifted left and inflation came down to about 4% by 2025.
 
@@ -1256,13 +1386,13 @@ Relating the concepts to India's experience
 
 ### Key points from this module
 
-- **IS:** goods market clears. Slopes down: a lower i raises investment.
+- **IS:** goods market clears. Slopes down: a lower $i$ raises investment.
 - **LM:** money market clears. Slopes up: higher income raises money demand.
 - **Equilibrium:** IS meets LM. One interest rate, one level of output.
-- **Monetary expansion:** LM right. i falls, Y rises.
-- **Fiscal expansion:** IS right. i and Y rise. Crowding out makes γ smaller than α<sub>G</sub>.
+- **Monetary expansion:** LM right. $i$ falls, $Y$ rises.
+- **Fiscal expansion:** IS right. $i$ and $Y$ rise. Crowding out makes $\gamma$ smaller than $\alpha_G$.
 - **Policy mix:** decides output, the interest rate and the share of investment.
-- **AD curve:** a lower P raises M/P, lowers i and raises Y.
+- **AD curve:** a lower $P$ raises $M/P$, lowers $i$ and raises $Y$.
 
 ---
 <!-- layout: references -->

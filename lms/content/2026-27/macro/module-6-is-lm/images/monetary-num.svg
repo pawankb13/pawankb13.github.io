@@ -19,8 +19,8 @@
 <circle cx="430.0" cy="360.6" r="13" fill="#2f3437" stroke="#fff" stroke-width="3"/>
 <text x="391.2" y="296.2" font-size="30" fill="#9aa0a4" text-anchor="middle" font-weight="700">E</text>
 <text x="456.0" y="374.0" font-size="30" fill="#2f3437" text-anchor="start" font-weight="700">E′</text>
-<text x="108.0" y="328.2" font-size="28" fill="#9aa0a4" text-anchor="end" font-weight="700">6%</text>
-<text x="108.0" y="370.6" font-size="28" fill="#c0504d" text-anchor="end" font-weight="700">5.2%</text>
-<text x="397.2" y="566.0" font-size="28" fill="#9aa0a4" text-anchor="end" font-weight="700">3,500</text>
-<text x="424.0" y="566.0" font-size="28" fill="#c0504d" text-anchor="start" font-weight="700">3,600</text>
+<text x="108.0" y="328.2" font-size="28" fill="#9aa0a4" text-anchor="end" font-weight="700">4%</text>
+<text x="108.0" y="370.6" font-size="28" fill="#c0504d" text-anchor="end" font-weight="700">3%</text>
+<text x="397.2" y="566.0" font-size="28" fill="#9aa0a4" text-anchor="end" font-weight="700">1,800</text>
+<text x="424.0" y="566.0" font-size="28" fill="#c0504d" text-anchor="start" font-weight="700">1,850</text>
 </svg>
