@@ -181,6 +181,24 @@
      "folder": "module-6-is-lm",
      "updated": "2026-12-06",
      "visibility": "public"
+    },
+    {
+     "id": "open-economy",
+     "title": "Open Economy Macroeconomics",
+     "type": "Module",
+     "number": 7,
+     "folder": "module-7-open-economy",
+     "updated": "2026-12-06",
+     "visibility": "public"
+    },
+    {
+     "id": "aggragate-supply",
+     "title": "The Aggregate Supply and Demand Model",
+     "type": "Module",
+     "number": 8,
+     "folder": "module-8-aggregate-supply",
+     "updated": "2026-12-06",
+     "visibility": "public"
     }
    ]
   },
@@ -332,6 +350,8 @@
   "content/2026-27/macro/module-3-inflation-unemployment/readings.md",
   "content/2026-27/macro/module-4-income-spending/readings.md",
   "content/2026-27/macro/module-5-monetary-system/readings.md",
-  "content/2026-27/macro/module-6-is-lm/readings.md"
+  "content/2026-27/macro/module-6-is-lm/readings.md",
+  "content/2026-27/macro/module-7-open-economy/readings.md",
+  "content/2026-27/macro/module-8-aggregate-supply/readings.md"
  ]
 }

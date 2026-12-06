@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 540" width="1240" height="540" font-family="Arial, sans-serif">
+<defs><marker id="m3d8296" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3d8296"/></marker><marker id="mb5852a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5852a"/></marker></defs>
+<rect width="1240" height="540" fill="#fff"/>
+<rect x="40.0" y="150.0" width="300.0" height="200.0" rx="10" fill="#eef5f7" stroke="#3d8296" stroke-width="3"/>
+<text x="190.0" y="225.0" font-size="34" fill="#2f3437" text-anchor="middle" font-weight="700">India</text>
+<text x="190.0" y="265.0" font-size="28" fill="#3d8296" text-anchor="middle" font-weight="700">Infosys</text>
+<text x="190.0" y="300.0" font-size="22" fill="#555c61" text-anchor="middle" font-weight="400">and Indian residents</text>
+<rect x="900.0" y="150.0" width="300.0" height="200.0" rx="10" fill="#fbf3f3" stroke="#c0504d" stroke-width="3"/>
+<text x="1050.0" y="225.0" font-size="34" fill="#2f3437" text-anchor="middle" font-weight="700">United States</text>
+<text x="1050.0" y="265.0" font-size="28" fill="#c0504d" text-anchor="middle" font-weight="700">A US bank</text>
+<line x1="350.0" y1="195.0" x2="890.0" y2="195.0" stroke="#3d8296" stroke-width="7" stroke-linecap="round" marker-end="url(#m3d8296)"/>
+<text x="620.0" y="170.0" font-size="26" fill="#3d8296" text-anchor="middle" font-weight="700">Software services worth $1 million</text>
+<text x="620.0" y="132.0" font-size="26" fill="#2f3437" text-anchor="middle" font-weight="400">Exports: NX rises by $1 million</text>
+<line x1="890.0" y1="305.0" x2="350.0" y2="305.0" stroke="#b5852a" stroke-width="7" stroke-linecap="round" marker-end="url(#mb5852a)"/>
+<text x="620.0" y="285.0" font-size="26" fill="#b5852a" text-anchor="middle" font-weight="700">$1 million paid to Infosys</text>
+<text x="620.0" y="395.0" font-size="26" fill="#2f3437" text-anchor="middle" font-weight="400">India now owns a $1 million foreign asset: NCO rises by $1 million</text>
+<rect x="260.0" y="430.0" width="720.0" height="80.0" rx="10" fill="#ffffff" stroke="#2f3437" stroke-width="3"/>
+<text x="620.0" y="482.0" font-size="32" fill="#2f3437" text-anchor="middle" font-weight="700">Goods flow out, assets flow in:  NX = NCO</text>
+</svg>

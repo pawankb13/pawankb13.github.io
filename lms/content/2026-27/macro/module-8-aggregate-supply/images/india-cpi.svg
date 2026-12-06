@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 560" width="1240" height="560" font-family="Arial, sans-serif">
+<defs><marker id="m555c61" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555c61"/></marker></defs>
+<rect width="1240" height="560" fill="#fff"/>
+<line x1="110.0" y1="452.0" x2="110.0" y2="52.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt" marker-end="url(#m555c61)"/>
+<line x1="108.0" y1="450.0" x2="1202.0" y2="450.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt" marker-end="url(#m555c61)"/>
+<text x="1190.0" y="528.0" font-size="28" fill="#555c61" text-anchor="end" font-weight="400"></text>
+<text x="102.0" y="44.0" font-size="28" fill="#555c61" text-anchor="start" font-weight="400">CPI inflation, % (year on year)</text>
+<rect x="110.0" y="165.0" width="1070.0" height="190.0" fill="#eef5f7"/>
+<line x1="110.0" y1="450.0" x2="1180.0" y2="450.0" stroke="#dfe5e8" stroke-width="2" stroke-linecap="butt"/>
+<text x="98.0" y="460.0" font-size="26" fill="#555c61" text-anchor="end" font-weight="400">0</text>
+<line x1="110.0" y1="355.0" x2="1180.0" y2="355.0" stroke="#dfe5e8" stroke-width="2" stroke-linecap="butt"/>
+<text x="98.0" y="365.0" font-size="26" fill="#555c61" text-anchor="end" font-weight="400">2</text>
+<line x1="110.0" y1="260.0" x2="1180.0" y2="260.0" stroke="#3d8296" stroke-width="3" stroke-linecap="butt" stroke-dasharray="10 8"/>
+<text x="98.0" y="270.0" font-size="26" fill="#555c61" text-anchor="end" font-weight="400">4</text>
+<line x1="110.0" y1="165.0" x2="1180.0" y2="165.0" stroke="#dfe5e8" stroke-width="2" stroke-linecap="butt"/>
+<text x="98.0" y="175.0" font-size="26" fill="#555c61" text-anchor="end" font-weight="400">6</text>
+<line x1="110.0" y1="70.0" x2="1180.0" y2="70.0" stroke="#dfe5e8" stroke-width="2" stroke-linecap="butt"/>
+<text x="98.0" y="80.0" font-size="26" fill="#555c61" text-anchor="end" font-weight="400">8</text>
+<text x="1172.0" y="250.0" font-size="24" fill="#3d8296" text-anchor="end" font-weight="700">Target: 4%</text>
+<text x="120.0" y="155.0" font-size="24" fill="#555c61" text-anchor="start" font-weight="400">Upper limit: 6%</text>
+<text x="1172.0" y="383.0" font-size="24" fill="#555c61" text-anchor="end" font-weight="400">Lower limit: 2%</text>
+<polyline points="185.9,350.2 358.5,381.6 413.7,438.1" fill="none" stroke="#9aa0a4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="185.9" cy="350.2" r="9" fill="#9aa0a4" stroke="#fff" stroke-width="3"/>
+<text x="185.9" y="334.2" font-size="22" fill="#2f3437" text-anchor="middle" font-weight="700">2.10</text>
+<circle cx="358.5" cy="381.6" r="9" fill="#9aa0a4" stroke="#fff" stroke-width="3"/>
+<text x="358.5" y="365.6" font-size="22" fill="#2f3437" text-anchor="middle" font-weight="700">1.44</text>
+<circle cx="413.7" cy="438.1" r="9" fill="#9aa0a4" stroke="#fff" stroke-width="3"/>
+<text x="413.7" y="422.1" font-size="22" fill="#2f3437" text-anchor="middle" font-weight="700">0.25</text>
+<polyline points="586.3,319.9 648.5,297.5 703.7,288.5 758.9,284.7 993.6,222.0 1048.8,186.9 1104.1,160.7" fill="none" stroke="#c0504d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="586.3" cy="319.9" r="9" fill="#c0504d" stroke="#fff" stroke-width="3"/>
+<text x="586.3" y="303.9" font-size="22" fill="#2f3437" text-anchor="middle" font-weight="700">2.74</text>
+<circle cx="648.5" cy="297.5" r="9" fill="#c0504d" stroke="#fff" stroke-width="3"/>
+<text x="648.5" y="281.5" font-size="22" fill="#2f3437" text-anchor="middle" font-weight="700">3.21</text>
+<circle cx="703.7" cy="288.5" r="9" fill="#c0504d" stroke="#fff" stroke-width="3"/>
+<text x="703.7" y="272.5" font-size="22" fill="#2f3437" text-anchor="middle" font-weight="700">3.40</text>
+<circle cx="758.9" cy="284.7" r="9" fill="#c0504d" stroke="#fff" stroke-width="3"/>
+<text x="758.9" y="268.7" font-size="22" fill="#2f3437" text-anchor="middle" font-weight="700">3.48</text>
+<circle cx="993.6" cy="222.0" r="9" fill="#c0504d" stroke="#fff" stroke-width="3"/>
+<text x="993.6" y="206.0" font-size="22" fill="#2f3437" text-anchor="middle" font-weight="700">4.80</text>
+<circle cx="1048.8" cy="186.9" r="9" fill="#c0504d" stroke="#fff" stroke-width="3"/>
+<text x="1048.8" y="170.9" font-size="22" fill="#2f3437" text-anchor="middle" font-weight="700">5.54</text>
+<circle cx="1104.1" cy="160.7" r="9" fill="#c0504d" stroke="#fff" stroke-width="3"/>
+<text x="1104.1" y="144.7" font-size="22" fill="#2f3437" text-anchor="middle" font-weight="700">6.09</text>
+<text x="213.5" y="486.0" font-size="24" fill="#555c61" text-anchor="middle" font-weight="400">Jul 2025</text>
+<text x="558.7" y="486.0" font-size="24" fill="#555c61" text-anchor="middle" font-weight="400">Jan 2026</text>
+<text x="903.9" y="486.0" font-size="24" fill="#555c61" text-anchor="middle" font-weight="400">Jul 2026</text>
+<text x="192.8" y="103.2" font-size="22" fill="#9aa0a4" text-anchor="start" font-weight="700">Old series (base 2012)</text>
+<text x="572.5" y="103.2" font-size="22" fill="#c0504d" text-anchor="start" font-weight="700">New series (base 2024)</text>
+<line x1="510.4" y1="70.0" x2="510.4" y2="450.0" stroke="#9aa0a4" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 6"/>
+<text x="1230.0" y="552.0" font-size="20" fill="#9aa0a4" text-anchor="end" font-weight="400">Selected months. Source: MoSPI</text>
+</svg>

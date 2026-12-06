@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" width="800" height="650" font-family="Arial, sans-serif">
+<defs><marker id="m555c61" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555c61"/></marker><marker id="mb5852a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5852a"/></marker><marker id="m3a8a3a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3a8a3a"/></marker></defs>
+<rect width="800" height="650" fill="#fff"/>
+<line x1="120.0" y1="532.0" x2="120.0" y2="62.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt" marker-end="url(#m555c61)"/>
+<line x1="118.0" y1="530.0" x2="762.0" y2="530.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt" marker-end="url(#m555c61)"/>
+<text x="750.0" y="608.0" font-size="28" fill="#555c61" text-anchor="end" font-weight="400">Quantity of rupees exchanged</text>
+<text x="112.0" y="54.0" font-size="28" fill="#555c61" text-anchor="start" font-weight="400">Real exchange rate</text>
+<line x1="430.0" y1="503.0" x2="430.0" y2="107.0" stroke="#3d8296" stroke-width="6" stroke-linecap="round"/>
+<text x="430.0" y="91.0" font-size="35" fill="#3d8296" text-anchor="middle" font-family="Times New Roman, Times, serif"><tspan font-style="italic">S</tspan> <tspan dx="3">=</tspan><tspan dx="3"></tspan> <tspan font-style="italic">NCO</tspan></text>
+<line x1="206.8" y1="143.0" x2="653.2" y2="467.0" stroke="#9aa0a4" stroke-width="6" stroke-linecap="round" stroke-dasharray="12 9"/>
+<text x="661.2" y="467.0" font-size="30" fill="#9aa0a4" text-anchor="start" font-family="Times New Roman, Times, serif"><tspan font-style="italic">D</tspan><tspan baseline-shift="sub" font-size="20">1</tspan></text>
+<line x1="95.2" y1="143.0" x2="541.6" y2="467.0" stroke="#c0504d" stroke-width="6" stroke-linecap="round"/>
+<text x="549.6" y="467.0" font-size="30" fill="#c0504d" text-anchor="start" font-family="Times New Roman, Times, serif"><tspan font-style="italic">D</tspan><tspan baseline-shift="sub" font-size="20">2</tspan></text>
+<line x1="250.2" y1="188.0" x2="175.8" y2="188.0" stroke="#b5852a" stroke-width="5" stroke-linecap="round" marker-end="url(#mb5852a)"/>
+<line x1="120.0" y1="305.0" x2="430.0" y2="305.0" stroke="#9aa0a4" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 7"/>
+<circle cx="430.0" cy="305.0" r="11" fill="#9aa0a4" stroke="#fff" stroke-width="3"/>
+<line x1="120.0" y1="386.0" x2="430.0" y2="386.0" stroke="#2f3437" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 7"/>
+<circle cx="430.0" cy="386.0" r="12" fill="#2f3437" stroke="#fff" stroke-width="3"/>
+<text x="108.0" y="315.0" font-size="33" fill="#9aa0a4" text-anchor="end" font-family="Times New Roman, Times, serif"><tspan font-style="italic">E</tspan><tspan baseline-shift="sub" font-size="22">1</tspan></text>
+<text x="108.0" y="396.0" font-size="33" fill="#555c61" text-anchor="end" font-family="Times New Roman, Times, serif"><tspan font-style="italic">E</tspan><tspan baseline-shift="sub" font-size="22">2</tspan></text>
+<line x1="454.8" y1="316.2" x2="454.8" y2="370.2" stroke="#3a8a3a" stroke-width="5" stroke-linecap="round" marker-end="url(#m3a8a3a)"/>
+<text x="430.0" y="566.0" font-size="33" fill="#555c61" text-anchor="middle" font-family="Times New Roman, Times, serif"><tspan font-style="italic">NCO</tspan></text>
+</svg>
