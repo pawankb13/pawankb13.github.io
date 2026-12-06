@@ -591,6 +591,62 @@ So this responder accepts any offer of ₹250 or more, and rejects anything belo
 
 ---
 
+<!-- layout: table -->
+## Inequity aversion: how α and β work
+### The same formula behaves differently when you are behind, equal or ahead
+
+| Position | Envy / guilt | Utility | One more rupee for you is worth |
+|---|---|---|---|
+| Behind ($x_i < x_j$) | Envy = $x_j - x_i$ | $x_i - \alpha(x_j - x_i)$ | $1 + \alpha$ |
+| Equal ($x_i = x_j$) | None | $x_i$ | 1 |
+| Ahead ($x_i > x_j$) | Guilt = $x_i - x_j$ | $x_i - \beta(x_i - x_j)$ | $1 - \beta$ |
+
+The model predicts both behaviours: responders reject low offers (α), and dictators give some away (β).
+
+Note:
+**What this slide shows.** A closer look at how the Fehr and Schmidt (1999) model behaves in each position, and what the two parameters do. The last column is the key to the whole model.
+
+**Reading the table.**
+
+- **Behind.** Only the envy term is active. Each rupee you are behind costs you α. If α = 0.5, being ₹600 behind costs ₹300 of satisfaction.
+- **Equal.** Both terms are zero, so utility is just your own payoff. Equal outcomes are the point at which the person feels no distaste.
+- **Ahead.** Only the guilt term is active. Each rupee you are ahead costs you β.
+
+**The last column: what one extra rupee is worth.** Suppose the other person's payoff stays fixed and you gain ₹1.
+
+- When behind, you gain ₹1 and the gap shrinks by ₹1, so envy falls by α. The gain is worth **1 + α**. A rupee is worth more than a rupee, which is why people behind work hard to catch up and refuse to accept tiny shares.
+- When ahead, you gain ₹1 but the gap grows by ₹1, so guilt rises by β. The gain is worth only **1 − β**. A rupee is worth less than a rupee.
+- The slope is steeper on the behind side (1 + α) than on the ahead side (1 − β). The utility line has a **kink at equality**, like the kink in prospect theory at the reference point (Module 3). Falling behind others is felt like a loss.
+
+**What the two parameters mean.**
+
+- **α, aversion to being behind.** Large α gives rejections of low offers in the ultimatum game, strikes, and anger about pay gaps. α = 0 means no concern.
+- **β, aversion to being ahead.** Large β gives generosity: sharing in the dictator game, and managers who are uneasy about being paid far more than staff. β = 0 means no guilt.
+- **α ≥ β.** Most people mind being behind more than being ahead. The model also requires 0 ≤ β < 1, so that people never prefer to burn their own money just to reduce an advantage.
+- **People differ.** The model does not say everyone has the same α and β. Fehr and Schmidt assume a mix: some people are purely self-interested (α = β = 0), and others are quite inequity averse. This mix is why outcomes depend on the setting. In the ultimatum game one inequity-averse responder is enough to make low offers risky.
+
+**Worked example 1: a responder (α matters).** With α = 0.5 and ₹1,000 to split, the smallest acceptable offer is T × α ÷ (1 + 2α) = ₹250 (previous slide). With α = 1 it is ₹333.
+
+**Worked example 2: a dictator (β matters).** A dictator has ₹1,000 and keeps x, giving 1,000 − x. If the dictator keeps more than half, guilt = x − (1,000 − x) = 2x − 1,000, so:
+
+U = x − β × (2x − 1,000) = (1 − 2β) × x + 500β
+
+- If β < 0.5, utility rises with x. The dictator keeps everything (x = 1,000), even though they feel some guilt.
+- If β > 0.5, utility falls with x beyond the equal split. The dictator gives half (x = 500).
+- If β = 0.5, the dictator is indifferent between any split in which they keep at least half.
+
+So a dictator gives money away only if β is large (above 0.5), which is why the model fits the fact that most dictators give little, but some give half. Compare the evidence: in dictator games about a third or more of dictators give nothing and few give more than half.
+
+**Why this matters for managers.**
+
+- **Offers.** A proposer who knows responders have a threshold of 25% to 33% will offer at least that.
+- **Pay.** Employees compare their pay with a reference person. If the other person earns more, even a pay rise can feel like a loss.
+- **Design.** Because α is larger than β, changes that leave someone behind are riskier than changes that leave someone ahead. Make gaps explainable.
+
+**Limits of the model.** It looks only at outcomes, not intentions. In the ultimatum game, responders reject unfair offers from a person but not the same offer from a random device. It also misses reciprocity: people are kinder to those who were kind. Later models add intentions. The model is a useful simple tool, not a complete theory.
+
+---
+
 <!-- layout: case -->
 ## Inequity aversion beyond humans
 ### Brosnan and de Waal (2003), capuchin monkeys, Nature
