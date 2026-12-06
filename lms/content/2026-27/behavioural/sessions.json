@@ -68,6 +68,16 @@
       "folder": "module-6-time-self-control-and-commitment",
       "updated": "2026-11-29",
       "visibility": "public"
+    }, 
+
+    {
+      "id": "choice-architecture-and-nudges",
+      "title": "Choice Architecture and Nudges",
+      "type": "Module",
+      "number": 7,
+      "folder": "module-7-choice-architecture-and-nudges",
+      "updated": "2026-12-06",
+      "visibility": "public"
     }
 
   ]
