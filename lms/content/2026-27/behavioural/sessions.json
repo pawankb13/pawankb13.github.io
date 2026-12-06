@@ -78,7 +78,27 @@
       "folder": "module-7-choice-architecture-and-nudges",
       "updated": "2026-12-06",
       "visibility": "public"
-    }
+    }, 
 
+    {
+      "id": "evidence-and-testing",
+      "title": "Evidence and Testing",
+      "type": "Module",
+      "number": 8,
+      "folder": "module-8-evidence-and-testing",
+      "updated": "2026-12-06",
+      "visibility": "public"
+    }, 
+
+
+        {
+      "id": "behavioural-strategy",
+      "title": "Behavioural Strategy",
+      "type": "Module",
+      "number": 9,
+      "folder": "module-9-behavioural-strategy",
+      "updated": "2026-12-06",
+      "visibility": "public"
+    }
   ]
 }
