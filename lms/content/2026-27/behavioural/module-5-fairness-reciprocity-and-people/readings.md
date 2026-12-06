@@ -13,6 +13,7 @@
 
 ### Start here
 
+- [Uber: Surge, Share and the Price of Fairness (case)](readings/uber-case-student-copy.pdf). Surge pricing, driver pay, tipping and trust. Read before class.
 - [Kahneman, D., Knetsch, J. L. and Thaler, R. H. (1986). Fairness as a Constraint on Profit Seeking: Entitlements in the Market. American Economic Review, 76(4), 728–741](https://www.jstor.org/stable/1806070). Dual entitlement and the snow shovel.
 - Thaler, R. H. (2015). Misbehaving: The Making of Behavioral Economics. W. W. Norton. See the chapters on fairness.
 

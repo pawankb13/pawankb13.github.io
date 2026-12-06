@@ -1799,3 +1799,340 @@ So the responder accepts any offer of **₹250 or more**.
 **4. The day-care fine.** Before the fine, arriving late was a social obligation, and parents felt guilty about making the teacher stay. The small fine of 10 shekels turned this into a price for extra childcare, which parents found cheap. The fine **crowded out** the moral motivation. When the fine was removed, late pick-ups stayed high, because the norm had changed (Gneezy and Rustichini 2000).
 
 **5. The eBay postcards.** Buying online is a trust game: the buyer pays first and must trust the seller. The established seller's long record of positive feedback showed that he was trustworthy, so buyers were willing to pay about 8.1% more for the same postcards. A good reputation is a valuable asset because it reduces the risk buyers face (Resnick and others 2006).
+
+---
+
+<!-- layout: section -->
+# Case discussion: Uber
+
+Surge, Share and the Price of Fairness: eight questions on prices, pay and trust
+
+Note:
+**Section divider: the case.** The class has read the case "Uber: Surge, Share and the Price of Fairness" (see Readings). The next slides recap the facts, then take the eight case questions one at a time. Each question uses ideas from this module.
+
+**How to run it.** Give students a few minutes on each question in pairs, then take answers. The model answers in the notes are a guide, not the only acceptable answers. Push students to name the concept (dual entitlement, inequity aversion, costly punishment, gift exchange, crowding out, trust) and to use the numbers in the exhibits.
+
+**The central tension of the case.** Uber's economists could show that its prices made the market work. The harder task was to make riders and drivers believe that those prices were fair.
+
+---
+
+<!-- layout: case -->
+## The case in brief
+### A record year, built on prices and pay that people must accept as fair
+
+**The firm:** In 2024 Uber handled 11.3 billion trips, with gross bookings of USD 162.8 billion and an operating profit of USD 2.8 billion. Fares are set by an algorithm. Drivers are independent contractors who keep the fare minus Uber's commission.
+
+**The gap:** Over fifteen years Uber apologised for prices in a crisis, agreed to cap them, lost over 200,000 users in a weekend, faced driver strikes before its listing, and paid USD 148 million for hiding a data breach. Most of what it did was legal. It misjudged how people would feel.
+
+**The decision (mid-2025):** How to price in emergencies, how to share each fare with drivers, how much to tell drivers about how pay is set, whether to spread subscriptions, and how to persuade people that algorithmic prices are fair.
+
+Note:
+**What this slide shows.** The setting of the case in three parts: the firm, the gap between economics and fairness, and the decision.
+
+**The firm.** Uber is a two-sided platform. More riders attract more drivers, and more drivers attract more riders. Uber sets the fare, collects payment and keeps a commission. The driver pays for fuel, insurance, repairs and the loss in value of the car. Exhibit 1: trips rose 19% to 11.27 billion, gross bookings rose 18% to USD 162.8 billion, revenue rose 18% to USD 44.0 billion and income from operations rose from USD 1.11 billion to USD 2.80 billion.
+
+**The gap.** The company's success rested on something not in the accounts: the willingness of riders and drivers to accept its prices and pay as fair. In most of the episodes, the prices and contracts were legal. The cost came from how people felt about them.
+
+**The decision.** The options in the case were: keep the current approach and rely on the evidence; set global rules on crisis pricing; change how fares are shared with drivers; or invest in trust. They could be combined, and none was free.
+
+**Link to the module.** Every episode in the case can be read as one of the module's ideas: dual entitlement (surge in a crisis), costly punishment (#DeleteUber and the strikes), inequity aversion (the commission), gift exchange and crowding out (tipping, pay), and trust (the breach, Uber One).
+
+---
+
+<!-- layout: stat -->
+## What the evidence says about surge pricing
+### Hall, Kendrick and Nosko (2015); Cohen and others (2016); Exhibits 2 and 3
+
+|||
+
+# 25%
+
+Share of requests completed at the worst point when a fault switched surge off in New York for 26 minutes. Waits rose to about 8 minutes.
+
+|||
+
+# $1.60
+
+Value gained by riders for every dollar spent on UberX, about USD 6.8 billion for US riders in 2015
+
+|||
+
+# 1 in 6
+
+Share of trips tipped in the app, even though tips are private and optional
+
+Note:
+**What this slide shows.** The numbers behind questions 1, 2 and 4.
+
+**Surge pricing works.** On New Year's Eve 2015 a fault switched off surge for 26 minutes. Requests rose, but no extra drivers came out, so only about a quarter of requests were completed at the worst point and waits rose to about eight minutes. On the night of the Ariana Grande concert, surge was on: more drivers came, some riders chose not to ride, and waits rose only slightly. A second study of almost 50 million app sessions estimated that riders gained about USD 1.60 for every dollar spent on UberX.
+
+**Riders still judge it by fairness.** The same algorithm that most riders accepted on a Saturday night produced outrage after Hurricane Sandy and during the Sydney siege. Economic efficiency and perceived fairness are different tests.
+
+**People are not purely selfish.** About 16% of trips were tipped, with an average tip of USD 3.11. Nearly 60% of riders never tipped and about 1% always did. The same rider tipped 27% more the second time with the same driver. Tips were given privately, so this is not about being watched.
+
+---
+
+<!-- layout: discussion -->
+## Q1. Why did the same surge algorithm cause outrage during Hurricane Sandy and the Sydney siege?
+
+Was New York's 2014 emergency cap a good rule for customers, drivers and Uber?
+
+Note:
+**Concept: dual entitlement (Kahneman, Knetsch and Thaler 1986).**
+
+**Why a Saturday night is different.** Riders have a reference price and accept that the price rises when demand is high at a party time or in the rain. Nobody is in danger, and riders have alternatives such as waiting or walking.
+
+**Why Sandy and Sydney are different.**
+
+- **Need, not choice.** Subways were shut after Sandy. In Sydney, people were fleeing a hostage crisis. Riders had no alternative and were in distress.
+- **No new cost.** Uber's costs did not rise. The higher price was a gain for Uber taken from people at their moment of greatest need. This breaks dual entitlement: it is fair to pass on higher costs, not to exploit higher demand.
+- **Visible and shareable.** Riders posted on Twitter. In Sydney the app told riders they must pay at least AUD 100. A week later Uber Australia apologised, saying not stopping surge at once was "the wrong decision".
+- **Loss against the reference price.** A doubled or quadrupled fare is a large loss against the normal fare (Module 3).
+
+**Uber's reactions.** After Sandy it kept paying drivers double while charging riders the normal fare, then said it could not afford this (over USD 100,000 in a day) and went back to surge with no fee. In Sydney it made rides free and refunded surge fares.
+
+**Was the New York cap a good rule?** The cap: in emergencies and abnormal disruptions, fares are limited to the highest level charged in the previous 60 days, excluding the three highest prices.
+
+- **For customers:** it protects them from the largest shocks and removes the worst cases of apparent gouging.
+- **For Uber:** it protects the brand at the moments of greatest attention, and it was agreed with the Attorney General rather than imposed in court. It also gives Uber a clear rule to point to.
+- **Against:** a cap that holds prices down during a shortage can reproduce the New Year's Eve problem: fewer drivers, longer waits and fewer completed trips, just when riders need cars most. Drivers lose the extra pay that brings them out. The cap also needs a definition of "emergency".
+- **A balanced view:** a cap suits real emergencies, where fairness concerns are strongest, while normal peaks should still use surge. A better design pays drivers a bonus from Uber's funds, as after Sandy, so supply stays up without raising rider fares.
+
+---
+
+<!-- layout: discussion -->
+## Q2. Surge pricing kept the market working and gave riders large gains. Why did many riders still see it as unfair?
+
+Did replacing the multiplier with an upfront fare make Uber's pricing fairer, or only less visible?
+
+Note:
+**Concept: dual entitlement, framing and reference points.**
+
+**Why riders still object.**
+
+- **Efficiency is not fairness.** The evidence shows total value, not who gets it. Riders judge their own fare against the usual fare.
+- **Surge is a premium on top of the reference price.** Raising a price when demand is high is not tied to a cost. It feels like exploitation, as with the snow shovel.
+- **Round numbers look arbitrary.** Uber's research found riders were more likely to accept a surge of 2.1 times than exactly 2.0 times, because 2.1 looks calculated and 2.0 looks picked. This shows that perceived fairness depends on appearance.
+- **Waiting and learning.** Many riders waited for the price to fall. High multipliers, such as the 9.9 times surge posted from Miami Beach on New Year's Eve 2016, spread widely online.
+- **Unequal knowledge.** Uber's remark that riders with low batteries accepted higher surges, even though Uber said it did not use battery level for pricing, suggested a firm that knows more about riders than they know about the firm.
+
+**Upfront fares: fairer or less visible?**
+
+- **For "fairer":** riders know the full price before booking, with "no math and no surprises". Uncertainty and the shock of a multiplier go away, and booking is simpler.
+- **For "less visible":** the multiplier and lightning bolt disappeared, so riders can no longer tell whether they are paying a surge or how much more. Surge is still in the fare. Complaints may fall because the cue for anger is hidden, not because the price is fairer.
+- **Why this matters:** fairness judgements depend on a reference point. If the reference price is hidden, riders cannot judge. That reduces anger in the short run but may also reduce trust if riders later feel they were not told.
+- **A middle path:** show the final fare together with the usual fare and a short reason ("busy because of an event"). This keeps the simplicity of an upfront fare and lets riders judge fairness.
+
+---
+
+<!-- layout: discussion -->
+## Q3. Over 200,000 users deleted Uber after the JFK episode, even though many had no cheaper option.
+
+Why would customers pay a cost to punish a firm?
+
+Note:
+**Concept: costly punishment (Fehr and Gächter 2000) and inequity aversion.**
+
+**What happened.** On 28 January 2017, the New York Taxi Workers Alliance asked drivers not to pick up passengers at JFK for an hour in protest. Uber announced it had turned off surge at JFK, saying it did not want to profit from the protest. Many customers read it the other way: Uber was using a strike to win business. Uber's chief executive also sat on the President's economic advisory council. #DeleteUber trended, over 200,000 accounts were deleted (about 0.5% of roughly 40 million monthly riders), Lyft pledged USD 1 million to the ACLU and briefly overtook Uber in new downloads, and Kalanick left the council within a week.
+
+**Why people pay to punish.**
+
+- **Costly punishment is a normal human response to unfair or disloyal behaviour.** As in the ultimatum game, people give up something to hurt a party that acted badly. Here the cost was the convenience of the app.
+- **It was cheap and visible for each person.** Deleting an app costs little, and the screenshots turned it into a public signal of values.
+- **It expressed identity, not only price.** The action was judged on intent and values, not on what it did to rider prices.
+- **A coordinated protest changes the maths.** One person's deletion has little effect, but a hashtag lets many people punish together.
+- **A ready alternative existed.** Lyft was available, and it was framed as the fair rival.
+
+**The key point.** Many riders had no cheaper option, yet still left. This matches the standard finding that reciprocity responds to intentions. **Intentions matter more than the pricing outcome.** (The case says users deleted accounts, not that all stopped riding; 0.5% is small, but the reputational damage was large.)
+
+**For managers.** Customers punish perceived unfairness quickly and publicly, and rivals will use it. Decisions about prices, strikes and politics are read as signals of character.
+
+---
+
+<!-- layout: discussion -->
+## Q4. Tips are private and not required, yet riders tip on about one trip in six.
+
+Why? Was Uber right to resist tipping for so long?
+
+Note:
+**Concepts: reciprocity, social preferences, gift exchange, and crowding out.** (Chandar, Gneezy, List and Muir 2019, Exhibit 3)
+
+**Why people tip when no one is watching.**
+
+- **Reciprocity.** A rider whose driver was kind or helpful repays it, even without a repeat meeting or an audience. This is the same motive as tipping a waiter you will never see again.
+- **Fairness toward the driver.** Many riders know drivers pay for fuel, insurance and wear on the car, and that fares were cut. Tipping is a way to correct what they see as an unfair split.
+- **Warm glow and self-image.** Giving makes people feel good about themselves.
+- **Relationships matter.** The same rider tipped 27% more on the second ride with the same driver.
+- **Not everyone tips.** Nearly 60% never tipped and about 1% always did. So tipping is a norm followed by some, not an obligation. It is a gift that can be given but is not demanded.
+
+**Was Uber right to resist?**
+
+- **For Uber's view:** a known fare and known earnings meant no uncertainty and no awkwardness. Tipping could also add pressure on riders and make the price feel less clear.
+- **Against:**
+  - Lyft allowed tips, and drivers kept asking for them. Tipping lets riders reward good service, which is a form of gift exchange that raises effort and quality.
+  - Drivers received about USD 50 million in tips within two months, and kept the full tip, which sent a message that Uber cared about drivers (part of "180 Days of Change").
+  - Refusing tipping while cutting fares widened the grievance with drivers.
+- **A balanced view:** the evidence suggests Uber misjudged. A tip is a voluntary payment that lets customers act on fairness. Making it easy, private and optional costs little and wins goodwill.
+- **A caution:** the gain depends on tips staying voluntary. If riders feel pushed to tip, the gift can become an obligation, as in the crowding-out discussion.
+
+---
+
+<!-- layout: discussion -->
+## Q5. How did the hidden data breach damage trust? Do the FTC's claims about Uber One raise a similar problem?
+
+What should a platform do to build and protect trust?
+
+Note:
+**Concept: trust (Berg, Dickhaut and McCabe 1995) and reputation (Resnick and others 2006).**
+
+**The breach.** In late 2016, hackers stole the names, emails and phone numbers of 57 million riders and drivers and driving licence numbers of about 600,000 US drivers. Uber did not tell users or authorities and paid the hackers USD 100,000 to delete the data and stay silent. The new CEO disclosed it in November 2017, more than a year later. In September 2018 Uber paid USD 148 million to settle claims by all 50 states and the District of Columbia. California's Attorney General called the cover-up a blatant violation of the public's trust.
+
+**Why trust was damaged.**
+
+- **Trust means being vulnerable and expecting not to be exploited.** Users gave Uber personal data on that expectation.
+- **The harm was not only the breach but the hiding of it.** Concealment shows intent, and people punish bad intentions more than bad luck. It was a cover-up by the firm, not a mistake by hackers.
+- **Reputation is built slowly and lost quickly.** Uber already had a record of scandals in 2017, so this added to a pattern.
+
+**Uber One.** The FTC alleged that some customers were enrolled without clear consent, that Uber promised savings of about USD 25 a month without allowing for the cost of membership, that some were charged before the billing date, and that cancelling took as many as 23 screens and 32 actions. Uber rejected the claims and said its processes were clear and lawful.
+
+**Is it similar?** Yes, in one respect. Both involve information and control that favour the firm over the customer: the customer cannot easily see or exit. The breach hid a fact; the subscription (if the claims are true) hides the way out. In both, short-term revenue is gained at the expense of trust. There are differences: the FTC claims are allegations that Uber disputes, and the breach was a clear fact, admitted by settlement.
+
+**What a platform should do.**
+
+- **Be transparent early.** Disclose bad news promptly and explain what is being done.
+- **Make exit as easy as entry.** A subscription that is easy to leave is more likely to be kept by choice.
+- **Reduce the other side's risk and keep promises** (see the new online store discussion).
+- **Show costs and rules openly,** so users can judge fairness.
+- **Treat trust as an asset.** A fine is a cost; a lost reputation can cost more.
+
+---
+
+<!-- layout: table -->
+## Q6. How one fare is shared (Exhibit 4)
+### Would a driver with α = 1 accept a 25% commission? A 40% commission?
+
+| Item | 25% commission | 40% commission |
+|---|---|---|
+| Fare paid by the rider | $20 | $20 |
+| Driver's fuel and vehicle costs | $9 | $9 |
+| Surplus to share, T | $11 | $11 |
+| Platform's commission | $5 | $8 |
+| Driver's net earnings | $6 | $3 |
+
+Note:
+**Concept: inequity aversion (Fehr and Schmidt 1999).** Illustrative figures prepared by the case writer.
+
+**The rule from the module.** A driver accepts a split only if their share is at least T × α ÷ (1 + 2α). Here T = $11 and α = 1.
+
+**The threshold.** 11 × 1 ÷ (1 + 2) = 11 ÷ 3 = **$3.67**.
+
+**25% commission.** The driver nets $6. This is above $3.67, so the driver **accepts**. Check: the driver gets $6 and the platform $5, so the driver is not behind.
+
+**40% commission.** The driver nets $3. This is below $3.67, so the driver **rejects**. Check: the driver gets $3 and the platform $8, a gap of $5 in the platform's favour. With α = 1 the driver's utility from accepting is 3 − 1 × (8 − 3) = −2, which is below the 0 from rejecting.
+
+**A note on the model.** The comparison is between driver and platform, the two sides sharing the surplus. The driver's costs are subtracted first, so the pie is the $11 above costs. With α = 1 a driver needs at least one-third of it.
+
+**Explaining the 2019 strikes.**
+
+- A cut in the per-mile rate in Los Angeles, and complaints that the commission was too high and not transparent, moved drivers from a split they accepted towards one they judged unfair.
+- The timing added a second comparison: the strike came as Uber was about to list at a valuation of up to USD 91 billion, with the co-founder's stake worth about USD 5.9 billion. A driver said "they're about to be some newly minted millionaires upstairs, they continuously cut our pay". That raises the gap that drivers compare themselves with, and increases α-type disutility.
+- Drivers' costs are hidden in the headline commission: a 25% commission can leave much less than 75% of the fare after fuel and the loss in value of the car.
+- Their demands included a living wage, transparency about fares and a 10% cap on commission. Striking is costly punishment: drivers lose earnings to hurt the platform.
+
+**Explaining the move to subscriptions.** In India, commissions of 20% to 30% left drivers little after costs. Rapido and Namma Yatri charged a flat fee, and drivers and riders moved. A flat fee, such as the daily fee from about INR 9 for Uber's autos, changes the comparison. The driver keeps 100% of the fare, so there is no visible "cut" that rises with each fare. When the platform's share is small and fixed, the gap in a good trip does not grow, and drivers are less likely to see the split as unfair.
+
+**Caution.** The model says what a driver with α = 1 accepts, not what every driver accepts. Drivers who are more sensitive to being behind (a higher α) need a larger share.
+
+---
+
+<!-- layout: discussion -->
+## Q7. From 2022, drivers saw their pay and destination before accepting a trip, but not how the pay was set.
+
+Is a pay system fair if drivers can see the outcome but not the rule? How do the UK Supreme Court ruling and the EU directive change Uber's position?
+
+Note:
+**Concepts: procedural fairness, inequity aversion, trust, reference points.**
+
+**What changed in 2022.** Before, drivers did not know the destination or pay until after accepting. Uber had resisted showing them, fearing drivers would pick only the best trips or refuse riders from poorer areas. Then Uber reversed course: drivers saw the destination and exact pay before accepting, and a Trip Radar feature showed several nearby requests. But pay was no longer a simple formula of time and distance. It was set by an algorithm using factors Uber did not fully explain.
+
+**Seeing the outcome but not the rule.**
+
+- **Gain:** drivers can make informed choices and have fewer surprises. This is fairer than before.
+- **Problems:**
+  - **Hard to predict and compare.** Some drivers said pay became harder to predict. Without the rule they cannot tell whether two similar trips are paid equally, so they cannot check for unfair differences.
+  - **Reference points are unstable.** If the formula is gone, there is no clear reference for a fair rate. One Ohio driver said Uber often kept about half of the rider's fare; Uber said his trips were not typical. Without the rule, neither side can settle the dispute.
+  - **Risk of learning the lowest acceptable rate.** A Human Rights Watch researcher warned the system could in principle learn the lowest rate each driver would accept. If so, an algorithm could extract more from each driver, which would be exploitation of knowledge that drivers do not have.
+  - **Trust.** People judge fairness by the process as well as the outcome. A hidden rule invites suspicion.
+- **So:** a fair outcome that cannot be checked is only partly fair. Procedural fairness needs a rule that people can see and understand.
+
+**The UK Supreme Court (19 February 2021).** Held unanimously that drivers were "workers" because Uber set fares and terms, and drivers had little or no say over pay. They were working whenever logged in and ready to accept trips. This weakens Uber's argument that drivers are independent and free to set their own terms.
+
+**The EU directive (2024).** Creates a presumption of employment where the platform controls the work; the platform must prove otherwise. It also sets rules on algorithmic management: transparency about automated decisions and human review of important ones. Member states had until 2 December 2026 to apply it.
+
+**Effect on Uber.** Both move the law towards the fairness principles of the module: a firm that sets pay and terms is expected to explain them and carry responsibility. For Uber, algorithmic pay with no explanation becomes a legal risk as well as a fairness risk. The case suggests adopting the European transparency standard everywhere, rather than only where required.
+
+---
+
+<!-- layout: discussion -->
+## Q8. You lead Uber's global pricing and driver policy.
+
+Using at least three ideas from Module 5, set out a fair policy on surge pricing, the driver's share, pay transparency and tipping that could work across markets.
+
+Note:
+**This is the main question.** Look for a policy that uses at least three module ideas, deals with all four areas, and says how it would work across different markets. Students should also say what the policy costs Uber.
+
+**A model answer.**
+
+**1. Surge pricing (dual entitlement).**
+
+- Keep surge in normal peaks, because it keeps supply up and the evidence shows large rider gains.
+- In declared emergencies, cap or switch off rider surge automatically in every country when a public authority declares one. Pay drivers a bonus from Uber's funds, as after Sandy, so supply stays up. This costs money but protects the brand at the moments when fairness concerns are strongest.
+- Show riders the usual fare next to the final fare, with a short reason. Frame variation as a discount from the reference where possible. Where local law sets a cap, as in India (two times the base fare), follow it.
+
+**2. The driver's share (inequity aversion and costly punishment).**
+
+- Publish a firm limit on the platform's share of each fare and show drivers the fare and Uber's cut on each trip.
+- Where possible, offer a flat subscription as an option, as in India, because it removes a visible cut that grows with each fare. Test it market by market, since in some places drivers on commission may see it as unfair to them.
+- Avoid changes made at moments when the gap with the platform is most visible, such as before a listing or a profit announcement. A new rate becomes a reference point for every later change.
+
+**3. Pay transparency (trust and procedural fairness).**
+
+- Explain the main factors in the pay algorithm, give drivers a way to query a trip's pay, and keep human review for important decisions such as deactivation.
+- Adopt the EU transparency standard everywhere. This costs little in markets that will need it anyway and removes the need to defend a different standard in each.
+
+**4. Tipping (reciprocity and gift exchange).**
+
+- Keep in-app, private, optional tipping with drivers keeping all of it, as in 2017. Do not prompt riders to feel obliged, so the gift stays a gift.
+
+**5. Across markets.**
+
+- Use global principles (a firm emergency rule, transparency, a visible driver share) with local settings for the cap level, the commission or subscription model and the legal status of drivers (workers, employees or contractors, as in the UK, EU and California).
+- Make exit easy in subscription products such as Uber One, so that trust is not traded for short-term revenue.
+
+**What it costs and what it gains.** Costs: bonuses in emergencies, lower take rates, less ability to adjust prices and pay on the quiet. Gains: fewer public crises, less regulatory and legal risk, more drivers staying, and a reputation that lets Uber keep using surge and algorithms in normal times.
+
+**A closing thought.** Uber's economists could show that its prices made the market work. A fair policy is one that also lets riders and drivers check that they were treated fairly.
+
+---
+
+<!-- layout: takeaways -->
+## What the Uber case teaches
+### Efficient prices are not enough: people must also see them as fair
+
+- Judge a price rise by its reason: costs are accepted, exploiting need is not.
+- Hiding the rule, or the way out, costs trust; showing it builds trust.
+- People pay to punish unfairness, and rivals will help them do it.
+- Let people reward kindness freely: tips, bonuses and clear choices.
+
+Note:
+**What this slide shows.** Four lessons from the case, each linked to the module.
+
+**1. Judge a price rise by its reason.** Surge pricing is efficient, as the New York evidence shows. But in a hurricane or siege, riders saw it as exploiting need. Uber apologised, capped prices and refunded fares. Dual entitlement predicts this.
+
+**2. Hiding the rule, or the way out, costs trust.** The concealed breach, the hard-to-cancel subscription alleged by the FTC and the unexplained pay algorithm all have the same flaw: the firm knows more than the user and keeps control. Upfront fares for riders hid the surge cue. Transparency, as the EU now requires, is more likely to protect trust.
+
+**3. People pay to punish unfairness.** #DeleteUber, the driver strikes and the 2017 driver video all show costly punishment. The gap between driver and platform widens when the platform gains (a listing worth up to USD 91 billion) while pay is cut. Keep the split explainable.
+
+**4. Let people reward kindness freely.** Riders tipped on one trip in six, privately and without being asked. Gift exchange works when the gift is voluntary and the intentions are good.
+
+**The final point.** Uber's economists could show that prices made the market work. The harder task, and the one that decides whether a platform lasts, is to make riders and drivers believe that those prices are fair.
