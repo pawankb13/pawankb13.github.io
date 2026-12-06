@@ -3,7 +3,7 @@
 <rect width="800" height="650" fill="#fff"/>
 <line x1="120.0" y1="70.0" x2="120.0" y2="530.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt"/>
 <line x1="120.0" y1="530.0" x2="750.0" y2="530.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt"/>
-<text x="750.0" y="600.0" font-size="28" fill="#555c61" text-anchor="end" font-weight="400">Income, output, Y</text>
+<text x="750.0" y="612.0" font-size="28" fill="#555c61" text-anchor="end" font-weight="400">Income, output, Y</text>
 <text x="112.0" y="54.0" font-size="28" fill="#555c61" text-anchor="start" font-weight="400">Interest rate, i</text>
 <line x1="182.0" y1="193.5" x2="636.7" y2="397.0" stroke="#3d8296" stroke-width="6" stroke-linecap="round"/>
 <text x="648.7" y="407.0" font-size="28" fill="#3d8296" text-anchor="start" font-weight="700">Flat IS</text>

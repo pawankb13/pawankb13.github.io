@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IS-LM: Policy and Aggregate Demand</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap">
+<!-- One line that makes this file work inside slides: light/dark sync and slide keys -->
+<script src="../../../../assets/interactive.js"></script>
+<style>
+  /* Model economy of Module 6:
+     IS:  Y = αG (Ā − b·i)          αG = 2.5, Ā = 1,700 + ΔG, b = 50
+     LM:  M/P = k·Y − h·i            k = 0.25, h = 62.5, M = 500 + ΔM
+     Equilibrium: Y = γĀ + γ(b/h)(M/P),  γ = αG / (1 + k·b·αG/h)
+     Investment: I = 900 − 50·i                                        */
+  :root {
+    --bg: #ffffff; --ink: #494e52; --heading: #313436; --muted: #5f676d; --line: #e5e7e8;
+    --accent: #2f6f83; --accent-bright: #52adc8; --red: #c0504d; --gold: #b5852a; --green: #3d8b4f;
+    --ghost: #bcc0c3; --soft: #eaf5f8;
+    --f-ui: "Source Sans 3", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  :root.dark-mode {
+    --bg: #1e1e1e; --ink: #d1d5db; --heading: #f3f4f6; --muted: #9ca3af; --line: #2a2a2a;
+    --accent: #7dd3fc; --accent-bright: #60a5fa; --red: #f87171; --gold: #fbbf24; --green: #4ade80;
+    --ghost: #4b5563; --soft: #1f2a36; color-scheme: dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not(.light-mode) {
+      --bg: #1e1e1e; --ink: #d1d5db; --heading: #f3f4f6; --muted: #9ca3af; --line: #2a2a2a;
+      --accent: #7dd3fc; --accent-bright: #60a5fa; --red: #f87171; --gold: #fbbf24; --green: #4ade80;
+      --ghost: #4b5563; --soft: #1f2a36; color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 24px;
+    padding: 14px 22px; background: var(--bg); color: var(--ink); font: 17px/1.35 var(--f-ui);
+  }
+  .panel { display: flex; flex-direction: column; gap: 7px; min-width: 0; overflow: auto; }
+  .ctl label { display: flex; justify-content: space-between; gap: 10px; font-weight: 600; color: var(--heading); }
+  .ctl output { color: var(--accent); font-variant-numeric: tabular-nums; }
+  input[type="range"] { width: 100%; accent-color: var(--accent-bright); height: 20px; margin: 0; }
+  input[type="range"]:disabled { opacity: 0.4; }
+  .chk { display: flex; gap: 8px; align-items: center; font-weight: 600; color: var(--heading); }
+  .chk input { width: 18px; height: 18px; accent-color: var(--accent-bright); }
+  .read {
+    display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; margin: 0;
+    padding-top: 7px; border-top: 1px solid var(--line); font-variant-numeric: tabular-nums;
+  }
+  .read dt { color: var(--muted); }
+  .read dd { margin: 0; font-weight: 700; color: var(--heading); }
+  .model { margin: 0; padding: 6px 10px; border: 1px solid var(--line); border-radius: 4px; font-size: 0.9em; line-height: 1.35; font-variant-numeric: tabular-nums; }
+  .model b { color: var(--heading); }
+  .model .m-is { color: var(--accent-bright); font-weight: 700; }
+  .model .m-lm { color: var(--red); font-weight: 700; }
+  .hint { margin: 0; padding: 7px 10px; background: var(--soft); border-radius: 4px; font-size: 0.85em; line-height: 1.3; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  button {
+    font: inherit; font-size: 0.92em; font-weight: 600; padding: 5px 11px; cursor: pointer;
+    border: 1px solid var(--line); border-radius: 4px; background: var(--bg); color: var(--ink);
+  }
+  button:hover { border-color: var(--accent); color: var(--accent); }
+  button[aria-pressed="true"] { background: var(--soft); border-color: var(--accent); color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .main { display: flex; flex-direction: column; min-width: 0; min-height: 0; gap: 6px; }
+  .chart { flex: 1; min-height: 0; display: flex; }
+  svg { width: 100%; height: 100%; min-height: 260px; }
+  .axis { stroke: var(--muted); stroke-width: 2; }
+  .grid { stroke: var(--line); stroke-width: 1; }
+  .old { stroke: var(--ghost); stroke-width: 3; stroke-dasharray: 9 7; }
+  .is { stroke: var(--accent-bright); stroke-width: 4; }
+  .lm { stroke: var(--red); stroke-width: 4; }
+  .ad { stroke: var(--gold); stroke-width: 4; fill: none; }
+  .guide { stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 5 5; }
+  .shift { stroke: var(--green); stroke-width: 3; }
+  .pt { stroke: var(--bg); stroke-width: 3; }
+  .tick { fill: var(--muted); font: 14px var(--f-ui); }
+  .ttl { fill: var(--muted); font: 15px var(--f-ui); }
+  .lbl { font: 700 16px var(--f-ui); }
+  .ctlP { display: none; }
+  body.adview .ctlP { display: block; }
+  @media (max-height: 470px) { body { font-size: 15px; padding: 8px 14px; gap: 18px; } .panel { gap: 3px; } .read { gap: 1px 10px; padding-top: 4px; } .main { gap: 4px; } }
+  @media (max-width: 860px) { body { grid-template-columns: 240px minmax(0, 1fr); gap: 14px; padding: 12px 14px; font-size: 15px; } }
+  @media (max-width: 560px) { body { grid-template-columns: 1fr; height: auto; } svg { height: 340px; } }
+</style>
+</head>
+<body>
+  <div class="panel">
+    <div class="ctl">
+      <label for="dg">Fiscal: change in G <output id="dg-out" for="dg"></output></label>
+      <input id="dg" type="range" min="-150" max="300" step="25" value="150">
+    </div>
+    <div class="ctl">
+      <label for="dm">Monetary: change in M <output id="dm-out" for="dm"></output></label>
+      <input id="dm" type="range" min="-150" max="250" step="25" value="0">
+    </div>
+    <label class="chk"><input id="acc" type="checkbox"> Keep i fixed (accommodate)</label>
+    <div class="ctl ctlP">
+      <label for="p">Price level, P <output id="p-out" for="p"></output></label>
+      <input id="p" type="range" min="0.6" max="1.6" step="0.1" value="1">
+    </div>
+    <dl class="read">
+      <dt>Interest rate, i</dt><dd id="r-read"></dd>
+      <dt>Output, Y</dt><dd id="y-read"></dd>
+      <dt>Investment, I</dt><dd id="i-read"></dd>
+      <dt id="c-dt">Crowded out</dt><dd id="c-read"></dd>
+    </dl>
+    <div class="model"><b>Model</b><br><span class="m-is">IS:</span> <span id="m-is"></span><br><span class="m-lm">LM:</span> <span id="m-lm"></span></div>
+    <p class="hint" id="hint"></p>
+  </div>
+
+  <div class="main">
+    <div class="row">
+      <button id="v-a" type="button" aria-pressed="true">IS-LM</button>
+      <button id="v-b" type="button" aria-pressed="false">Derive AD</button>
+      <button id="reset" type="button">Reset</button>
+    </div>
+    <div class="chart">
+      <svg id="svg" viewBox="0 0 660 440" role="img" aria-label="IS-LM diagram with fiscal and monetary policy">
+        <defs>
+          <clipPath id="c1"><rect id="c1r" x="64" y="16" width="576" height="364"></rect></clipPath>
+          <clipPath id="c2"><rect x="64" y="246" width="576" height="150"></rect></clipPath>
+          <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--green)"></path></marker>
+        </defs>
+        <g id="grid1"></g><g id="grid2"></g>
+        <line id="ax1y" class="axis"></line><line id="ax1x" class="axis"></line>
+        <line id="ax2y" class="axis"></line><line id="ax2x" class="axis"></line>
+        <text id="t1y" class="ttl" x="8" y="12">Interest rate, i (%)</text>
+        <text id="t1x" class="ttl" text-anchor="end">Income, output, Y (₹ crore)</text>
+        <text id="t2y" class="ttl" x="8">Price level, P</text>
+        <text id="t2x" class="ttl" text-anchor="end" x="640" y="434">Income, output, Y (₹ crore)</text>
+        <g clip-path="url(#c1)">
+          <line id="is0" class="old"></line><line id="lm0" class="old"></line>
+          <line id="is1" class="is"></line><line id="lm1" class="lm"></line>
+          <line id="sh" class="shift" marker-end="url(#ar)"></line>
+          <line id="gx0" class="guide"></line><line id="gy0" class="guide"></line>
+          <line id="gx1" class="guide"></line><line id="gy1" class="guide"></line>
+          <circle id="e0" class="pt" r="7" fill="var(--ghost)"></circle>
+          <circle id="e1" class="pt" r="8" fill="var(--heading)"></circle>
+          <text id="l-is0" class="lbl" fill="var(--ghost)">IS₀</text>
+          <text id="l-lm0" class="lbl" fill="var(--ghost)">LM₀</text>
+          <text id="l-is1" class="lbl" fill="var(--accent-bright)">IS</text>
+          <text id="l-lm1" class="lbl" fill="var(--red)">LM</text>
+          <text id="l-e1" class="lbl" fill="var(--heading)">E</text>
+        </g>
+        <g id="adg" clip-path="url(#c2)">
+          <polyline id="ad0" class="old" fill="none"></polyline>
+          <polyline id="ad1" class="ad"></polyline>
+          <line id="gp" class="guide"></line><line id="gpy" class="guide"></line>
+          <circle id="pa" class="pt" r="8" fill="var(--gold)"></circle>
+          <text id="l-ad" class="lbl" fill="var(--gold)">AD</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+<script>
+(function () {
+  var aG = 2.5, b = 50, A0 = 1700, k = 0.25, h = 62.5, M0 = 500, IB = 900;
+  var gam = aG / (1 + k * b * aG / h);
+  var $ = function (id) { return document.getElementById(id); };
+  var view = "a";
+  var YMIN = 2500, YMAX = 5000, RMIN = 0, RMAX = 12, PMIN = 0.4, PMAX = 2.0;
+  var X0 = 64, X1 = 640;
+  var top = { y0: 380, y1: 16 }, bot = { y0: 396, y1: 246 };
+  function sx(v) { return X0 + (v - YMIN) / (YMAX - YMIN) * (X1 - X0); }
+  function sr(v) { return top.y0 - (v - RMIN) / (RMAX - RMIN) * (top.y0 - top.y1); }
+  function sp(v) { return bot.y0 - (v - PMIN) / (PMAX - PMIN) * (bot.y0 - bot.y1); }
+  function setL(id, a, b2, c, d) { var e = $(id); e.setAttribute("x1", a); e.setAttribute("y1", b2); e.setAttribute("x2", c); e.setAttribute("y2", d); }
+  function setT(id, x, y) { $(id).setAttribute("x", x); $(id).setAttribute("y", y); }
+  function setP(id, x, y) { $(id).setAttribute("cx", x); $(id).setAttribute("cy", y); }
+  function fmt(v) { return Math.round(v).toLocaleString("en-IN"); }
+  function sgn(v) { return (v > 0.5 ? "+" : v < -0.5 ? "−" : "") + fmt(Math.abs(v)); }
+
+  function eq(A, mp) { var y = gam * A + gam * (b / h) * mp; return { y: y, r: (k * y - mp) / h }; }
+  function isR(A, y) { return A / b - y / (aG * b); }
+  function lmR(mp, y) { return (k * y - mp) / h; }
+
+  function grids() {
+    var g = "", v;
+    for (v = 3000; v < YMAX; v += 500) {
+      g += '<line class="grid" x1="' + sx(v) + '" y1="' + top.y1 + '" x2="' + sx(v) + '" y2="' + top.y0 + '"></line>';
+      g += '<text class="tick" x="' + sx(v) + '" y="' + (top.y0 + 18) + '" text-anchor="middle">' + fmt(v) + "</text>";
+    }
+    for (v = 2; v < RMAX; v += 2) {
+      g += '<line class="grid" x1="' + X0 + '" y1="' + sr(v) + '" x2="' + X1 + '" y2="' + sr(v) + '"></line>';
+      g += '<text class="tick" x="' + (X0 - 8) + '" y="' + (sr(v) + 5) + '" text-anchor="end">' + v + "</text>";
+    }
+    $("grid1").innerHTML = g;
+    var g2 = "";
+    if (view === "b") {
+      for (v = 3000; v < YMAX; v += 500) {
+        g2 += '<line class="grid" x1="' + sx(v) + '" y1="' + bot.y1 + '" x2="' + sx(v) + '" y2="' + bot.y0 + '"></line>';
+        g2 += '<text class="tick" x="' + sx(v) + '" y="' + (bot.y0 + 18) + '" text-anchor="middle">' + fmt(v) + "</text>";
+      }
+      [0.8, 1.2, 1.6].forEach(function (pv) {
+        g2 += '<line class="grid" x1="' + X0 + '" y1="' + sp(pv) + '" x2="' + X1 + '" y2="' + sp(pv) + '"></line>';
+        g2 += '<text class="tick" x="' + (X0 - 8) + '" y="' + (sp(pv) + 5) + '" text-anchor="end">' + pv.toFixed(1) + "</text>";
+      });
+    }
+    $("grid2").innerHTML = g2;
+  }
+
+  function layout() {
+    if (view === "a") { top = { y0: 380, y1: 16 }; } else { top = { y0: 206, y1: 16 }; }
+    $("c1r").setAttribute("y", top.y1); $("c1r").setAttribute("height", top.y0 - top.y1);
+    setL("ax1y", X0, top.y1, X0, top.y0); setL("ax1x", X0, top.y0, X1, top.y0);
+    setT("t1x", X1, view === "a" ? 424 : 236);
+    var showB = view === "b";
+    ["ax2y", "ax2x", "t2y", "t2x", "adg"].forEach(function (id) { $(id).style.display = showB ? "" : "none"; });
+    setL("ax2y", X0, bot.y1, X0, bot.y0); setL("ax2x", X0, bot.y0, X1, bot.y0);
+    setT("t2y", 8, bot.y1 - 6);
+    $("t1x").style.display = showB ? "none" : "";
+    document.body.className = showB ? "adview" : "";
+  }
+
+  function draw() {
+    layout(); grids();
+    var dg = +$("dg").value, acc = $("acc").checked;
+    var P = view === "b" ? +$("p").value : 1;
+    var A1 = A0 + dg, base = eq(A0, M0);
+    var dm;
+    if (acc) {
+      // money supply that keeps r at its starting level: on IS at r0, then LM through that point
+      var yAcc = aG * (A1 - b * base.r);
+      dm = Math.round((k * yAcc - h * base.r) * P - M0);
+      $("dm").value = Math.max(-150, Math.min(250, dm));
+    } else dm = +$("dm").value;
+    $("dm").disabled = acc;
+    var M1 = M0 + dm, mp1 = M1 / P, now = eq(A1, mp1);
+    var noR = aG * (A1 - b * base.r);               // output if r had stayed at r0 (P = 1)
+
+    $("m-is").textContent = "Y = " + fmt(aG * A1) + " − " + fmt(aG * b) + "i";
+    $("m-lm").textContent = "Y = " + fmt(mp1 / k) + " + " + fmt(h / k) + "i";
+    $("dg-out").textContent = sgn(dg);
+    $("dm-out").textContent = sgn(dm);
+    $("p-out").textContent = P.toFixed(1);
+    $("r-read").textContent = base.r.toFixed(1) + "% → " + now.r.toFixed(1) + "%";
+    $("y-read").textContent = fmt(base.y) + " → " + fmt(now.y);
+    $("i-read").textContent = fmt(IB - b * base.r) + " → " + fmt(IB - b * now.r);
+    var co = aG * b * (now.r - base.r);
+    if (view === "b") { $("c-dt").textContent = "Real money, M/P"; $("c-read").textContent = fmt(M0) + " → " + fmt(mp1); }
+    else { $("c-dt").textContent = "Crowded out"; $("c-read").textContent = co > 0.5 ? "₹" + fmt(co) + " crore of output" : "None"; }
+
+    // IS-LM panel
+    var lo = YMIN, hi = YMAX;
+    setL("is0", sx(lo), sr(isR(A0, lo)), sx(hi), sr(isR(A0, hi)));
+    setL("lm0", sx(lo), sr(lmR(M0, lo)), sx(hi), sr(lmR(M0, hi)));
+    setL("is1", sx(lo), sr(isR(A1, lo)), sx(hi), sr(isR(A1, hi)));
+    setL("lm1", sx(lo), sr(lmR(mp1, lo)), sx(hi), sr(lmR(mp1, hi)));
+    var sameIS = dg === 0, sameLM = Math.abs(mp1 - M0) < 0.5;
+    ["is0", "l-is0"].forEach(function (id) { $(id).style.display = sameIS ? "none" : ""; });
+    ["lm0", "l-lm0"].forEach(function (id) { $(id).style.display = sameLM ? "none" : ""; });
+    setP("e0", sx(base.y), sr(base.r)); setP("e1", sx(now.y), sr(now.r));
+    $("e0").style.display = (sameIS && sameLM) ? "none" : "";
+    setL("gx0", sx(base.y), sr(base.r), sx(base.y), top.y0); setL("gy0", X0, sr(base.r), sx(base.y), sr(base.r));
+    setL("gx1", sx(now.y), sr(now.r), sx(now.y), top.y0); setL("gy1", X0, sr(now.r), sx(now.y), sr(now.r));
+    setT("l-e1", sx(now.y) + 12, sr(now.r) - 10);
+    // labels: IS where it crosses r = 1, LM where it crosses r = 11 (or at the right edge)
+    function labIS(id, A) {
+      var y = aG * (A - b * 1.0); y = Math.min(y, YMAX - 150);
+      setT(id, sx(y) + 8, sr(isR(A, y)) + 4);
+    }
+    function labLM(id, mp) {
+      var rT = view === "a" ? 11 : 10.5, y = (h * rT + mp) / k;
+      if (y > YMAX - 260) { y = YMAX - 260; }
+      setT(id, sx(y) + 10, sr(lmR(mp, y)) + 22);
+    }
+    labIS("l-is1", A1); labIS("l-is0", A0); labLM("l-lm1", mp1); labLM("l-lm0", M0);
+    // horizontal shift of IS at the old interest rate (the multiplier effect with r fixed)
+    var showShift = view === "a" && dg !== 0 && !acc;
+    $("sh").style.display = showShift ? "" : "none";
+    if (showShift) setL("sh", sx(base.y), sr(base.r) - 0, sx(noR) + (dg > 0 ? -8 : 8), sr(base.r));
+
+    // AD panel
+    if (view === "b") {
+      var p0 = [], p1 = [];
+      for (var pv = PMIN; pv <= PMAX + 1e-9; pv += 0.05) {
+        p0.push(sx(eq(A0, M0 / pv).y) + "," + sp(pv));
+        p1.push(sx(eq(A1, M1 / pv).y) + "," + sp(pv));
+      }
+      $("ad0").setAttribute("points", p0.join(" "));
+      $("ad1").setAttribute("points", p1.join(" "));
+      $("ad0").style.display = (dg === 0 && dm === 0) ? "none" : "";
+      setP("pa", sx(now.y), sp(P));
+      setL("gp", sx(now.y), sr(now.r), sx(now.y), bot.y0);
+      setL("gpy", X0, sp(P), sx(now.y), sp(P));
+      var ylab = eq(A1, M1 / 0.55).y;
+      setT("l-ad", Math.min(sx(ylab) + 10, X1 - 40), sp(0.55) + 4);
+    }
+
+    var msg;
+    if (view === "b") {
+      msg = "A higher P lowers real money M/P, so LM shifts left, i rises and Y falls. Plot each (Y, P) pair: that is the AD curve. " +
+            (dg !== 0 || dm !== 0 ? "Fiscal and monetary policy shift the whole AD curve." : "Move G or M to shift AD.");
+    } else if (acc && dg !== 0) {
+      msg = "The central bank adds money as G rises, so LM shifts with IS. The interest rate stays at " + base.r.toFixed(1) + "% and there is no crowding out.";
+    } else if (dg !== 0 && dm === 0) {
+      msg = "Fiscal policy shifts IS. At the old interest rate, output would rise by ₹" + fmt(Math.abs(aG * dg)) + " crore (green arrow). But i " + (dg > 0 ? "rises" : "falls") + ", so investment " + (dg > 0 ? "falls" : "rises") + " and output changes by only ₹" + fmt(Math.abs(now.y - base.y)) + " crore.";
+    } else if (dg === 0 && dm !== 0) {
+      msg = "Monetary policy shifts LM. More money lowers i, which raises investment and output. Less money does the opposite.";
+    } else if (dg !== 0 && dm !== 0) {
+      msg = "Policy mix: both curves shift. Fiscal policy pushes i up, monetary policy pushes it " + (dm > 0 ? "down" : "up") + ". The mix decides i and the split of output between investment and other spending.";
+    } else msg = "Move G to shift IS, or M to shift LM. Tick 'Keep i fixed' to see monetary accommodation.";
+    $("hint").textContent = msg;
+  }
+
+  function setView(v) {
+    view = v;
+    $("v-a").setAttribute("aria-pressed", v === "a"); $("v-b").setAttribute("aria-pressed", v === "b");
+    draw();
+  }
+  ["dg", "dm", "p"].forEach(function (id) { $(id).addEventListener("input", draw); });
+  $("acc").addEventListener("change", function () { if (!$("acc").checked) $("dm").value = 0; draw(); });
+  $("reset").addEventListener("click", function () { $("dg").value = 150; $("dm").value = 0; $("p").value = 1; $("acc").checked = false; draw(); });
+  $("v-a").addEventListener("click", function () { setView("a"); });
+  $("v-b").addEventListener("click", function () { setView("b"); });
+  window.addEventListener("themechange", draw);
+  draw();
+})();
+</script>
+</body>
+</html>

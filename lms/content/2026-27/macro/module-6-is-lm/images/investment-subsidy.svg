@@ -16,10 +16,10 @@
 <line x1="110.0" y1="262.4" x2="360.0" y2="262.4" stroke="#b5852a" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 7"/>
 <circle cx="310.0" cy="305.9" r="11" fill="#9aa0a4" stroke="#fff" stroke-width="3"/>
 <circle cx="360.0" cy="262.4" r="12" fill="#2f3437" stroke="#fff" stroke-width="3"/>
-<text x="98.0" y="315.9" font-size="28" fill="#9aa0a4" text-anchor="end" font-weight="700">i₀</text>
-<text x="98.0" y="272.4" font-size="28" fill="#555c61" text-anchor="end" font-weight="700">i₁</text>
-<text x="310.0" y="516.0" font-size="28" fill="#9aa0a4" text-anchor="middle" font-weight="700">I₀</text>
-<text x="360.0" y="516.0" font-size="28" fill="#b5852a" text-anchor="middle" font-weight="700">I₁</text>
+<text x="98.0" y="315.9" font-size="28" fill="#9aa0a4" text-anchor="end" font-weight="700">i<tspan baseline-shift="sub" font-size="19">0</tspan></text>
+<text x="98.0" y="272.4" font-size="28" fill="#555c61" text-anchor="end" font-weight="700">i<tspan baseline-shift="sub" font-size="19">1</tspan></text>
+<text x="310.0" y="516.0" font-size="28" fill="#9aa0a4" text-anchor="middle" font-weight="700">I<tspan baseline-shift="sub" font-size="19">0</tspan></text>
+<text x="360.0" y="516.0" font-size="28" fill="#b5852a" text-anchor="middle" font-weight="700">I<tspan baseline-shift="sub" font-size="19">1</tspan></text>
 <line x1="740.0" y1="100.0" x2="740.0" y2="480.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt"/>
 <line x1="740.0" y1="480.0" x2="1190.0" y2="480.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt"/>
 <text x="1190.0" y="550.0" font-size="28" fill="#555c61" text-anchor="end" font-weight="400">Income, output, Y</text>
@@ -39,6 +39,6 @@
 <circle cx="1001.2" cy="262.4" r="12" fill="#2f3437" stroke="#fff" stroke-width="3"/>
 <text x="954.5" y="315.9" font-size="28" fill="#9aa0a4" text-anchor="start" font-weight="700">E</text>
 <text x="1001.2" y="242.4" font-size="28" fill="#2f3437" text-anchor="middle" font-weight="700">E′</text>
-<text x="932.5" y="516.0" font-size="28" fill="#9aa0a4" text-anchor="middle" font-weight="700">Y₀</text>
-<text x="1001.2" y="516.0" font-size="28" fill="#555c61" text-anchor="middle" font-weight="700">Y₁</text>
+<text x="932.5" y="516.0" font-size="28" fill="#9aa0a4" text-anchor="middle" font-weight="700">Y<tspan baseline-shift="sub" font-size="19">0</tspan></text>
+<text x="1001.2" y="516.0" font-size="28" fill="#555c61" text-anchor="middle" font-weight="700">Y<tspan baseline-shift="sub" font-size="19">1</tspan></text>
 </svg>

@@ -3,7 +3,7 @@
 <rect width="800" height="650" fill="#fff"/>
 <line x1="120.0" y1="70.0" x2="120.0" y2="530.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt"/>
 <line x1="120.0" y1="530.0" x2="750.0" y2="530.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt"/>
-<text x="750.0" y="600.0" font-size="28" fill="#555c61" text-anchor="end" font-weight="400">Income, output, Y</text>
+<text x="750.0" y="612.0" font-size="28" fill="#555c61" text-anchor="end" font-weight="400">Income, output, Y</text>
 <text x="112.0" y="54.0" font-size="28" fill="#555c61" text-anchor="start" font-weight="400">Price level, P</text>
 <polyline points="538.3,489.1 530.2,485.0 522.4,480.9 514.8,476.8 507.5,472.7 500.4,468.6 493.5,464.5 486.8,460.5 480.4,456.4 474.1,452.3 468.0,448.2 462.0,444.1 456.2,440.0 450.6,435.9 445.2,431.8 439.8,427.7 434.7,423.6 429.6,419.5 424.7,415.5 419.9,411.4 415.2,407.3 410.7,403.2 406.2,399.1 401.9,395.0 397.7,390.9 393.5,386.8 389.5,382.7 385.5,378.6 381.7,374.5 377.9,370.5 374.2,366.4 370.6,362.3 367.1,358.2 363.7,354.1 360.3,350.0 357.0,345.9 353.7,341.8 350.6,337.7 347.5,333.6 344.4,329.5 341.4,325.5 338.5,321.4 335.6,317.3 332.8,313.2 330.1,309.1 327.4,305.0 324.7,300.9 322.1,296.8 319.6,292.7 317.1,288.6 314.6,284.5 312.2,280.5 309.8,276.4 307.5,272.3 305.2,268.2 302.9,264.1 300.7,260.0 298.5,255.9 296.4,251.8 294.3,247.7 292.2,243.6 290.2,239.5 288.2,235.5 286.2,231.4 284.3,227.3 282.4,223.2 280.5,219.1 278.7,215.0 276.8,210.9 275.1,206.8 273.3,202.7 271.6,198.6 269.9,194.5 268.2,190.5 266.5,186.4 264.9,182.3 263.3,178.2 261.7,174.1 260.1,170.0 258.6,165.9 257.1,161.8 255.6,157.7 254.1,153.6 252.7,149.5 251.2,145.5 249.8,141.4 248.4,137.3 247.0,133.2 245.7,129.1 244.3,125.0 243.0,120.9 241.7,116.8 240.4,112.7 239.2,108.6 237.9,104.5" fill="none" stroke="#9aa0a4" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="12 9"/>
 <text x="249.9" y="112.5" font-size="30" fill="#9aa0a4" text-anchor="start" font-weight="700">AD</text>
@@ -13,6 +13,6 @@
 <circle cx="489.0" cy="325.5" r="12" fill="#2f3437" stroke="#fff" stroke-width="3"/>
 <line x1="354.7" y1="325.5" x2="475.8" y2="325.5" stroke="#3a8a3a" stroke-width="5" stroke-linecap="round" marker-end="url(#m3a8a3a)"/>
 <line x1="120.0" y1="325.5" x2="489.0" y2="325.5" stroke="#555c61" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 7"/>
-<text x="108.0" y="335.5" font-size="28" fill="#555c61" text-anchor="end" font-weight="700">P₀</text>
+<text x="108.0" y="335.5" font-size="28" fill="#555c61" text-anchor="end" font-weight="700">P<tspan baseline-shift="sub" font-size="19">0</tspan></text>
 <text x="415.2" y="305.5" font-size="26" fill="#3a8a3a" text-anchor="middle" font-weight="700">γ × ΔĀ</text>
 </svg>

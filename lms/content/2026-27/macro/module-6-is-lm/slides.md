@@ -208,7 +208,7 @@ $$
 ---
 ## Deriving the IS Curve Graphically
 
-<div style="display: flex; gap: 36px; align-items: center;">
+<div style="display: flex; gap: 24px; align-items: center;">
 
 <div style="flex: 1;">
 
@@ -222,7 +222,7 @@ $$
 
 </div>
 
-<img src="images/is-derivation.svg" alt="IS curve derived from the Keynesian cross" style="height: 470px; width: auto; max-width: 46%; flex: none;">
+<img src="images/is-derivation.svg" alt="IS curve derived from the Keynesian cross" style="height: 500px; max-height: 500px; margin: -20px 0 0; width: auto; max-width: 50%; flex: none;">
 
 </div>
 

@@ -3,7 +3,7 @@
 <rect width="800" height="650" fill="#fff"/>
 <line x1="120.0" y1="70.0" x2="120.0" y2="530.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt"/>
 <line x1="120.0" y1="530.0" x2="750.0" y2="530.0" stroke="#555c61" stroke-width="4" stroke-linecap="butt"/>
-<text x="750.0" y="600.0" font-size="28" fill="#555c61" text-anchor="end" font-weight="400">Income, output, Y</text>
+<text x="750.0" y="612.0" font-size="28" fill="#555c61" text-anchor="end" font-weight="400">Income, output, Y</text>
 <text x="112.0" y="54.0" font-size="28" fill="#555c61" text-anchor="start" font-weight="400">Interest rate, i</text>
 <line x1="131.6" y1="460.1" x2="716.8" y2="140.4" stroke="#9aa0a4" stroke-width="6" stroke-linecap="round" stroke-dasharray="12 9"/>
 <text x="726.8" y="152.4" font-size="30" fill="#9aa0a4" text-anchor="start" font-weight="700">LM</text>
@@ -15,9 +15,9 @@
 <circle cx="391.2" cy="318.2" r="11" fill="#9aa0a4" stroke="#fff" stroke-width="3"/>
 <circle cx="391.2" cy="402.9" r="11" fill="#c0504d" stroke="#fff" stroke-width="3"/>
 <line x1="391.2" y1="331.5" x2="391.2" y2="387.1" stroke="#3a8a3a" stroke-width="5" stroke-linecap="round" marker-end="url(#m3a8a3a)"/>
-<text x="108.0" y="328.2" font-size="28" fill="#9aa0a4" text-anchor="end" font-weight="700">i₀</text>
-<text x="108.0" y="412.9" font-size="28" fill="#c0504d" text-anchor="end" font-weight="700">i₁</text>
-<text x="391.2" y="566.0" font-size="28" fill="#555c61" text-anchor="middle" font-weight="700">Y₀</text>
+<text x="108.0" y="328.2" font-size="28" fill="#9aa0a4" text-anchor="end" font-weight="700">i<tspan baseline-shift="sub" font-size="19">0</tspan></text>
+<text x="108.0" y="412.9" font-size="28" fill="#c0504d" text-anchor="end" font-weight="700">i<tspan baseline-shift="sub" font-size="19">1</tspan></text>
+<text x="391.2" y="566.0" font-size="28" fill="#555c61" text-anchor="middle" font-weight="700">Y<tspan baseline-shift="sub" font-size="19">0</tspan></text>
 <text x="413.2" y="446.9" font-size="24" fill="#3a8a3a" text-anchor="start" font-weight="700">More M/P:</text>
 <text x="413.2" y="476.9" font-size="24" fill="#3a8a3a" text-anchor="start" font-weight="400">lower i at the same Y</text>
 </svg>
