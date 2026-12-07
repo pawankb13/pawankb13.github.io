@@ -500,7 +500,7 @@ Both markets clear together
 
 <div style="display: flex; gap: 36px; align-items: center;">
 
-<div style="flex: 1;">
+<div style="flex: 1; min-width: 0; font-size: 0.8em;">
 
 $$
 \begin{aligned}
@@ -518,7 +518,7 @@ $$
 
 </div>
 
-<img src="images/equilibrium-num.svg" alt="Equilibrium at i = 5% and Y = 1,400" style="height: 420px; width: auto; max-width: 52%; flex: none;">
+<img src="images/equilibrium-num.svg" alt="Equilibrium at i = 5% and Y = 1,400" style="height: 360px; width: auto; max-width: 42%; flex: none;">
 
 </div>
 
