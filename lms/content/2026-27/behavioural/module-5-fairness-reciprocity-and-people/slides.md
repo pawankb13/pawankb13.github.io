@@ -657,6 +657,8 @@ So a dictator gives money away only if β is large (above 0.5), which is why the
 
 **The finding:** Monkeys often refused the cucumber or the exchange altogether once they saw the partner get a grape for the same work.
 
+**Experiment:** [Ted Talk](https://www.youtube.com/watch?v=meiU6TxysCg)
+
 Note:
 **What this slide shows.** A famous experiment by Sarah Brosnan and Frans de Waal, "Monkeys reject unequal pay", published in Nature (2003).
 
