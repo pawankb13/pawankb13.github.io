@@ -67,7 +67,7 @@ window.WEDDING = {
       onwards: true,
       venue: "Katyayana, Kamble Residence",
       place: "9, Chaitanyashwar Nagar, Kharbi Road, Nagpur - 440034",
-      mapsQuery: "Chaitanyashwar Nagar, Kharbi Road, Nagpur",
+      mapsQuery: "44FR+XW9 Nagpur, Maharashtra 440034",
       note: "",
       icon: "leaf"
     },
