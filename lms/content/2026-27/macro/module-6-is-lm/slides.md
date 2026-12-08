@@ -502,19 +502,19 @@ Both markets clear together
 
 <div style="display: flex; gap: 36px; align-items: center;">
 
-<div style="flex: 1; min-width: 0; font-size: 0.8em;">
+<div style="flex: 1; min-width: 0; font-size: 0.9em;">
 
 $$
 \begin{aligned}
-\text{IS:}\quad 0.5Y = 800 - 20i \;\Rightarrow\; Y &= 1{,}600 - 40i \\
-\text{LM:}\quad 0.5Y = 500 + 40i \;\Rightarrow\; Y &= 1{,}000 + 80i \\[6pt]
+\text{IS:}\quad Y &= 1{,}600 - 40i \\
+\text{LM:}\quad Y &= 1{,}000 + 80i \\[6pt]
 1{,}600 - 40i &= 1{,}000 + 80i \\
 600 &= 120i \\
 i &= \mathbf{5\%} \\[6pt]
 Y &= 1{,}000 + 80(5) = \mathbf{1{,}400} \\
 I &= 400 - 20(5) = \mathbf{300} \\
 C &= 100 + 0.5(1{,}400) = 800 \\[6pt]
-C + I + G &= 800 + 300 + 300 = 1{,}400 \;\checkmark
+C + I + G &= 1{,}400 \;\checkmark
 \end{aligned}
 $$
 
