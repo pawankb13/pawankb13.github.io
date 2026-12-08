@@ -127,14 +127,65 @@ button, input, textarea { font: inherit; color: inherit; }
   inset: 3px;
   border: .5px solid rgba(168, 131, 74, .35);
 }
-/* leafy vine running just inside the gold rule */
+/* leafy vine running just inside the gold rule; it grows out of each corner
+   and fades toward the middle of every side, where a small medallion sits */
 .vine { position: absolute; display: block; pointer-events: none; }
-.vine--t, .vine--b { left: 52px; right: 52px; height: 14px; background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2240%22 height=%2214%22 viewBox=%220 0 40 14%22%3E%3Cpath d=%22M0,7 Q10,1 20,7 T40,7%22 fill=%22none%22 stroke=%22%23A8834A%22 stroke-width=%22.9%22/%3E%3Cpath transform=%22translate%288.6 4.1%29 rotate%28-32%29 scale%281.35%29%22 d=%22M0,0 C1.8,-2.6 4.6,-3.4 7.4,-2.6 C5.4,-.4 2.6,.6 0,0Z%22 fill=%22%23A8834A%22/%3E%3Cpath transform=%22translate%2810.8 4%29 rotate%28155%29 scale%281.05%29%22 d=%22M0,0 C1.8,-2.6 4.6,-3.4 7.4,-2.6 C5.4,-.4 2.6,.6 0,0Z%22 fill=%22%23C4A266%22/%3E%3Cpath transform=%22translate%2828.6 9.9%29 rotate%2832%29 scale%281.35 -1.35%29%22 d=%22M0,0 C1.8,-2.6 4.6,-3.4 7.4,-2.6 C5.4,-.4 2.6,.6 0,0Z%22 fill=%22%23A8834A%22/%3E%3Cpath transform=%22translate%2830.8 10%29 rotate%28-155%29 scale%281.05 -1.05%29%22 d=%22M0,0 C1.8,-2.6 4.6,-3.4 7.4,-2.6 C5.4,-.4 2.6,.6 0,0Z%22 fill=%22%23C4A266%22/%3E%3Ccircle cx=%2220%22 cy=%227%22 r=%221.1%22 fill=%22%237A2233%22/%3E%3C/svg%3E") 0 0 / 40px 14px repeat-x; }
+.vine--t, .vine--b {
+  left: 50px; right: 50px; height: 14px;
+  background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2256%22 height=%2214%22 viewBox=%220 0 56 14%22%3E%3Cpath d=%22M0,7 C9,3.2 19,3.2 28,7 S47,10.8 56,7%22 fill=%22none%22 stroke=%22%23A8834A%22 stroke-width=%22.7%22/%3E%3Cg transform=%22translate%2811 4.3%29 rotate%28-24%29 scale%281.0 1.0%29%22%3E%3Cpath d=%22M0,0 C2.6,-2.4 6.6,-3 10,-1.8 C6.8,0 3,.7 0,0Z%22 fill=%22%23A8834A%22/%3E%3Cpath d=%22M.8,-.2 L8.6,-1.7%22 stroke=%22%23FFF8EA%22 stroke-width=%22.35%22 stroke-opacity=%22.7%22 fill=%22none%22/%3E%3C/g%3E%3Cg transform=%22translate%2815.5 3.9%29 rotate%28168%29 scale%280.7 0.7%29%22%3E%3Cpath d=%22M0,0 C2.6,-2.4 6.6,-3 10,-1.8 C6.8,0 3,.7 0,0Z%22 fill=%22%23C9AA6E%22/%3E%3Cpath d=%22M.8,-.2 L8.6,-1.7%22 stroke=%22%23FFF8EA%22 stroke-width=%22.35%22 stroke-opacity=%22.7%22 fill=%22none%22/%3E%3C/g%3E%3Cg transform=%22translate%2839 9.7%29 rotate%2824%29 scale%281.0 -1.0%29%22%3E%3Cpath d=%22M0,0 C2.6,-2.4 6.6,-3 10,-1.8 C6.8,0 3,.7 0,0Z%22 fill=%22%23A8834A%22/%3E%3Cpath d=%22M.8,-.2 L8.6,-1.7%22 stroke=%22%23FFF8EA%22 stroke-width=%22.35%22 stroke-opacity=%22.7%22 fill=%22none%22/%3E%3C/g%3E%3Cg transform=%22translate%2843.5 10.1%29 rotate%28-168%29 scale%280.7 -0.7%29%22%3E%3Cpath d=%22M0,0 C2.6,-2.4 6.6,-3 10,-1.8 C6.8,0 3,.7 0,0Z%22 fill=%22%23C9AA6E%22/%3E%3Cpath d=%22M.8,-.2 L8.6,-1.7%22 stroke=%22%23FFF8EA%22 stroke-width=%22.35%22 stroke-opacity=%22.7%22 fill=%22none%22/%3E%3C/g%3E%3Ccircle cx=%2228%22 cy=%227%22 r=%22.8%22 fill=%22%237A2233%22/%3E%3C/svg%3E") 0 0 / 56px 14px repeat-x;
+  -webkit-mask-image: linear-gradient(90deg, #000 0, #000 22%, transparent 44%, transparent 56%, #000 78%, #000 100%);
+  mask-image: linear-gradient(90deg, #000 0, #000 22%, transparent 44%, transparent 56%, #000 78%, #000 100%);
+}
 .vine--t { top: 2px; }
 .vine--b { bottom: 2px; transform: scaleY(-1); }
-.vine--l, .vine--r { top: 52px; bottom: 52px; width: 14px; background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2214%22 height=%2240%22 viewBox=%220 0 14 40%22%3E%3Cg transform=%22translate%2814 0%29 rotate%2890%29%22%3E%3Cpath d=%22M0,7 Q10,1 20,7 T40,7%22 fill=%22none%22 stroke=%22%23A8834A%22 stroke-width=%22.9%22/%3E%3Cpath transform=%22translate%288.6 4.1%29 rotate%28-32%29 scale%281.35%29%22 d=%22M0,0 C1.8,-2.6 4.6,-3.4 7.4,-2.6 C5.4,-.4 2.6,.6 0,0Z%22 fill=%22%23A8834A%22/%3E%3Cpath transform=%22translate%2810.8 4%29 rotate%28155%29 scale%281.05%29%22 d=%22M0,0 C1.8,-2.6 4.6,-3.4 7.4,-2.6 C5.4,-.4 2.6,.6 0,0Z%22 fill=%22%23C4A266%22/%3E%3Cpath transform=%22translate%2828.6 9.9%29 rotate%2832%29 scale%281.35 -1.35%29%22 d=%22M0,0 C1.8,-2.6 4.6,-3.4 7.4,-2.6 C5.4,-.4 2.6,.6 0,0Z%22 fill=%22%23A8834A%22/%3E%3Cpath transform=%22translate%2830.8 10%29 rotate%28-155%29 scale%281.05 -1.05%29%22 d=%22M0,0 C1.8,-2.6 4.6,-3.4 7.4,-2.6 C5.4,-.4 2.6,.6 0,0Z%22 fill=%22%23C4A266%22/%3E%3Ccircle cx=%2220%22 cy=%227%22 r=%221.1%22 fill=%22%237A2233%22/%3E%3C/g%3E%3C/svg%3E") 0 0 / 14px 40px repeat-y; }
+.vine--l, .vine--r {
+  top: 50px; bottom: 50px; width: 14px;
+  background: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2214%22 height=%2256%22 viewBox=%220 0 14 56%22%3E%3Cg transform=%22translate%2814 0%29 rotate%2890%29%22%3E%3Cpath d=%22M0,7 C9,3.2 19,3.2 28,7 S47,10.8 56,7%22 fill=%22none%22 stroke=%22%23A8834A%22 stroke-width=%22.7%22/%3E%3Cg transform=%22translate%2811 4.3%29 rotate%28-24%29 scale%281.0 1.0%29%22%3E%3Cpath d=%22M0,0 C2.6,-2.4 6.6,-3 10,-1.8 C6.8,0 3,.7 0,0Z%22 fill=%22%23A8834A%22/%3E%3Cpath d=%22M.8,-.2 L8.6,-1.7%22 stroke=%22%23FFF8EA%22 stroke-width=%22.35%22 stroke-opacity=%22.7%22 fill=%22none%22/%3E%3C/g%3E%3Cg transform=%22translate%2815.5 3.9%29 rotate%28168%29 scale%280.7 0.7%29%22%3E%3Cpath d=%22M0,0 C2.6,-2.4 6.6,-3 10,-1.8 C6.8,0 3,.7 0,0Z%22 fill=%22%23C9AA6E%22/%3E%3Cpath d=%22M.8,-.2 L8.6,-1.7%22 stroke=%22%23FFF8EA%22 stroke-width=%22.35%22 stroke-opacity=%22.7%22 fill=%22none%22/%3E%3C/g%3E%3Cg transform=%22translate%2839 9.7%29 rotate%2824%29 scale%281.0 -1.0%29%22%3E%3Cpath d=%22M0,0 C2.6,-2.4 6.6,-3 10,-1.8 C6.8,0 3,.7 0,0Z%22 fill=%22%23A8834A%22/%3E%3Cpath d=%22M.8,-.2 L8.6,-1.7%22 stroke=%22%23FFF8EA%22 stroke-width=%22.35%22 stroke-opacity=%22.7%22 fill=%22none%22/%3E%3C/g%3E%3Cg transform=%22translate%2843.5 10.1%29 rotate%28-168%29 scale%280.7 -0.7%29%22%3E%3Cpath d=%22M0,0 C2.6,-2.4 6.6,-3 10,-1.8 C6.8,0 3,.7 0,0Z%22 fill=%22%23C9AA6E%22/%3E%3Cpath d=%22M.8,-.2 L8.6,-1.7%22 stroke=%22%23FFF8EA%22 stroke-width=%22.35%22 stroke-opacity=%22.7%22 fill=%22none%22/%3E%3C/g%3E%3Ccircle cx=%2228%22 cy=%227%22 r=%22.8%22 fill=%22%237A2233%22/%3E%3C/g%3E%3C/svg%3E") 0 0 / 14px 56px repeat-y;
+  -webkit-mask-image: linear-gradient(180deg, #000 0, #000 26%, transparent 42%, transparent 58%, #000 74%, #000 100%);
+  mask-image: linear-gradient(180deg, #000 0, #000 26%, transparent 42%, transparent 58%, #000 74%, #000 100%);
+}
 .vine--l { left: 2px; }
 .vine--r { right: 2px; transform: scaleX(-1); }
+.side-orn { position: absolute; top: 50%; width: 20px; height: 84px; margin-top: -42px; overflow: visible; }
+.side-orn--l { left: -1px; }
+.side-orn--r { right: -1px; transform: scaleX(-1); }
+/* ---- border animation: the vine grows out of the corners when a page opens,
+   then a soft glint of light travels round the gold rule now and then ---- */
+@property --shine-a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.page.is-shown .corner use { transform-box: view-box; transform-origin: 0 0; animation: cornerIn .8s var(--ease) .1s both; }
+.page.is-shown .vine--t, .page.is-shown .vine--b { animation: vineGrowH 1.7s cubic-bezier(.45, 0, .25, 1) .45s both; }
+.page.is-shown .vine--l, .page.is-shown .vine--r { animation: vineGrowV 1.7s cubic-bezier(.45, 0, .25, 1) .45s both; }
+.page.is-shown .side-orn use { transform-box: view-box; transform-origin: 50% 50%; animation: ornIn .9s var(--ease) 1.9s both; }
+.page.instant .corner use, .page.instant .vine, .page.instant .side-orn use { animation: none; }
+@keyframes cornerIn { from { opacity: 0; transform: scale(.55) rotate(-8deg); } to { opacity: 1; transform: none; } }
+@keyframes ornIn { from { opacity: 0; transform: scale(.4, 0); } 60% { opacity: 1; } to { opacity: 1; transform: none; } }
+@keyframes vineGrowH {
+  from { clip-path: polygon(0 0, 0% 0, 0% 100%, 100% 100%, 100% 0, 100% 0, 100% 100%, 0 100%); }
+  to   { clip-path: polygon(0 0, 50% 0, 50% 100%, 50% 100%, 50% 0, 100% 0, 100% 100%, 0 100%); }
+}
+@keyframes vineGrowV {
+  from { clip-path: polygon(0 0, 100% 0, 100% 0%, 0 0%, 0 100%, 100% 100%, 100% 100%, 0 100%); }
+  to   { clip-path: polygon(0 0, 100% 0, 100% 50%, 0 50%, 0 50%, 100% 50%, 100% 100%, 0 100%); }
+}
+.shine {
+  position: absolute;
+  inset: -1px;
+  padding: 1.5px;
+  pointer-events: none;
+  opacity: 0;
+  background: conic-gradient(from var(--shine-a), transparent 0deg, transparent 300deg, rgba(232, 199, 122, .9) 330deg, #FFF7DE 345deg, rgba(232, 199, 122, .9) 352deg, transparent 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+.page.is-shown .shine { animation: shine 9s linear 2.6s infinite; }
+@keyframes shine {
+  0%   { --shine-a: 0deg; opacity: 0; }
+  6%   { opacity: 1; }
+  58%  { opacity: 1; }
+  64%  { --shine-a: 360deg; opacity: 0; }
+  100% { --shine-a: 360deg; opacity: 0; }
+}
 .frame::after {
   content: "";
   position: absolute;
@@ -1039,6 +1090,7 @@ button, input, textarea { font: inherit; color: inherit; }
 
 /* ---------- 15. Reduced motion ------------------------------------------ */
 @media (prefers-reduced-motion: reduce) {
+  .shine { display: none; }
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; animation-delay: 0ms !important; transition-duration: .01ms !important; }
   .rv, .page--welcome [data-w], .names__amp, .event, .page--rsvp .tree { opacity: 1 !important; }
   .names__one, .names__two { clip-path: none !important; }
