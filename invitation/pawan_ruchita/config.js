@@ -88,7 +88,7 @@ window.WEDDING = {
       time: "19:00",
       onwards: true,
       venue: "Shree Samarth Lawn",
-      place: "Ring Road, Kharbi Gaon Road,Kharbi, Nagpur 440024",
+      place: "Ring Road, Kharbi Gaon Road, Kharbi, Nagpur 440034",
       mapsQuery: "Shree Samarth Lawn, Kharbi Rd, Saibaba Nagar, Dighori, Nagpur, Maharashtra 440034",
       note: "",
       icon: "lamp"
