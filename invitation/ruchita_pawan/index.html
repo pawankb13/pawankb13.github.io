@@ -9,10 +9,10 @@
        Edit these by hand. After you host the site, replace og:image and
        og:url with full links, e.g. https://your-site/wedding/assets/preview.jpg
        ===================================================================== -->
-  <title>Pawan &amp; Ruchita | Wedding Invitation</title>
+  <title>Ruchita &amp; Pawan | Wedding Invitation</title>
   <meta name="description" content="Tuesday, 22 December 2026 at 5:00 PM onwards, Rama Celebrations, Nagpur. Tap to open your invitation.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Pawan &amp; Ruchita | Wedding Invitation">
+  <meta property="og:title" content="Ruchita &amp; Pawan | Wedding Invitation">
   <meta property="og:description" content="Tuesday, 22 December 2026 at 5:00 PM onwards, Rama Celebrations, Nagpur. Tap to open your invitation.">
   <meta property="og:image" content="assets/preview.jpg">
   <meta property="og:image:width" content="1200">
@@ -84,9 +84,9 @@
         <p class="welcome__sub" data-w style="--t:900ms" data-bind="welcome.subheading"></p>
 
         <p class="names" id="names">
-          <span class="names__one" data-bind="bride.name"></span>
+          <span class="names__one" data-bind="groom.name"></span>
           <span class="names__amp" aria-hidden="true">&amp;</span>
-          <span class="names__two" data-bind="groom.name"></span>
+          <span class="names__two" data-bind="bride.name"></span>
         </p>
 
         <p class="welcome__date" data-w style="--t:2550ms">
@@ -113,6 +113,12 @@
         <h2 class="script-title" tabindex="-1">Wedding Invitation</h2>
         <p class="invite__msg rv" data-bind="invitation.message"></p>
 
+        <div class="person rv">
+          <p class="person__name" data-bind="groom.name"></p>
+          <p class="person__line" data-bind="groom.parentsLine"></p>
+          <p class="person__line person__line--soft" data-bind="groom.addressLine"></p>
+        </div>
+
         <div class="with rv">
           <svg class="sprig sprig--l" viewBox="0 0 60 74" aria-hidden="true"><use href="#sprig"/></svg>
           <span>with</span>
@@ -123,18 +129,6 @@
           <p class="person__name" data-bind="bride.name"></p>
           <p class="person__line" data-bind="bride.parentsLine"></p>
           <p class="person__line person__line--soft" data-bind="bride.addressLine"></p>
-        </div>
-
-        <div class="with rv">
-          <svg class="sprig sprig--l" viewBox="0 0 60 74" aria-hidden="true"><use href="#sprig"/></svg>
-          <span>with</span>
-          <svg class="sprig sprig--r" viewBox="0 0 60 74" aria-hidden="true"><use href="#sprig"/></svg>
-        </div>
-
-        <div class="person rv">
-          <p class="person__name" data-bind="groom.name"></p>
-          <p class="person__line" data-bind="groom.parentsLine"></p>
-          <p class="person__line person__line--soft" data-bind="groom.addressLine"></p>
         </div>
 
         <div class="date-strip rv">
@@ -226,15 +220,15 @@
         <div class="family-pair rv">
           <div class="family">
             <svg class="family__icon" viewBox="0 0 44 70" aria-hidden="true"><use href="#i-leaf"/></svg>
-            <p class="family__role">The bride's family</p>
-            <p class="family__names" data-bind="bride.parents"></p>
-            <p class="family__addr" data-bind="bride.address"></p>
-          </div>
-          <div class="family">
-            <svg class="family__icon" viewBox="0 0 44 70" aria-hidden="true"><use href="#i-leaf"/></svg>
             <p class="family__role">The groom's family</p>
             <p class="family__names" data-bind="groom.parents"></p>
             <p class="family__addr" data-bind="groom.address"></p>
+          </div>
+          <div class="family">
+            <svg class="family__icon" viewBox="0 0 44 70" aria-hidden="true"><use href="#i-leaf"/></svg>
+            <p class="family__role">The bride's family</p>
+            <p class="family__names" data-bind="bride.parents"></p>
+            <p class="family__addr" data-bind="bride.address"></p>
           </div>
         </div>
 
