@@ -139,7 +139,7 @@ Where investment equals saving
 
 <div style="flex: 1;">
 
-- Investment: $\boldsymbol{I = \bar{I} - bi}$
+- Planned Investment: $\boldsymbol{I = \bar{I} - bi}$
 - $\bar{I}$ is autonomous investment. $b$ shows how strongly investment reacts to $i$.
 - The interest rate is the **cost of borrowing** for a firm. A higher $i$ makes fewer projects profitable.
 - Example: $I = 450 - 20i$.
