@@ -87,9 +87,9 @@ window.WEDDING = {
       date: "2026-12-24",
       time: "19:00",
       onwards: true,
-      venue: "Shivshankar Lawn",
-      place: "Ring Road, Kharbi Chowk, New Diamond Nagar, Kharbi, Nagpur 440024",
-      mapsQuery: "Shivshankar Lawn, Kharbi Chowk, Ring Road, Nagpur - 440024",
+      venue: "Shree Samarth Lawn",
+      place: "Ring Road, Kharbi Chowk Nagar, Kharbi, Nagpur 440024",
+      mapsQuery: "Shree Samarth Lawn, Kharbi Chowk, Ring Road, Nagpur - 440024",
       note: "",
       icon: "lamp"
     }
