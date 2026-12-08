@@ -284,7 +284,9 @@ $$
 <div style="flex: 1;">
 
 - A rise in $\bar{A}$ shifts IS **right** by $\boldsymbol{\alpha_G \times \Delta\bar{A}}$ at every $i$.
-- Example: IS is $Y = 2(1{,}500 - 40i) = 3{,}000 - 80i$. $G$ rises by 100. IS moves right by $2 \times 100 = 200$.
+- Example: IS is $Y = 2(1{,}500 - 40i) = 3{,}000 - 80i$.
+- Now, if $G$ rises by 100 --> ${\Delta\bar{A}}$ rises by 100
+- IS moves right by $2 \times 100 = 200$.
 - New IS: $Y = 2(1{,}600 - 40i) = 3{,}200 - 80i$.
 - **Right shift:** higher $G$, tax cuts, higher transfers, stronger confidence.
 - **Left shift:** the reverse.
