@@ -65,8 +65,8 @@ window.WEDDING = {
       date: "2026-12-21",
       time: "19:00",
       onwards: true,
-      venue: "Katyayana, Kamble Residence",
-      place: "9, Chaitanyashwar Nagar, Kharbi Road, Nagpur",
+      venue: "Kamble Residence",
+      place: "9, Chaitanyashwar Nagar, Kharbi Road, Nagpur - 440034",
       mapsQuery: "Chaitanyashwar Nagar, Kharbi Road, Nagpur",
       note: "",
       icon: "leaf"
@@ -75,10 +75,10 @@ window.WEDDING = {
       name: "Wedding Ceremony",
       date: "2026-12-22",
       time: "17:00",
-      onwards: true,
+      onwards: false,
       venue: "Rama Celebrations",
-      place: "Near Outer Ring Road, Hudkeshwar-Khurd, Nagpur",
-      mapsQuery: "Rama Celebrations, Hudkeshwar, Outer Ring Road, Nagpur",
+      place: "Near Outer Ring Road, Hudkeshwar-Khurd, Nagpur 440034",
+      mapsQuery: "Rama Celebrations, Hudkeshwar, Outer Ring Road, Nagpur - 440034",
       note: "",
       icon: "lotus"
     },
@@ -89,7 +89,7 @@ window.WEDDING = {
       onwards: true,
       venue: "Shivshankar Lawn",
       place: "Ring Road, Kharbi Chowk, New Diamond Nagar, Kharbi, Nagpur 440024",
-      mapsQuery: "Shivshankar Lawn, Kharbi Chowk, Ring Road, Nagpur 440024",
+      mapsQuery: "Shivshankar Lawn, Kharbi Chowk, Ring Road, Nagpur - 440024",
       note: "",
       icon: "lamp"
     }
@@ -156,6 +156,6 @@ window.WEDDING = {
      src: path to your own MP3, for example "assets/music.mp3".
      Leave empty to play a soft, generated singing-bowl ambience instead.   */
   music: {
-    src: ""
+    src: "assets/music.mp3"
   }
 };

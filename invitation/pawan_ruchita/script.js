@@ -57,10 +57,12 @@
       fullDate: fullDate(C.wedding.date)
     },
     groom: Object.assign({}, C.groom, {
-      parentsLine: C.groom.relation + " " + C.groom.parents
+      parentsLine: C.groom.relation + " " + C.groom.parents,
+      addressLine: C.groom.address ? "R/o. " + C.groom.address : ""
     }),
     bride: Object.assign({}, C.bride, {
-      parentsLine: C.bride.relation + " " + C.bride.parents
+      parentsLine: C.bride.relation + " " + C.bride.parents,
+      addressLine: C.bride.address ? "R/o. " + C.bride.address : ""
     })
   };
   ["motto", "welcome", "invitation", "venue", "families", "closing", "rsvp"].forEach(function (k) { data[k] = C[k]; });
