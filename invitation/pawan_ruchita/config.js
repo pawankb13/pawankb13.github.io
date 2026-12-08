@@ -67,7 +67,7 @@ window.WEDDING = {
       onwards: true,
       venue: "Katyayana, Kamble Residence",
       place: "9, Chaitanyashwar Nagar, Kharbi Road, Nagpur - 440034",
-      mapsQuery: "https://maps.app.goo.gl/B3m9ffqnc81t53LN6",
+      mapsQuery: "Rameshwar Society, 2686/62, Lata, Mangeshkar Nagar, Kharbi, Nagpur, Maharashtra 440034",
       note: "",
       icon: "leaf"
     },
@@ -88,8 +88,8 @@ window.WEDDING = {
       time: "19:00",
       onwards: true,
       venue: "Shree Samarth Lawn",
-      place: "Ring Road, Kharbi Chowk Nagar, Kharbi, Nagpur 440024",
-      mapsQuery: "https://maps.app.goo.gl/DjriYLvNn8JzPxRY8",
+      place: "Ring Road, Kharbi Gaon Road,Kharbi, Nagpur 440024",
+      mapsQuery: "Shree Samarth Lawn, Kharbi Rd, Saibaba Nagar, Dighori, Nagpur, Maharashtra 440034",
       note: "",
       icon: "lamp"
     }
