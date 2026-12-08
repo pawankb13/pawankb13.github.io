@@ -565,6 +565,106 @@ $$
 </div>
 
 ---
+## Reaching $E$ from Every Direction
+
+### Step 1: $i$ jumps to LM. Step 2: $Y$ moves along LM to $E$.
+
+<div style="display: flex; gap: 36px; align-items: center;">
+
+<div style="flex: 1; font-size: 0.9em;">
+
+- **Start 1** (above IS and LM): excess supply of money, so $i$ **falls** to LM. There AD $> Y$, so $Y$ **rises**.
+- **Start 2** (right of IS, below LM): excess demand for money, so $i$ **rises** to LM. There AD $< Y$, so $Y$ **falls**.
+- **Start 3** (below IS and LM): $i$ **rises** to LM. The higher $i$ cuts investment, so AD $< Y$ and $Y$ **falls**.
+- **Start 4** (left of IS, above LM): $i$ **falls** to LM. There AD $> Y$, so $Y$ **rises**.
+- Every path ends at $E$.
+
+</div>
+
+<img src="images/adjustment-all.svg" alt="Adjustment to E from four starting points: i jumps to LM, then Y moves along LM" style="height: 440px; width: auto; max-width: 52%; flex: none;">
+
+</div>
+
+---
+## Start 1: Above IS and LM
+
+### ESG and ESM: $i$ falls first, then $Y$ rises
+
+<div style="display: flex; gap: 36px; align-items: center;">
+
+<div style="flex: 1; font-size: 0.9em;">
+
+- **Step 1 (fast).** People hold more money than they want (excess supply of money). They buy bonds, bond prices rise, and **$i$ falls** to LM.
+- **Step 2 (slow).** On LM, the point is below IS. The low $i$ pushes AD above $Y$. Stocks fall, so firms **raise output**.
+- As $Y$ rises, money demand rises and $i$ creeps up **along LM**.
+- The gap between AD and $Y$ shrinks until the economy reaches $E$.
+
+</div>
+
+<img src="images/adjustment-start1.svg" alt="Adjustment to E from start 1, above IS and LM" style="height: 440px; width: auto; max-width: 52%; flex: none;">
+
+</div>
+
+---
+## Start 2: Right of IS, Below LM
+
+### ESG and EDM: $i$ rises first, then $Y$ falls
+
+<div style="display: flex; gap: 36px; align-items: center;">
+
+<div style="flex: 1; font-size: 0.9em;">
+
+- **Step 1 (fast).** People want more money than exists (excess demand for money). They sell bonds, bond prices fall, and **$i$ rises** to LM.
+- **Step 2 (slow).** On LM, the point is above IS. The high $i$ holds AD below $Y$. Unsold stocks pile up, so firms **cut output**.
+- As $Y$ falls, money demand falls and $i$ drifts down **along LM**.
+- The economy stops at $E$, where AD $= Y$.
+
+</div>
+
+<img src="images/adjustment-start2.svg" alt="Adjustment to E from start 2, right of IS and below LM" style="height: 440px; width: auto; max-width: 52%; flex: none;">
+
+</div>
+
+---
+## Start 3: Below IS and LM
+
+### EDG and EDM: $i$ rises first, then $Y$ falls
+
+<div style="display: flex; gap: 36px; align-items: center;">
+
+<div style="flex: 1; font-size: 0.9em;">
+
+- **Step 1 (fast).** People want more money than exists. They sell bonds and **$i$ rises** to LM. $Y$ does not change yet.
+- **The twist.** The start had excess demand for goods. But the higher $i$ cuts investment, so AD drops **below $Y$**.
+- **Step 2 (slow).** Stocks pile up, firms **cut output**, and the economy moves **down along LM** to $E$.
+
+</div>
+
+<img src="images/adjustment-start3.svg" alt="Adjustment to E from start 3, below IS and LM" style="height: 440px; width: auto; max-width: 52%; flex: none;">
+
+</div>
+
+---
+## Start 4: Left of IS, Above LM
+
+### EDG and ESM: $i$ falls first, then $Y$ rises
+
+<div style="display: flex; gap: 36px; align-items: center;">
+
+<div style="flex: 1; font-size: 0.9em;">
+
+- **Step 1 (fast).** People hold more money than they want. They buy bonds, bond prices rise, and **$i$ falls** to LM.
+- **Step 2 (slow).** On LM, the point is below IS. AD is above $Y$, so stocks fall and firms **raise output**.
+- As $Y$ rises, money demand rises and $i$ creeps up **along LM**.
+- The economy reaches $E$ when AD $= Y$.
+
+</div>
+
+<img src="images/adjustment-start4.svg" alt="Adjustment to E from start 4, left of IS and above LM" style="height: 440px; width: auto; max-width: 52%; flex: none;">
+
+</div>
+
+---
 ## Equilibrium: The General Solution
 
 ### Put the LM curve into the IS curve
