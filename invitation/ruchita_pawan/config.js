@@ -18,7 +18,7 @@ window.WEDDING = {
     name: "Ruchita",
     relation: "D/o",                                   // "Daughter of"
     parents: "Mrs. Varsha & Mr. Dilip Somkuwar",
-    address: "Khaparkheda, Nagpur"
+    address: "Khaperkheda, Nagpur"
   },
   groom: {
     name: "Pawan",
