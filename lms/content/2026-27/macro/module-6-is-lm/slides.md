@@ -792,7 +792,7 @@ $$
 
 <div style="display: flex; gap: 36px; align-items: center;">
 
-<div style="flex: 1;">
+<div style="flex: 1; min-width: 0; font-size: 0.85em;">
 
 $$
 \begin{aligned}
@@ -809,7 +809,7 @@ $$
 
 </div>
 
-<img src="images/monetary-num.svg" alt="Worked problem: LM shifts right, i falls to 3% and Y rises to 1,850" style="height: 420px; width: auto; max-width: 50%; flex: none;">
+<img src="images/monetary-num.svg" alt="Worked problem: LM shifts right, i falls to 3% and Y rises to 1,850" style="height: 370px; width: auto; max-width: 46%; flex: none;">
 
 </div>
 
