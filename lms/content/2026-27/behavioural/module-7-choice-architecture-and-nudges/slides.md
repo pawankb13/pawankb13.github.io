@@ -21,17 +21,19 @@ Note:
 
 **Special emphasis.** Topics 1 and 6 are the core of the module. Topics 2 to 5 are the main nudge tools, and each one maps onto a letter of EAST: defaults and friction make choices **Easy**, salience makes them **Attractive**, and social norms make them **Social**.
 
-**The link to the course.** Each tool in this module uses a bias from earlier modules. Defaults use inertia and loss aversion (Module 3). Friction uses present bias (Module 6). Salience uses limited attention (Module 1). Social norms use our concern for fairness and for fitting in (Module 5). Module 8 then shows how to test whether a nudge really worked.
+**The link to the course.** Each tool in this module uses a bias from earlier modules. Defaults use inertia and loss aversion (Module 3). Friction uses present bias (Module 6). Salience uses limited attention (Module 1). Social norms use our concern for fairness and for fitting in (Module 5). Every nudge should then be tested, to see whether it really worked.
 
 ---
 
-<!-- layout: callout -->
-## What this module is about
-### Every choice has a design, and the design matters
+## Why this module matters
+### Small design changes can move behaviour as much as a big price change
 
-> Small changes in how a choice is presented, such as which option is pre-selected, how many steps it takes and what people see first, can change behaviour as much as a large change in price.
-
-Managers design choices every day. This module uses **nudge theory** and the **EAST framework** to design them well, and honestly.
+- Changing the organ donation **default**: consent from about 12% to almost 100%
+- **Automatic** pension enrolment: participation up about 48 points
+- Showing the **tax on the price tag**: demand down about 8%
+- "Most guests **reuse** their towels": reuse up from 35% to 44%
+- Every manager who designs a form, price page or benefit is a **choice architect**
+- At stake: uptake, customer trust and **legal risk** from dark patterns
 
 Note:
 This slide sets out the central claim of the module.
@@ -49,29 +51,6 @@ None of these changed the price or removed an option. They changed only the **de
 
 **Doing it well, and honestly.** The same tools can help people make choices they would want to make, or trick them into choices they would regret. The last topic of the module, on sludge and dark patterns, shows where the line is, and why Indian regulators now enforce it.
 
----
-
-<!-- layout: compare -->
-## Why it matters for managers
-### You are already designing choices. Design them on purpose.
-
-|||
-
-### Where you design choices
-
-- Sign-up and checkout pages
-- Plans, menus and price lists
-- Forms, letters and reminders
-
-|||
-
-### What is at stake
-
-- Uptake of products and benefits
-- Customer trust and loyalty
-- Legal risk from dark patterns
-
-Note:
 This slide explains why choice architecture is a core management skill.
 
 **Where managers design choices.**
@@ -91,34 +70,6 @@ This slide explains why choice architecture is a core management skill.
 
 ---
 
-<!-- layout: table -->
-## Where this module fits
-### Behavioural Economics for Managers
-
-| Modules | Question they answer |
-|---|---|
-| 1 and 2 | How do people decide, and where do they err? |
-| 3 to 6 | How do customers and employees behave? |
-| **7** | **How can we design choices?** |
-| 8 | How do we know the change worked? |
-| 9 and 10 | How do firms decide, and how do we apply it? |
-
-Note:
-This slide shows how Module 7 fits into the course.
-
-**Modules 1 and 2: the person.** How real people decide, with limited attention and predictable biases.
-
-**Modules 3 to 6: the market.** Reference points and loss aversion, mental accounting and pricing, fairness and reciprocity, time and self-control.
-
-**Module 7: the intervention.** This module takes what we know about how people decide and uses it to design better choices. It is the most practical module of the course.
-
-**Module 8: the proof.** Every nudge from Module 7 is a hypothesis. Module 8 shows how to test whether it worked, and why effects often shrink when a nudge is scaled up.
-
-**Modules 9 and 10: the organisation.** Module 9 applies biases to the firm's own strategic decisions. Module 10 is the clinic, where teams present their projects.
-
-**Why Module 7 comes here.** Students now know the main biases. Module 7 shows how to work **with** these biases, instead of assuming that people will read every term, compare every option and act on every good intention.
-
----
 ## What you will be able to do
 ### By the end of this module
 
@@ -139,7 +90,9 @@ These are the four learning outcomes for the module.
 **Judge the ethics and limits of nudges.** Students should be able to tell a nudge from sludge, name the main dark patterns in India's CCPA guidelines, apply simple ethical tests, and explain why published nudge effects are often larger than effects at scale.
 
 **How this links to assessment.** The nudge project asks students to find a real nudge in industry or society and analyse it with the EAST framework. These outcomes are the tools for that project.
+
 ---
+
 <!-- layout: agenda -->
 ## Outline
 
@@ -156,7 +109,7 @@ The seven topics of the module.
 
 **The theory.**
 
-1. **Nudge theory.** What a nudge is, where the idea comes from, why it works (the two systems of thinking), the main types of nudge, and how nudge units spread around the world.
+1. **Nudge theory.** What a nudge is, where the idea comes from, why it works (the two systems of thinking), the main types of nudge, and why nudges are good value.
 
 **The main nudge tools.** Each maps onto a letter of EAST.
 
@@ -174,27 +127,47 @@ The seven topics of the module.
 7. **Sludge, ethics and the limits of nudges.** When choice design is used against people, how Indian law treats it, simple tests for an ethical nudge, and the debate about how large nudge effects really are.
 
 **The thread.** Topics 1 and 6 carry the module. Topic 1 explains why nudges work. Topic 6 shows how to design one.
+
 ---
 
-<!-- layout: compare -->
+## The module on one page
+### Keep this map in mind: every topic fits somewhere on it
+
+<img src="images/how-it-links.svg" alt="Biases explain why choice architecture matters; a nudge is a deliberate change to it; EAST groups the nudge tools; business cases supply the evidence; testing closes the loop" style="display: block; width: 100%; height: auto; margin: 0 auto;">
+
+Note:
+This map shows how the ideas of the module connect. Return to it at the start of each topic.
+
+**1. Why: people use biases.** Modules 1 to 6 showed that people decide with inertia, present bias, limited attention, loss aversion and concern for what others do.
+
+**2. Where: choice architecture.** Because people decide this way, the way a choice is presented matters. Every choice has a design, and none is neutral.
+
+**3. What: the nudge.** A nudge is a deliberate change to choice architecture that keeps every option open and leaves prices unchanged (topic 1).
+
+**4. How: EAST.** The method for designing a nudge (topic 6).
+
+**The middle row: the tools.** Each tool is a topic of its own and belongs to an EAST letter:
+
+- **Defaults** (topic 2) and **friction** (topic 3) make a choice **Easy**;
+- **Salience** (topic 4) makes it **Attractive**;
+- **Social norms** (topic 5) make it **Social**;
+- **Timing** makes it **Timely** (inside topic 6).
+
+**Evidence and limits.** Each topic has evidence and a business case. Every design is a hypothesis, so test it before rolling it out. Topic 7 adds the limit: use these tools for people, never against them.
+
+---
+
+<!-- layout: table -->
 ## Before we start: two neighbours, two outcomes
-### Germany and Austria share a language and much of their culture. Look at their organ donor consent rates.
+### Germany and Austria share a language and much of their culture
 
-|||
+| | Germany | Austria |
+|---|---|---|
+| Organ donor consent | About 12% | About 99.98% |
+| System | Opt in | Opt out |
+| Doing nothing means | "No" | "Yes" |
 
-### Germany
-
-- About 12% consent
-- People must opt in
-- Doing nothing means "no"
-
-|||
-
-### Austria
-
-- About 99.98% consent
-- People must opt out
-- Doing nothing means "yes"
+> Similar people, similar values. Only the **default** differs. Why are the results so different?
 
 Note:
 This is the opening problem of the module. Students should explain why two similar countries have such different results.
@@ -212,29 +185,23 @@ Most people in both countries do nothing. So the default decides the outcome.
 
 **The experiment.** To check that the default itself causes the difference, they ran an online experiment. Participants were asked to imagine moving to a new state. When the default was to be a donor, 82% stayed donors. When the default was not to be a donor, only 42% chose to donate. When people had to make an active choice with no default, 79% chose to donate. The people were the same; only the default changed.
 
-**A caution.** Consent rates are not the same as actual donations. Actual donation also depends on hospitals, families and the health system. Later research shows that opt-out policies raise registrations a lot, but their effect on transplants is smaller. This is a theme we will return to in Module 8: a large effect on one measure does not always become a large effect on the final outcome.
+**A caution.** Consent rates are not the same as actual donations. Actual donation also depends on hospitals, families and the health system. Later research shows that opt-out policies raise registrations a lot, but their effect on transplants is smaller. A large effect on one measure does not always become a large effect on the final outcome.
 
 **The lesson for managers.** If the default can change a decision as serious as organ donation, it can certainly change whether a customer adds insurance, renews a subscription or joins a savings plan.
 
 ---
 
 <!-- layout: section -->
-# Seven concepts
+# Nudge theory
 
-Each one: definition, theory, evidence, a business case and a question
+What is a nudge, and why does it work?
 
 Note:
-The section divider for the seven concepts, the main body of the module.
+**Nudge theory.**
 
-**The structure of each concept.**
+**The question it answers.** What is a nudge, and why does it work?
 
-1. **Definition.** What the concept means, in plain words.
-2. **Theory.** Why it works, linked to the biases from earlier modules.
-3. **Evidence.** Real experiments from government, firms or research, with their key numbers.
-4. **A business case.** Where the concept made a real difference.
-5. **A question.** A discussion question that applies the concept to a decision. Detailed answers are in the notes.
-
-**A note on evidence.** Some famous nudge results come from small or early studies. Where a result has been questioned or has shrunk at scale, the notes say so. Module 8 explains why this happens.
+**What this topic covers.** Definition, origins, the two systems of thinking, nudge vs mandate vs incentive, libertarian paternalism, ten types of nudge, cost-effectiveness, the Google case and a question.
 
 ---
 
@@ -244,7 +211,7 @@ The section divider for the seven concepts, the main body of the module.
 
 > **Choice architecture** is the way a choice is presented. A **nudge** is any part of that design that changes behaviour in a predictable way, without banning any option or making a large change to costs.
 
-A nudge must be easy and cheap to avoid. Putting fruit at eye level is a nudge. Banning junk food is not.
+**Three tests of a nudge:** a predictable effect · every option kept · no big change in prices. Fruit at eye level is a nudge. A ban on junk food is a mandate. A tax on it is an incentive.
 
 Note:
 This slide defines the two central terms of the module.
@@ -269,6 +236,7 @@ This slide defines the two central terms of the module.
 - calorie counts on a menu.
 
 ---
+
 <!-- layout: table -->
 ## Where nudge theory comes from
 
@@ -297,26 +265,20 @@ This slide traces the history of nudge theory, from a critique of the rational m
 **2019: India.** The Economic Survey 2018-19, tabled in Parliament in July 2019, included a chapter titled "Policy for Homo Sapiens, Not Homo Economicus: Leveraging the Behavioural Economics of 'Nudge'". It argued that the Swachh Bharat Mission and Beti Bachao Beti Padhao had used behavioural insights, and it recommended setting up a Behavioural Economics Unit in NITI Aayog.
 
 **The lesson.** Nudge theory is not a marketing fashion. It grew out of decades of research and is now part of how governments and firms design policies and products.
+
 ---
-<!-- layout: compare -->
+
+<!-- layout: table -->
 ## Why nudges work: two systems of thinking
-### Most choices are made fast, with little thought
+### Kahneman (2011): most everyday choices are made fast, with little thought
 
-|||
+| | System 1: fast | System 2: slow |
+|---|---|---|
+| How it works | Automatic, effortless | Deliberate, effortful |
+| What it uses | Defaults, cues, habits | Rules, comparisons, arithmetic |
+| When it runs | Most everyday choices | When time and attention allow |
 
-### System 1: fast
-
-- Automatic and effortless
-- Follows defaults, cues and habits
-- Makes most everyday choices
-
-|||
-
-### System 2: slow
-
-- Deliberate and effortful
-- Limited time and attention
-- Often not switched on
+> A nudge shapes what **System 1** sees: the default, the effort, what stands out and what others do.
 
 Note:
 This slide explains the psychology that makes nudges work. It builds on Module 1.
@@ -338,17 +300,18 @@ A nudge works by **shaping what System 1 sees and does**:
 **A key point.** A nudge does not need people to think harder. It changes the environment so that the easy, automatic choice is also a good one. This is why nudges can work even for busy, tired or distracted people, and why they are cheap.
 
 **A note of balance.** Some nudges work through System 2, by giving clear information at the right time, such as calorie labels or a summary of a loan's total cost. Sunstein calls these **educative nudges**. Others, such as defaults, work without the person thinking at all.
+
 ---
 
 <!-- layout: table -->
 ## Three ways to change behaviour
 ### A manager can mandate, pay or nudge
 
-| Tool | Example | Choice kept? | Cost |
+| Tool | Example | Choice kept? | Use it when |
 |---|---|---|---|
-| Mandate | Ban plastic bags | No | Enforcement |
-| Incentive | Charge for each bag | Yes | Price change |
-| Nudge | Ask "Do you need a bag?" | Yes | Very low |
+| Mandate | Ban plastic bags | No | The harm is serious or falls on others |
+| Incentive | Charge for each bag | Yes, at a cost | The price misses the true cost |
+| Nudge | Ask "Do you need a bag?" | Yes, free | People want to act but do not follow through |
 
 Note:
 This slide compares the three main tools available to a manager or a policymaker.
@@ -369,25 +332,16 @@ This slide compares the three main tools available to a manager or a policymaker
 
 ---
 
-<!-- layout: compare -->
+<!-- layout: table -->
 ## Libertarian paternalism
-### Steer people toward better choices, but keep every choice open
+### The philosophy behind nudges: steer people, but keep every choice open
 
-|||
-
-### Libertarian
-
-- Every option stays available
-- Leaving is easy and cheap
-- People can ignore the nudge
-
-|||
-
-### Paternalism
-
-- Steers toward what people want for themselves
-- Uses what we know about biases
-- Helps the fast, automatic mind
+| Part | What it means |
+|---|---|
+| Libertarian | Every option stays available; leaving is easy and cheap |
+| Paternalism | Steer people toward what they want **for themselves** |
+| The test | What would they choose with full attention and self-control? |
+| The critics | Who decides what is "better"? Can firms misuse the tools? |
 
 Note:
 This slide explains the philosophy behind nudges, which Thaler and Sunstein call **libertarian paternalism**.
@@ -409,29 +363,18 @@ This slide explains the philosophy behind nudges, which Thaler and Sunstein call
 Thaler and Sunstein's reply is that some design is unavoidable, so it is better to choose it carefully and openly. We return to these questions in topic 7.
 
 ---
-<!-- layout: compare -->
+
+<!-- layout: table -->
 ## Ten important nudges
 ### Sunstein (2014), "Nudging: A Very Short Guide"
 
-|||
-
-### Shaping the choice
-
-- Default rules
-- Simplification
-- Social norms
-- Ease and convenience
-- Disclosure
-
-|||
-
-### Prompting action
-
-- Warnings
-- Precommitment
-- Reminders
-- Implementation plans
-- Feedback on past choices
+| Shaping the choice | Example | Prompting action | Example |
+|---|---|---|---|
+| Default rules | Auto-enrolment | Warnings | Pictures on tobacco packs |
+| Simplification | Shorter forms | Precommitment | Locked savings plan |
+| Social norms | "9 in 10 pay on time" | Reminders | SMS before a bill |
+| Ease and convenience | Fruit at eye level | Implementation plans | "When will you do it?" |
+| Disclosure | Full cost of a card | Feedback | This bill vs last year |
 
 Note:
 This slide gives students a practical list of nudge types. It comes from Cass Sunstein, "Nudging: A Very Short Guide", Journal of Consumer Policy (2014), where he lists ten of the most important nudges.
@@ -455,50 +398,7 @@ This slide gives students a practical list of nudge types. It comes from Cass Su
 **How to use the list.** When designing an intervention, go through the list and ask which types fit the problem. Most successful interventions combine several. The HMRC letter (topic 6) uses simplification, a social norm, a reminder and disclosure at once.
 
 **The link to EAST.** The EAST framework (topic 6) groups many of these tools into four simple questions: is it Easy, Attractive, Social and Timely?
----
-<!-- layout: stat -->
-## Nudge units around the world
-### From one team in London in 2010 to a global practice
 
-|||
-
-# 2010
-
-The UK sets up the Behavioural Insights Team, the first nudge unit
-
-|||
-
-# 300+
-
-Institutions applying behavioural science to policy in 63 countries (OECD)
-
-|||
-
-# 2019
-
-India's Economic Survey proposes a behavioural unit in NITI Aayog
-
-Note:
-This slide shows how nudge theory spread from an academic idea to a standard tool of government.
-
-**2010: the first unit.** The UK's **Behavioural Insights Team (BIT)** was created in 2010 inside the Cabinet Office. It started as a small team. By its own account, it grew from 14 people to a global organisation of about 250 people, with offices in eight countries. It became a social purpose company and works for governments and firms around the world.
-
-**300+ institutions.** The OECD tracks organisations that apply behavioural science to public policy. Its Behavioural Insights Knowledge Hub has compiled data on over 300 institutions in 63 countries, including over 200 inside the governments of 56 countries. Examples include units in the US, Australia, Canada, Germany, Singapore, Peru and the World Bank.
-
-**India.** The Economic Survey 2018-19 devoted a full chapter to nudge. It described how the Swachh Bharat Mission and Beti Bachao Beti Padhao used behavioural insights, such as social norms and public commitment. It recommended setting up a Behavioural Economics Unit in NITI Aayog and a "behavioural economics audit" of government programmes.
-
-**Firms too.** Many large firms now have behavioural science teams, especially in banking, insurance, retail, technology and consumer goods. They use the same tools to design products, pricing pages, messages and employee benefits.
-
-**What these units do.** Most follow a similar method:
-
-1. define the behaviour to change;
-2. understand why people do not already do it;
-3. design an intervention using frameworks such as EAST;
-4. test it with a randomised trial before scaling it up.
-
-We look at this method in topic 6.
-
-**The lesson for managers.** Nudge theory is now a mainstream management and policy tool. Managers will meet it in government programmes, in their own firm's products and in their competitors' designs.
 ---
 
 <!-- layout: stat -->
@@ -540,7 +440,7 @@ This slide shows a study that compared the cost-effectiveness of nudges with tra
 **Two cautions.**
 
 - A nudge can be cheap but small. A large incentive may still be needed when the behaviour is costly or unpleasant.
-- Module 8 shows that nudge effects in academic studies are often larger than the effects nudge units find at scale. Cost-effectiveness should be judged on realistic effects.
+- Nudge effects in academic studies are often larger than the effects nudge units find at scale. Cost-effectiveness should be judged on realistic effects.
 
 **The lesson for managers.** Before spending on a discount or a bonus, ask whether a design change could achieve the same goal at a fraction of the cost.
 
@@ -572,7 +472,7 @@ This slide shows a well-known example of choice architecture inside a firm, repo
 
 **Why it worked.** The fast, automatic mind responds to what is visible and close. People did not decide to eat fewer sweets; they simply noticed them less often. This is **salience** (topic 4) and **friction** (topic 3) working together.
 
-**A caution on evidence.** These results come from Google's own internal reports, not from a published randomised trial. They are a good illustration, but Module 8 would ask: compared with what, and did the effect last?
+**A caution on evidence.** These results come from Google's own internal reports, not from a published randomised trial. They are a good illustration, but a careful manager would ask: compared with what, and did the effect last?
 
 **The lesson.** Changing what is visible and close is a nudge that keeps every option available. Employees could still take as many M&Ms as they liked.
 
@@ -604,6 +504,20 @@ This question asks students to apply the definition of a nudge and to start thin
 
 ---
 
+<!-- layout: section -->
+# Defaults
+
+What happens if people do nothing? · the E in EAST
+
+Note:
+**Defaults.** It is one of the tools that make a choice **Easy**, the E in EAST.
+
+**The question it answers.** What happens if people do nothing?
+
+**What this topic covers.** Definition, why defaults work, pension auto-enrolment, the green energy case and a question.
+
+---
+
 <!-- layout: callout -->
 ## Defaults
 ### What happens if people do nothing · the E in EAST
@@ -631,25 +545,15 @@ Defaults are the most powerful single tool of choice architecture.
 
 ---
 
-<!-- layout: compare -->
+<!-- layout: table -->
 ## Why defaults work
 ### Three reasons people stay with the default
 
-|||
-
-### Effort and inertia
-
-- Changing takes time and thought
-- Present bias delays action
-- Doing nothing is easiest
-
-|||
-
-### Endorsement and endowment
-
-- The default seems recommended
-- It becomes the reference point
-- Leaving feels like a loss
+| Reason | How it works | Bias behind it |
+|---|---|---|
+| Effort and inertia | Changing takes time; doing nothing is easiest | Present bias |
+| Implied endorsement | "The firm chose this, so it must be sensible" | Trust in the designer |
+| Reference point | The default feels like what you have; leaving feels like a loss | Loss aversion |
 
 Note:
 This slide explains the three mechanisms that make defaults powerful. Researchers such as Eric Johnson and Isaac Dinner have shown that all three play a role.
@@ -678,7 +582,7 @@ This slide explains the three mechanisms that make defaults powerful. Researcher
 
 <!-- layout: stat -->
 ## Evidence: automatic enrolment in a pension plan
-### Madrian and Shea (2001), "The Power of Suggestion", Quarterly Journal of Economics
+### Madrian and Shea (2001): more people joined, but most stayed at the low default rate
 
 |||
 
@@ -782,6 +686,20 @@ This question asks students to apply the default to a real business decision, an
 
 ---
 
+<!-- layout: section -->
+# Friction
+
+How easy is it to act? · the E in EAST
+
+Note:
+**Friction.** It is one of the tools that make a choice **Easy**, the E in EAST.
+
+**The question it answers.** How easy is it to act?
+
+**What this topic covers.** Definition, using friction in both directions, the financial aid form, Quick Enrollment and a question.
+
+---
+
 <!-- layout: callout -->
 ## Friction
 ### Small hassles, large effects · the E in EAST
@@ -812,25 +730,17 @@ This slide defines friction, the second main tool of choice architecture.
 
 ---
 
-<!-- layout: compare -->
+<!-- layout: table -->
 ## Using friction in both directions
 ### Remove it for good choices, add it for risky ones
 
-|||
+| | Remove friction | Add friction |
+|---|---|---|
+| When | The action helps people, and hassle is the barrier | People may regret the action later |
+| Examples | Pre-filled forms; fewer documents; one-click sign-up | Cooling-off periods; confirming risky trades |
+| In India | Pre-filled income tax returns | Free-look period on insurance |
 
-### Remove friction
-
-- Pre-fill forms with known data
-- Cut steps and documents
-- One-click sign-up for benefits
-
-|||
-
-### Add friction
-
-- Cooling-off period for big loans
-- Confirm before risky trades
-- Extra step before overspending
+> Adding friction to stop people doing what is **good for them**, such as cancelling, is **sludge** (topic 7).
 
 Note:
 This slide shows that friction is a tool that can be used in both directions.
@@ -956,7 +866,21 @@ This question asks students to diagnose friction and design solutions.
 
 **How to find the friction.** Look at where in the process customers drop off. If most leave at the document upload step, that is the friction to fix first.
 
-**How to know it worked.** Test the new design against the old one with a randomised trial (Module 8). Measure completion rate as the primary metric, with guardrails such as fraudulent claims and processing time.
+**How to know it worked.** Test the new design against the old one with a randomised trial. Measure completion rate as the primary metric, with guardrails such as fraudulent claims and processing time.
+
+---
+
+<!-- layout: section -->
+# Salience
+
+What do people notice at the moment of choice? · the A in EAST
+
+Note:
+**Salience.** It is one of the tools that make a choice **Attractive**, the A in EAST.
+
+**The question it answers.** What do people notice at the moment of choice?
+
+**What this topic covers.** Definition, showing vs hiding costs, the tax on the price tag, Starbucks calories and a question.
 
 ---
 
@@ -992,25 +916,17 @@ This slide defines salience, the third main tool.
 
 ---
 
-<!-- layout: compare -->
+<!-- layout: table -->
 ## Making things visible, or hiding them
-### The same information can be shown or shrouded
+### The same cost can be salient or shrouded
 
-|||
+| | Salient | Shrouded |
+|---|---|---|
+| Price | Total price on the tag | Tax or fees added at checkout |
+| Terms | Fees in large type, upfront | Charges in small print |
+| Timing | Shown before sign-up | Revealed only after sign-up |
 
-### Making it salient
-
-- Total price on the tag
-- Calories on the menu
-- Fees in large type, upfront
-
-|||
-
-### Shrouding it
-
-- Tax or fees added at checkout
-- Charges in small print
-- Costs revealed only after sign-up
+> **Shrouded attributes** (Gabaix and Laibson, 2006): firms profit from add-on costs that customers ignore, such as printer ink and penalty fees.
 
 Note:
 This slide shows how firms and policymakers can raise or lower the salience of costs and benefits.
@@ -1028,7 +944,7 @@ This slide shows how firms and policymakers can raise or lower the salience of c
 - **Small print.** Important terms in grey, small text below the "Accept" button.
 - **Revealed later.** An introductory price that rises after three months, shown only in the terms.
 
-**The manager's choice.** Shrouding may raise short-term revenue, but customers who feel tricked leave and complain. Salient, honest pricing builds trust and, as the Starbucks case shows, can even help a firm that competes on value.
+**The manager's choice.** Shrouding may raise short-term revenue, but customers who feel tricked leave and complain. Salient, honest pricing builds trust and, as the Starbucks case later in this topic shows, can even help a firm that competes on value.
 
 ---
 
@@ -1145,13 +1061,27 @@ The Reserve Bank of India requires lenders to give borrowers a Key Facts Stateme
 
 ---
 
+<!-- layout: section -->
+# Social norms
+
+What do people think others do? · the S in EAST
+
+Note:
+**Social norms.** It is one of the tools that make a choice **Social**, the S in EAST.
+
+**The question it answers.** What do people think others do?
+
+**What this topic covers.** Definition, hotel towels, the boomerang effect, Opower and a question.
+
+---
+
 <!-- layout: callout -->
 ## Social norms
 ### People follow what they think others do · the S in EAST
 
 > A **descriptive norm** is what most people actually do. An **injunctive norm** is what people think others approve of. Telling people what others like them do is one of the most effective nudges.
 
-But a norm can also backfire. If people learn that most others behave badly, they may do the same.
+Norms work best when they are **true**, **specific** and about **similar people**. A norm can also backfire: if people learn that most others behave badly, they may do the same.
 
 Note:
 This slide defines social norms, the fourth main tool.
@@ -1214,31 +1144,22 @@ This slide shows two field experiments by Noah Goldstein, Robert Cialdini and Vl
 
 **Why the "same room" effect is interesting.** There is no logical reason to follow the behaviour of strangers who happened to use the same room. But people follow the norm of the group that is closest to their current situation. The more similar the reference group, the stronger the norm.
 
-**A note on replication.** Later studies, including one in Germany by Bohner and Schlüter (2014), found smaller or no effects for some of these messages. This is a reminder from Module 8: test a nudge in your own setting before relying on it.
+**A note on replication.** Later studies, including one in Germany by Bohner and Schlüter (2014), found smaller or no effects for some of these messages. This is a reminder to test a nudge in your own setting before relying on it.
 
 **The lesson for managers.** A true statement about what similar people do can be more persuasive than an appeal to values or to the customer's own interest. The message cost nothing to change.
 
 ---
 
-<!-- layout: compare -->
+<!-- layout: table -->
 ## When norms backfire: the boomerang effect
-### Schultz and others (2007), household energy use in California, Psychological Science
+### Schultz and others (2007), household energy use in California
 
-|||
+| Message | Heavy users | Light users |
+|---|---|---|
+| Average use only | Cut their use | **Increased** their use |
+| Average use, plus ☺ or ☹ | Cut their use | Kept their use low |
 
-### Average use only
-
-- Heavy users cut their use
-- Light users increased theirs
-- They moved toward the average
-
-|||
-
-### Average use plus a face
-
-- A smiley face for light users
-- A frowning face for heavy users
-- Light users no longer increased use
+> A descriptive norm pulls everyone toward the average. Adding approval, an **injunctive** norm, stops good performers from drifting up.
 
 Note:
 This slide shows an important warning about social norms, from P. Wesley Schultz, Jessica Nolan, Robert Cialdini, Noah Goldstein and Vladas Griskevicius, "The Constructive, Destructive, and Reconstructive Power of Social Norms", Psychological Science (2007).
@@ -1293,7 +1214,7 @@ This slide shows how a social norm nudge became a business. The evidence comes f
 
 **Why 2% is a big result.** A 2% saving seems small for one household. Across millions of households, it is a large amount of energy, achieved by sending a letter.
 
-**A preview of Module 8.** Opower ran so many randomised trials that it became a key case for **external validity**. Later sites showed smaller savings than the first ones. Module 8 explains why.
+**A note on scale.** Opower ran so many randomised trials that it became a key case for **external validity**. Later sites showed smaller savings than the first ones, so a result from one setting may not carry over to another.
 
 **The lesson for managers.** A social norm message, well designed and properly tested, can change behaviour at scale and can be sold as a product.
 
@@ -1325,7 +1246,21 @@ This question asks students to avoid a common mistake with social norms.
 
 **An important rule.** The number must be **true**. A made-up social norm is deception, and it is a dark pattern under the CCPA guidelines (for example, false claims about popularity or demand).
 
-**How to know which message works.** Test two or three messages against each other with a randomised trial (Module 8). Measure the switch rate as the primary metric.
+**How to know which message works.** Test two or three messages against each other with a randomised trial. Measure the switch rate as the primary metric.
+
+---
+
+<!-- layout: section -->
+# The EAST framework
+
+How do we design a nudge, step by step?
+
+Note:
+**The EAST framework.**
+
+**The question it answers.** How do we design a nudge, step by step?
+
+**What this topic covers.** The framework, the four steps, one slide and one trial for each letter, the HMRC letter, Give It Up, a worked EMI example and a design question. It combines the tools of topics 2 to 5 and adds timing.
 
 ---
 
@@ -1367,7 +1302,9 @@ This slide introduces the EAST framework, the second core idea of this module.
 6. A discussion question to apply EAST yourself.
 
 **The link to the project.** The nudge project asks students to analyse a real nudge using EAST. This topic gives them the tools.
+
 ---
+
 <!-- layout: table -->
 ## How to apply EAST: four steps
 ### The Behavioural Insights Team's method
@@ -1404,16 +1341,19 @@ This slide shows that EAST is part of a method, not just a list. The Behavioural
 
 - Compare the new design with the current one, ideally with a randomised trial.
 - Measure the primary outcome and guardrails, such as complaints.
-- If it works, scale it up. If not, learn why and try again. Module 8 covers this step in detail.
+- If it works, scale it up. If not, learn why and try again.
 
 **The common mistake.** Many teams jump straight to step 3: "Let's send an SMS." Without steps 1 and 2, they often solve the wrong problem. A reminder will not help if the real barrier is a ten-page form.
+
 ---
+
 ## E: Make it easy
 ### Three principles from the Behavioural Insights Team
 
 - **Harness defaults:** make the desired option happen automatically
 - **Reduce the hassle:** cut steps, forms and waiting
 - **Simplify the message:** one clear action, in plain words
+- **Evidence:** a letter linking **straight to the form**, not to the web page, raised completion from **19% to 23%**
 
 Note:
 This slide introduces the first letter of EAST: **Easy**. It brings together topics 2 and 3 (defaults and friction) and adds simple messages.
@@ -1439,31 +1379,8 @@ This slide introduces the first letter of EAST: **Easy**. It brings together top
 **A quick test.** Count the steps between the customer's intention and the action. Every step you remove raises completion. Ask: what is the smallest number of clicks, fields or visits needed?
 
 **The link to sludge.** Easy works in both directions. Making good choices easy is a nudge. Making cancellation, refunds or complaints hard is sludge (topic 7).
----
-<!-- layout: stat -->
-## Easy in practice: link to the form, not the web page
-### A UK trial cited by the Behavioural Insights Team
 
-|||
-
-# 19%
-
-Completed the form when the letter linked to the web page about it
-
-|||
-
-# 23%
-
-Completed it when the letter linked straight to the form
-
-|||
-
-# 1 link
-
-The only thing that changed
-
-Note:
-This slide shows how a tiny reduction in friction can change behaviour. The example comes from a UK trial reported by the Behavioural Insights Team in the EAST paper, and is cited in guides on reducing sludge by the New South Wales Behavioural Insights Unit.
+**The evidence line.** It shows how a tiny reduction in friction can change behaviour. The example comes from a UK trial reported by the Behavioural Insights Team in the EAST paper, and is cited in guides on reducing sludge by the New South Wales Behavioural Insights Unit.
 
 **The setting.** People were sent a message asking them to complete a government form online.
 
@@ -1480,12 +1397,15 @@ This slide shows how a tiny reduction in friction can change behaviour. The exam
 - A renewal reminder should go to a "Renew now" page with the existing details already filled in.
 
 **The broader lesson.** Before spending on a new campaign, check the path from the message to the action. Often the cheapest improvement is to remove a step.
+
 ---
+
 ## A: Make it attractive
 ### Two principles from the Behavioural Insights Team
 
 - **Attract attention:** make it personal, vivid and visible
 - **Design rewards well:** small, immediate and salient rewards can beat large, distant ones
+- **Evidence:** a **photo of the owner's own car** on a road tax letter raised payment from **40% to 49%**
 
 Note:
 This slide introduces the second letter of EAST: **Attractive**. It builds on topic 4 (salience) and on Modules 3 and 6.
@@ -1508,30 +1428,7 @@ How a reward is designed can matter as much as its size:
 - **Framing.** A penalty framed as a loss can motivate more than the same amount framed as a bonus (Module 3).
 
 **A caution.** Attractive does not mean flashy. A message full of colours, offers and pop-ups may be ignored. The aim is to make the **one thing that matters** stand out.
----
-<!-- layout: stat -->
-## Attractive in practice: a photo of the car
-### Behavioural Insights Team and the UK vehicle licensing agency (DVLA)
 
-|||
-
-# 40%
-
-Of owners paid their overdue vehicle tax after the standard letter
-
-|||
-
-# 49%
-
-Paid when the letter included a photo of their own car
-
-|||
-
-# 1 photo
-
-The only thing that changed
-
-Note:
 This slide shows a well-known trial run by the UK Behavioural Insights Team with the Driver and Vehicle Licensing Agency (DVLA).
 
 **The problem.** Some vehicle owners in the UK did not pay their vehicle excise duty (road tax). The DVLA sent letters asking them to pay, warning that the vehicle could be clamped.
@@ -1555,13 +1452,16 @@ All three are part of making a message **attractive**, in the EAST sense of draw
 - A bank's savings message showing the customer's own goal, such as "Goa trip: ₹18,000 of ₹25,000 saved".
 
 **The lesson.** A message about "you" gets more attention than a message about "customers". Personal data, used transparently and with consent, can make a nudge far more effective.
+
 ---
+
 ## S: Make it social
 ### Three principles from the Behavioural Insights Team
 
 - **Show the norm:** most people like you already do it
 - **Use networks:** people act through friends, colleagues and groups
 - **Ask for a commitment:** a promise to others is easier to keep
+- **Evidence:** "If you needed a transplant, would you have one? If so, please help others." raised organ donor registrations by **38%**
 
 Note:
 This slide introduces the third letter of EAST: **Social**. It builds on topic 5 (social norms) and on Module 5 (fairness and reciprocity).
@@ -1583,33 +1483,10 @@ This slide introduces the third letter of EAST: **Social**. It builds on topic 5
 - A public or written commitment makes people more likely to follow through. Breaking a promise to others feels worse than breaking a promise to oneself.
 - Examples: a pledge signed at a team meeting; a savings goal shared with a family member; an appointment booked for a specific date and time.
 
-**Reciprocity.** The social letter also includes reciprocity (Module 5): people help those who have helped them. The organ donation trial on the next slide shows how powerful this can be.
+**Reciprocity.** The Social principle also includes reciprocity (Module 5): people help those who have helped them. The organ donation trial on this slide shows how powerful this can be.
 
 **A caution.** Social messages must be **true**. Made-up norms, fake reviews or invented "X people are viewing this" messages are deception, and the CCPA treats them as dark patterns (topic 7).
----
-<!-- layout: stat -->
-## Social in practice: organ donor registration
-### Behavioural Insights Team and the NHS, 2013, a trial with over 1 million people
 
-|||
-
-# 8
-
-Different messages tested on a UK government web page
-
-|||
-
-# +38%
-
-Registrations with the reciprocity message, compared with the plain page
-
-|||
-
-# 96,000
-
-Extra registrations a year, if used all year
-
-Note:
 This slide shows one of the largest randomised trials run by the UK Behavioural Insights Team, with NHS Blood and Transplant, the Government Digital Service and the DVLA.
 
 **The problem.** In the UK, most adults said they supported organ donation, but only about 40% were on the NHS Organ Donor Register. People intended to register but did not act. This is the gap between intention and action.
@@ -1625,27 +1502,16 @@ This slide shows one of the largest randomised trials run by the UK Behavioural 
 **What happened next.** The message was later used across about 25 GOV.UK end-of-transaction pages. By October 2017, it had led to about **529,000** new registrations.
 
 **The lesson for managers.** The same moment (just after a transaction) and the same tool (a short social message) can be used by firms, for example to ask satisfied customers to leave a review or refer a friend. And it shows the value of **testing several messages**: the team could not have known in advance which one would work best.
+
 ---
 
-<!-- layout: compare -->
 ## T: Make it timely
-### The same message works better at the right moment
+### Three principles from the Behavioural Insights Team
 
-|||
-
-### When people are most open
-
-- Just before a decision or deadline
-- At life changes: new job, new home
-- When the cost is now and the gain is soon
-
-|||
-
-### How to help them act
-
-- Send reminders at the moment to act
-- Ask them to plan when and how
-- Make the first step immediate
+- **Prompt at the right moment:** just before a deadline, or at a fresh start
+- **Mind immediate costs and benefits:** make the first step easy, now
+- **Help people plan:** ask when and how they will act
+- **Evidence:** a text just before bailiffs were sent raised average payment of court fines from **£4.46 to £10.94**; texts using the person's **name** worked best
 
 Note:
 This slide covers the fourth letter of EAST, **Timely**, which builds on Module 6. BIT's three principles are: prompt people when they are likely to be most receptive, consider the immediate costs and benefits, and help people plan their response to events.
@@ -1664,31 +1530,6 @@ This slide covers the fourth letter of EAST, **Timely**, which builds on Module 
 
 **The lesson.** A good message at the wrong moment is a wasted message. Timing is free to change.
 
----
-
-<!-- layout: stat -->
-## Evidence: text reminders for unpaid court fines
-### Haynes and others (2013), Behavioural Insights Team and HM Courts Service, UK, randomised trial
-
-|||
-
-# 5,450
-
-People with unpaid court fines, about to be visited by bailiffs
-
-|||
-
-# +145%
-
-Average payment rose from £4.46 with no text to £10.94 with a text
-
-|||
-
-# By name
-
-The text that used the person's name worked best
-
-Note:
 This slide shows a trial that used several letters of EAST at once. It was run by the UK Behavioural Insights Team with Her Majesty's Courts and Tribunals Service (Haynes, Green, Gallagher, John and Torgerson, 2013).
 
 **The problem.** In the UK, the courts impose over a million fines a year. Only about half are paid within six months. Unpaid fines are passed to bailiffs, who visit homes and can seize property. This is slow, costly and stressful for everyone.
@@ -1743,11 +1584,12 @@ This slide shows how the four letters of EAST come together in one of the best-k
 
 **The results.** In the trials analysed by Hallsworth, List, Metcalfe and Vlaev (2017), social norm messages raised payment rates within 23 days. The basic norm added 1.3 percentage points and the country norm 2.1 points, compared with the standard letter. More specific norms worked better. Changing the wording of a letter cost almost nothing.
 
-**Module 8 looks at this trial again.** It shows how the researchers tested **which** message worked, not only whether a new letter worked.
+**Testing which message works.** The researchers tested **which** message worked, not only whether a new letter worked.
 
 **The lesson for managers.** EAST is not four separate tricks. The strongest designs use all four letters together, and then test them.
 
 ---
+
 <!-- layout: case -->
 ## Indian case: the Give It Up campaign
 ### Ministry of Petroleum and Natural Gas, launched March 2015
@@ -1774,10 +1616,12 @@ This slide shows a large Indian programme that used several EAST elements. It is
 - **Easy:** households could give up the subsidy through their gas distributor or online. Early press reports noted that the process was not always simple, which shows how friction can limit even a popular campaign.
 - **Timely:** the campaign came with the move to direct cash transfer of LPG subsidies into bank accounts, when households were already reviewing their LPG arrangements.
 
-**A caution on evidence (Module 8).** There was no control group, so we cannot know how many households would have given up the subsidy anyway, or how much was due to each element. The number of households giving up also needs to be compared with the total of over 15 crore LPG connections at the time: most households did not give up. The campaign shows what nudges can do at scale, but also that a voluntary appeal reaches only part of the population.
+**A caution on evidence.** There was no control group, so we cannot know how many households would have given up the subsidy anyway, or how much was due to each element. The number of households giving up also needs to be compared with the total of over 15 crore LPG connections at the time: most households did not give up. The campaign shows what nudges can do at scale, but also that a voluntary appeal reaches only part of the population.
 
 **The lesson.** A social appeal works best when it is personal, linked to a concrete benefit for others, visible, and easy to act on.
+
 ---
+
 <!-- layout: table -->
 ## EAST in practice: on-time EMI payments
 ### A lender wants fewer borrowers to miss their EMI due date
@@ -1803,7 +1647,7 @@ This slide shows a full worked example of EAST applied to a common business prob
 - **Social.** If it is true, tell borrowers that "9 out of 10 borrowers in Pune pay their EMI on time." Never describe late payment as common.
 - **Timely.** Send a reminder **three days before** the due date, when there is still time to move money, and on the **morning** of the due date. Avoid sending reminders late at night or after the due date only.
 
-**Step 4: Test, learn, adapt.** Randomly assign borrowers to the current process or the new design. Measure on-time payment as the primary metric, with complaints and opt-outs from auto-debit as guardrails (Module 8).
+**Step 4: Test, learn, adapt.** Randomly assign borrowers to the current process or the new design. Measure on-time payment as the primary metric, with complaints and opt-outs from auto-debit as guardrails.
 
 **The ethics check.**
 
@@ -1812,6 +1656,7 @@ This slide shows a full worked example of EAST applied to a common business prob
 - The social norm must be true.
 
 **The point.** Each EAST idea is small and cheap. Together, and properly tested, they can make a large difference.
+
 ---
 
 <!-- layout: discussion -->
@@ -1849,19 +1694,36 @@ This question asks students to use the EAST framework to design an intervention,
 - Send it close to the weekend, when people can attend.
 - Send a reminder the day before the booked slot.
 
-**Which to test first.** The **pre-booked slot** (Easy) is likely to have the biggest effect, because it uses a default: people must act to cancel rather than to attend. It may also cause more no-shows, so a guardrail metric should track missed appointments and clinic costs. A good test would compare: (a) the current message, (b) a message with name, value and a booking link, and (c) the pre-booked slot. Measure the share of policyholders who complete the check within 60 days (Module 8).
+**Which to test first.** The **pre-booked slot** (Easy) is likely to have the biggest effect, because it uses a default: people must act to cancel rather than to attend. It may also cause more no-shows, so a guardrail metric should track missed appointments and clinic costs. A good test would compare: (a) the current message, (b) a message with name, value and a booking link, and (c) the pre-booked slot. Measure the share of policyholders who complete the check within 60 days.
 
 **An ethical check.** The insurer must not use the check-up data to raise premiums or deny cover without the customer's clear consent. Otherwise, the nudge would serve the insurer, not the customer.
 
 ---
 
-<!-- layout: callout -->
-## Sludge
-### Thaler (2018), "Nudge, not sludge", Science
+<!-- layout: section -->
+# Sludge, ethics and limits
 
-> **Sludge** is friction or choice design that makes it harder for people to do what is in their own interest, such as cancelling a subscription, claiming a refund or getting a benefit.
+When does choice design work against people?
 
-A nudge makes good choices easier. Sludge makes them harder, usually for the benefit of the firm or the organisation.
+Note:
+**Sludge, ethics and limits.**
+
+**The question it answers.** When does choice design work against people?
+
+**What this topic covers.** Sludge, nudge vs sludge, dark patterns and India's CCPA rules, ethical tests, the evidence debate and a question.
+
+---
+
+<!-- layout: table -->
+## Nudge or sludge?
+### Thaler (2018): sludge is design that makes it harder to act in your own interest
+
+| Test | Nudge | Sludge |
+|---|---|---|
+| Whose interest? | The person's | The firm's |
+| Visible? | Open and easy to see | Hidden or misleading |
+| Symmetric? | Leaving is as easy as joining | One click in, ten steps out |
+| Example | EMI reminder with a pay-now link | Auto-renewal with a hidden cancel option |
 
 Note:
 This slide defines sludge, the dark side of choice architecture.
@@ -1879,29 +1741,6 @@ This slide defines sludge, the dark side of choice architecture.
 
 **Sludge in government.** Sludge is not only a business problem. Complex forms and documents can stop people from receiving benefits they are entitled to. The H&R Block study (topic 3) showed how much take-up rises when this friction is removed.
 
----
-
-<!-- layout: compare -->
-## Nudge or sludge?
-### The same tools, used in opposite directions
-
-|||
-
-### Nudge
-
-- Helps people do what they want
-- Easy to see and easy to avoid
-- Leaving is as easy as joining
-
-|||
-
-### Sludge
-
-- Serves the firm, not the person
-- Hidden or misleading
-- Joining is easy, leaving is hard
-
-Note:
 This slide compares a nudge with sludge using three simple tests.
 
 **1. Whose interest does it serve?**
@@ -1930,57 +1769,9 @@ This slide compares a nudge with sludge using three simple tests.
 
 ---
 
-<!-- layout: stat -->
-## Evidence: how common are dark patterns?
-### Mathur and others (2019), "Dark Patterns at Scale", a crawl of about 11,000 shopping websites
-
-|||
-
-# 1,818
-
-Dark pattern instances found, of 15 types
-
-|||
-
-# 1,254
-
-Websites using them, about 11% of the sites checked
-
-|||
-
-# 183
-
-Websites using clearly deceptive ones, such as fake countdowns
-
-Note:
-This slide shows the first large-scale study of dark patterns, by Arunesh Mathur and colleagues at Princeton University and the University of Chicago, "Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites", Proceedings of the ACM on Human-Computer Interaction (2019).
-
-**The definition.** The authors define dark patterns as user interface designs that benefit an online service by coercing, steering or deceiving users into decisions they would not otherwise make, and that may harm them. The term was coined by the designer Harry Brignull in 2010.
-
-**The method.** The researchers built an automated tool that visited about **53,000 product pages** on about **11,000** popular English-language shopping websites, simulated a purchase and recorded the text and design on each page.
-
-**The findings.**
-
-- They found **1,818** instances of dark patterns, of **15 types** in **7 broad categories**.
-- These appeared on **1,254** websites, about **11%** of those checked. More popular websites were more likely to use them.
-- **183** websites used clearly **deceptive** patterns. Examples: countdown timers that reset when the page reloaded, "only 2 left in stock" messages that were not true, and messages such as "15 people are looking at this" that were generated at random.
-- They found **22** third-party firms that sold ready-made dark patterns to websites.
-
-**Common types.**
-
-- **Urgency:** countdown timers, "offer ends soon".
-- **Scarcity:** "only 3 left".
-- **Social proof:** "Priya from Mumbai just bought this".
-- **Sneaking:** items added to the basket, costs revealed late.
-- **Obstruction:** hard to cancel.
-- **Misdirection:** confusing wording, "No thanks, I don't like saving money" (confirm shaming).
-
-**The lesson.** Dark patterns are not rare tricks used by a few bad firms. They are common, they are sold as services, and they use exactly the behavioural tools in this module: scarcity, social proof, defaults and friction.
-
----
-
 <!-- layout: table -->
 ## Six of India's 13 banned dark patterns (CCPA, 2023)
+### A crawl of 11,000 shopping sites found dark patterns on about 11% of them (Mathur and others, 2019)
 
 | Pattern | What it does |
 |---|---|
@@ -1990,6 +1781,7 @@ This slide shows the first large-scale study of dark patterns, by Arunesh Mathur
 | Subscription trap | Makes cancelling hard |
 | Drip pricing | Shows costs only at the end |
 | Disguised advertisement | Ads made to look like reviews |
+
 
 Note:
 This slide shows how Indian law now treats dark patterns.
@@ -2016,6 +1808,30 @@ This slide shows how Indian law now treats dark patterns.
 
 **The link to the module.** Each banned pattern is a behavioural tool used against the user: false urgency abuses scarcity, basket sneaking abuses defaults, confirm shaming abuses social pressure, subscription traps abuse friction, and drip pricing abuses salience.
 
+This slide shows the first large-scale study of dark patterns, by Arunesh Mathur and colleagues at Princeton University and the University of Chicago, "Dark Patterns at Scale: Findings from a Crawl of 11K Shopping Websites", Proceedings of the ACM on Human-Computer Interaction (2019).
+
+**The definition.** The authors define dark patterns as user interface designs that benefit an online service by coercing, steering or deceiving users into decisions they would not otherwise make, and that may harm them. The term was coined by the designer Harry Brignull in 2010.
+
+**The method.** The researchers built an automated tool that visited about **53,000 product pages** on about **11,000** popular English-language shopping websites, simulated a purchase and recorded the text and design on each page.
+
+**The findings.**
+
+- They found **1,818** instances of dark patterns, of **15 types** in **7 broad categories**.
+- These appeared on **1,254** websites, about **11%** of those checked. More popular websites were more likely to use them.
+- **183** websites used clearly **deceptive** patterns. Examples: countdown timers that reset when the page reloaded, "only 2 left in stock" messages that were not true, and messages such as "15 people are looking at this" that were generated at random.
+- They found **22** third-party firms that sold ready-made dark patterns to websites.
+
+**Common types.**
+
+- **Urgency:** countdown timers, "offer ends soon".
+- **Scarcity:** "only 3 left".
+- **Social proof:** "Priya from Mumbai just bought this".
+- **Sneaking:** items added to the basket, costs revealed late.
+- **Obstruction:** hard to cancel.
+- **Misdirection:** confusing wording, "No thanks, I don't like saving money" (confirm shaming).
+
+**The lesson.** Dark patterns are not rare tricks used by a few bad firms. They are common, they are sold as services, and they use exactly the behavioural tools in this module: scarcity, social proof, defaults and friction.
+
 ---
 
 ## Is this nudge ethical?
@@ -2041,14 +1857,15 @@ This slide gives students simple tests to judge whether a design is an ethical n
 
 - **Who decides what is good?** A firm or government may believe it knows what people want, and be wrong.
 - **Autonomy.** Some philosophers argue that nudges that work through biases, rather than reasons, treat people as less than rational adults.
-- **Distraction from real solutions.** Nudges can be used instead of more effective rules or investments, such as better public transport or higher wages. The evidence in Module 8 shows that many nudge effects are modest.
+- **Distraction from real solutions.** Nudges can be used instead of more effective rules or investments, such as better public transport or higher wages. The evidence on the next slide shows that many nudge effects are modest.
 
 **A balanced view.** Choice architecture is unavoidable. The ethical question is not whether to design choices but **how**. Designs that are transparent, easy to avoid and aligned with people's own goals are generally accepted. Designs that rely on deception, hidden costs or exploiting weakness are not, and in India many of them are now illegal.
 
 ---
+
 <!-- layout: stat -->
 ## Do nudges work? The evidence debate
-### Mertens and others (2022), PNAS, and the replies
+### Mertens and others (2022), PNAS · Lesson: expect modest effects, and test
 
 |||
 
@@ -2082,7 +1899,7 @@ This slide presents the main scientific debate about nudge theory: how large are
 - Maximilian Maier and colleagues argued that, **after correcting for publication bias, no evidence remains** that nudges work on average.
 - Barnabas Szaszi and colleagues found that, with bias corrections, the average effect could be as small as **d = 0.08** or close to zero, but that effects **vary a lot**. Some nudges work well in some settings; many have little effect.
 
-**A related finding (Module 8).** Stefano DellaVigna and Elizabeth Linos (2022) compared academic nudge studies with trials run by US nudge units. Academic papers reported an average effect of 8.7 percentage points. Nudge unit trials, which are all reported whether or not they work, found 1.4 points.
+**A related finding.** Stefano DellaVigna and Elizabeth Linos (2022) compared academic nudge studies with trials run by US nudge units. Academic papers reported an average effect of 8.7 percentage points. Nudge unit trials, which are all reported whether or not they work, found 1.4 points.
 
 **What this means.**
 
@@ -2092,6 +1909,7 @@ This slide presents the main scientific debate about nudge theory: how large are
 - This is why the fourth step of the BIT method, **test, learn, adapt**, is essential.
 
 **The lesson for managers.** Use nudges, but do not rely on published effect sizes. Test in your own setting, expect modest effects, and combine nudges with good products, fair prices and, where needed, rules.
+
 ---
 
 <!-- layout: discussion -->
@@ -2137,6 +1955,20 @@ This design keeps most of the benefit of the nudge, because active choice still 
 
 ---
 
+## How it all links: back to the map
+### Seven topics, one chain of reasoning
+
+<img src="images/how-it-links.svg" alt="Biases explain why choice architecture matters; a nudge is a deliberate change to it; EAST groups the nudge tools; business cases supply the evidence; testing closes the loop" style="display: block; width: 100%; height: auto; margin: 0 auto;">
+
+Note:
+This slide returns to the map from the start of the module.
+
+**The chain in one sentence.** Because people decide with biases (Modules 1 to 6), the design of every choice matters (choice architecture); a nudge is a deliberate design that uses those biases to help people (topic 1); defaults, friction, salience, social norms and timing are its tools (topics 2 to 6); EAST is the method to combine them (topic 6); and the ethics decide where the line is (topic 7).
+
+**Ask the class.** Pick one case from the module, such as pension auto-enrolment, and place it on the map: which bias, which tool, which EAST letter, what evidence, and does it pass the ethical tests?
+
+---
+
 <!-- layout: table -->
 ## Putting the module together: six questions for any choice
 
@@ -2164,48 +1996,7 @@ This slide brings the module together as six questions a manager can ask about a
 
 **6. Ethics: would they agree with this design if they knew?** Apply the three tests (transparent, easy to avoid, good for the person) and the publicity test. Check the 13 CCPA dark patterns.
 
-**And then: test it.** Each answer is a hypothesis. Module 8 shows how to test whether the design really changes behaviour, and by how much.
-
----
-
-## Designing a nudge: a checklist
-
-- **Define** the behaviour: who should do what, and when
-- **Diagnose** why they do not: effort, attention, norms or timing
-- **Design** with EAST, and check the ethics
-- **Test** against the current design before rolling it out
-
-Note:
-This checklist gives a simple process for designing a nudge, from problem to roll-out. It follows the approach used by the Behavioural Insights Team and other nudge units.
-
-**1. Define the behaviour.**
-
-- Be specific. Not "improve financial health", but "new account holders set up a monthly SIP within 30 days".
-- Who is the target group? What exactly should they do? By when?
-- How will you measure it?
-
-**2. Diagnose the barriers.** Before designing anything, find out **why** people do not already do it. Look at data, talk to customers and map the process step by step.
-
-- **Effort:** too many steps, documents or decisions? (Friction)
-- **Attention:** do they not notice the option, or forget it? (Salience, reminders)
-- **Inertia:** is the current default working against the behaviour? (Defaults)
-- **Norms:** do they think others do not do it? (Social norms)
-- **Timing:** does the prompt come at the wrong moment? (Timely)
-- Or is the real barrier money, trust or a genuine lack of interest? If so, a nudge may not be enough, and a change in the product or price may be needed.
-
-**3. Design with EAST, and check the ethics.**
-
-- Write at least one idea for each letter: Easy, Attractive, Social, Timely.
-- Apply the three ethical tests and the publicity test.
-- Check that no idea matches a CCPA dark pattern.
-
-**4. Test before roll-out.**
-
-- Compare the new design with the current one in a randomised trial (Module 8).
-- Choose a primary metric and guardrails, such as complaints and cancellations.
-- Expect the effect to be smaller at full scale than in the pilot.
-
-**The key point.** The most common mistake is to jump to a solution, such as "send an SMS", without diagnosing the barrier. A reminder will not help if the real barrier is a 10-page form.
+**And then: test it.** Each answer is a hypothesis. Test whether the design really changes behaviour, and by how much, before rolling it out.
 
 ---
 
