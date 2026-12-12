@@ -358,3 +358,25 @@ html.dark-mode {
 .dark-mode .notice--danger {
   background-color: mix(#1e1e1e, $danger-color, 80%);
 }
+
+/* Outlined pill buttons (Resources page) */
+.dark-mode .btn--outline {
+  color: #7dd3fc !important;
+  border-color: #7dd3fc !important;
+  background-color: transparent;
+}
+
+.dark-mode .btn--outline:hover {
+  color: #0b1820 !important;
+  background-color: #7dd3fc;
+}
+
+.dark-mode .btn--outline.btn--youtube {
+  color: #ff4d4d !important;
+  border-color: #ff0000 !important;
+}
+
+.dark-mode .btn--outline.btn--youtube:hover {
+  color: #fff !important;
+  background-color: #ff0000;
+}

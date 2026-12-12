@@ -105,13 +105,45 @@
     }
   }
 
-  /* YouTube links (burgundy) */
+  /* outlined pill: lighter button for lists of links (Resources page) */
 
-  &--youtube {
-    background-color: #800020;
+  &--outline {
+    margin-top: 0.6em;
+    margin-right: 0.4em;
+    padding: 0.3em 0.9em;
+    font-size: 0.7em;
+    font-weight: 600;
+    color: $primary-color !important;
+    background-color: transparent;
+    border: 1.5px solid $primary-color !important;
+    transition: background-color 0.15s, color 0.15s;
+
+    .fas, .fab { margin-right: 0.25em; }
 
     &:hover {
-      background-color: mix(#000, #800020, 20%);
+      color: #fff !important;
+      background-color: $primary-color;
+    }
+  }
+
+  /* YouTube links: YouTube's official red (#FF0000) */
+
+  &--youtube {
+    background-color: #ff0000;
+
+    &:hover {
+      background-color: mix(#000, #ff0000, 20%);
+    }
+  }
+
+  &--outline.btn--youtube {
+    color: #ff0000 !important;
+    background-color: transparent;
+    border-color: #ff0000 !important;
+
+    &:hover {
+      color: #fff !important;
+      background-color: #ff0000;
     }
   }
 
