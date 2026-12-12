@@ -3,25 +3,7 @@ let RAW = [], filtered = [], pg = 1;
 let selAbdc = new Set(), selAbs = new Set(), selSq = new Set();
 let selFor = '', selFt50 = false, q = '';
 
-const themeToggle = document.getElementById('jrk-theme-toggle');
-const themeRoot = document.documentElement;
-
-function setThemeToggleState(){
-  if(!themeToggle) return;
-  const isDark = themeRoot.classList.contains('jrk-dark-mode');
-  themeToggle.setAttribute('aria-checked', isDark ? 'true' : 'false');
-  themeToggle.setAttribute('aria-label', isDark ? 'Switch to light mode' : 'Switch to dark mode');
-  themeToggle.setAttribute('title', isDark ? 'Switch to light mode' : 'Switch to dark mode');
-}
-
-if(themeToggle){
-  setThemeToggleState();
-  themeToggle.addEventListener('click', () => {
-    const isDark = themeRoot.classList.toggle('jrk-dark-mode');
-    try { localStorage.removeItem('jrk-theme'); } catch (e) {}
-    setThemeToggleState();
-  });
-}
+/* Light/dark switch: handled by /lms/assets/theme.js, shared with the whole website. */
 
 function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 

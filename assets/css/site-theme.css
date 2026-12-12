@@ -1,0 +1,88 @@
+/* Shared look for the standalone pages (e.g. Journal Rankings).
+   Colours and fonts are the same as the main site and the LMS (lms/assets/style.css).
+   Load with /lms/assets/theme.js in <head>: it sets the "dark-mode" class and remembers
+   the choice ("theme" in localStorage), so light/dark carries across the whole website.
+
+   Fonts (add to <head>):
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap"> */
+
+:root {
+  --site-bg: #ffffff;
+  --site-surface: #ffffff;
+  --site-raised: #fafafa;
+  --site-ink: #494e52;
+  --site-heading: #313436;
+  --site-muted: #5f676d;
+  --site-line: #e5e7e8;
+  --site-accent: #2f6f83;
+  --site-accent-strong: #24586a;
+  --site-accent-soft: #eaf5f8;
+  --site-on-accent: #ffffff;
+  --site-shadow: 0 1px 2px rgba(0, 0, 0, 0.06), 0 6px 24px rgba(0, 0, 0, 0.07);
+  --toggle-track: #cbd5e1;
+  --toggle-thumb: #ffffff;
+  --toggle-icon: #4b5563;
+  --focus-ring: rgba(122, 130, 136, 0.28);
+  --f-ui: "Source Sans 3", -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --f-head: "Source Serif 4", Georgia, Times, serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not(.light-mode) {
+    --site-bg: #141414; --site-surface: #1e1e1e; --site-raised: #1e1e1e; --site-ink: #d1d5db;
+    --site-heading: #f3f4f6; --site-muted: #9ca3af; --site-line: #2a2a2a; --site-accent: #7dd3fc;
+    --site-accent-strong: #bae6fd; --site-accent-soft: #1f2a36; --site-on-accent: #0b1820;
+    --site-shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 6px 24px rgba(0, 0, 0, 0.45);
+    --toggle-track: #2a2a2a; --toggle-thumb: #fbbf24; --toggle-icon: #78350f; --focus-ring: rgba(209, 213, 219, 0.22);
+    color-scheme: dark;
+  }
+}
+:root.dark-mode {
+  --site-bg: #141414; --site-surface: #1e1e1e; --site-raised: #1e1e1e; --site-ink: #d1d5db;
+  --site-heading: #f3f4f6; --site-muted: #9ca3af; --site-line: #2a2a2a; --site-accent: #7dd3fc;
+  --site-accent-strong: #bae6fd; --site-accent-soft: #1f2a36; --site-on-accent: #0b1820;
+  --site-shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 6px 24px rgba(0, 0, 0, 0.45);
+  --toggle-track: #2a2a2a; --toggle-thumb: #fbbf24; --toggle-icon: #78350f; --focus-ring: rgba(209, 213, 219, 0.22);
+  color-scheme: dark;
+}
+
+/* ── Top bar: name (home) on the left, a back link, the light/dark switch on the right ── */
+.site-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px max(16px, calc((100% - 1280px) / 2));
+  background: var(--site-surface); border-bottom: 1px solid var(--site-line);
+  font: 600 0.92rem/1.3 var(--f-ui); color: var(--site-muted);
+}
+.site-bar__left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.site-bar a { color: inherit; text-decoration: none; }
+.site-bar a:hover { color: var(--site-accent); }
+.site-bar__home { color: var(--site-heading) !important; font-family: var(--f-head); font-size: 1.02rem; white-space: nowrap; }
+.site-bar__home:hover { color: var(--site-accent) !important; }
+.site-bar__sep { color: var(--site-line); }
+.site-bar__back { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ── Light/dark switch (same as the main site and the LMS) ── */
+.theme-toggle {
+  display: inline-flex; align-items: center; flex: none; padding: 0; border: none;
+  background: transparent; cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.theme-toggle:focus-visible { outline: none; }
+.theme-toggle:focus-visible .theme-toggle__track { box-shadow: 0 0 0 3px var(--focus-ring); }
+.theme-toggle__track {
+  position: relative; width: 50px; height: 28px; border-radius: 14px;
+  background: var(--toggle-track); transition: background 0.3s, box-shadow 0.2s;
+}
+.theme-toggle__thumb {
+  position: absolute; top: 4px; left: 4px; width: 20px; height: 20px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--toggle-thumb); color: var(--toggle-icon); box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s, background 0.3s, color 0.3s;
+}
+.theme-toggle__icon { width: 12px; height: 12px; }
+.theme-toggle__icon--sun { display: none; }
+.theme-toggle[aria-checked="true"] .theme-toggle__thumb { transform: translateX(22px); }
+.theme-toggle[aria-checked="true"] .theme-toggle__icon--moon { display: none; }
+.theme-toggle[aria-checked="true"] .theme-toggle__icon--sun { display: block; }
+.screen-reader-text { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(1px, 1px, 1px, 1px); white-space: nowrap; }
+@media (prefers-reduced-motion: reduce) { .theme-toggle__track, .theme-toggle__thumb { transition: none; } }
+@media (max-width: 560px) { .site-bar__sep, .site-bar__back { display: none; } }

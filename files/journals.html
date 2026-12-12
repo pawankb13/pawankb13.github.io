@@ -8,39 +8,34 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 
-<!-- Page always opens in light mode; the toggle switches to dark for the current visit. -->
-
+<!-- Shared look and light/dark switch for the whole website (remembers the visitor's choice). -->
+<link rel="stylesheet" href="/assets/css/site-theme.css">
+<script src="/lms/assets/theme.js"></script>
 <link rel="stylesheet" href="journals.css">
 </head>
 <body>
+
+<nav class="site-bar" aria-label="Site">
+  <div class="site-bar__left">
+    <a class="site-bar__home" href="/">Pawan Ashok Kamble</a>
+    <span class="site-bar__sep" aria-hidden="true">/</span>
+    <a class="site-bar__back" href="/resources/">‹ Resources</a>
+  </div>
+  <button class="theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch to dark mode" title="Switch to dark mode">
+    <span class="theme-toggle__track">
+      <span class="theme-toggle__thumb">
+        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.5 6.5 0 0 0 9.8 9.8z"></path></svg>
+        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path></svg>
+      </span>
+    </span>
+    <span class="screen-reader-text">Toggle dark mode</span>
+  </button>
+</nav>
 
 <div id="jrk">
 
   <header class="jrk-hero">
     <div class="jrk-container">
-      <div class="jrk-topbar">
-        <div class="jrk-left">
-          <a class="jrk-back" href="https://pawankb13.github.io/resources/" aria-label="Back to Resources" title="Back to Resources">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-          </a>
-          <span class="jrk-brand">Research Resources</span>
-        </div>
-        <div class="jrk-header-actions">
-          <button class="jrk-theme-toggle" id="jrk-theme-toggle" type="button" role="switch" aria-checked="false" aria-label="Switch to dark mode" title="Switch to dark mode">
-            <span class="jrk-theme-track">
-              <span class="jrk-theme-thumb">
-                <svg class="jrk-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.5 6.5 0 0 0 9.8 9.8z"/></svg>
-                <svg class="jrk-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
-              </span>
-            </span>
-          </button>
-          <a class="jrk-home-link" href="https://pawankb13.github.io/">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-            Home
-          </a>
-        </div>
-      </div>
-
       <div class="jrk-hero-body">
         <h1>Journal <span class="jrk-title-accent">Rankings</span></h1>
         <p class="jrk-hero-sub">ABDC · ABS · Scopus · FT50 rankings for <span id="jrk-total">—</span> journals</p>

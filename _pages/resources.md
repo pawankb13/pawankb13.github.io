@@ -10,13 +10,6 @@ The ABDC Journal Quality List and ABS Academic Journal Guide are widely used jou
 
 ---
 
-### Simulation Labs 
-A curated suite of browser-based simulations designed to support learning across core economics courses.
-It helps students explore markets, incentives, strategy, and decision-making through interactive, real-time experiments. By linking theory with hands-on experience, it builds deeper intuition and practical understanding of economic concepts. \
-[Labs](/projects/simulation_lab/index.html)
-
----
-
 ### The Evoluation of Trust (Game Thoery)
 The Evolution of Trust is an interactive, game-theory simulation developed by Nicky Case that examines the conditions under which trust emerges, persists, or collapses in society. Built around the Iterated Prisoner’s Dilemma, it shows that although betrayal can provide short-term advantages, consistent mutual cooperation proves to be the most effective and sustainable strategy over repeated interactions. \
 [Launch Game](https://ncase.me/trust/)
