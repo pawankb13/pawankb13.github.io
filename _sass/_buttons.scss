@@ -105,6 +105,16 @@
     }
   }
 
+  /* YouTube links (burgundy) */
+
+  &--youtube {
+    background-color: #800020;
+
+    &:hover {
+      background-color: mix(#000, #800020, 20%);
+    }
+  }
+
   /* disabled */
 
   &--disabled {
